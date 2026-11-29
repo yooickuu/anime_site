@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T23:24:14.414Z",
+  "updatedAt": "2026-11-29T05:11:53.899Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -33224,45 +33224,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-59940",
-      "ids": {
-        "mal": 59940,
-        "shikimori": 59940
-      },
-      "title": "Декаполис",
-      "originalTitle": "Decapolice",
-      "alt": "Decapolice",
-      "description": "DECASIM - виртуальный мир, созданный на основе идеальной копии реальности. Это не просто симуляция, это полная копия реального города, запретное место, где дремлют воспоминания обо всех прошлых преступлениях. \"Подсказки\", найденные в DECASIM, могут помочь разгадать загадки реального мира.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Decapolice",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/59940/79b7d23ddb0e210e2c5034de43a32db1.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65532",
       "ids": {
         "mal": 65532,
@@ -33293,6 +33254,45 @@
         "Фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65532/d7d5e89c3c4ddeefe280fb67fc9dc3dc.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-59940",
+      "ids": {
+        "mal": 59940,
+        "shikimori": 59940
+      },
+      "title": "Декаполис",
+      "originalTitle": "Decapolice",
+      "alt": "Decapolice",
+      "description": "DECASIM - виртуальный мир, созданный на основе идеальной копии реальности. Это не просто симуляция, это полная копия реального города, запретное место, где дремлют воспоминания обо всех прошлых преступлениях. \"Подсказки\", найденные в DECASIM, могут помочь разгадать загадки реального мира.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Decapolice",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/59940/79b7d23ddb0e210e2c5034de43a32db1.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -34290,47 +34290,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62741",
-      "ids": {
-        "mal": 62741,
-        "shikimori": 62741
-      },
-      "title": "Слава королей: Сокровища",
-      "originalTitle": "Wangzhe Rongyao: Rongyao Zhi Zhang - Baozang Pian",
-      "alt": "Wangzhe Rongyao: Rongyao Zhi Zhang - Baozang Pian",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Wangzhe Rongyao: Rongyao Zhi Zhang - Baozang Pian",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62741/79996cd0d2fd0fd296e7e84892a75f26.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65517",
       "ids": {
         "mal": 65517,
@@ -34365,6 +34324,47 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65517/dbbf13998500f29f0e829d6871fb6a5d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62741",
+      "ids": {
+        "mal": 62741,
+        "shikimori": 62741
+      },
+      "title": "Слава королей: Сокровища",
+      "originalTitle": "Wangzhe Rongyao: Rongyao Zhi Zhang - Baozang Pian",
+      "alt": "Wangzhe Rongyao: Rongyao Zhi Zhang - Baozang Pian",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Wangzhe Rongyao: Rongyao Zhi Zhang - Baozang Pian",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62741/79996cd0d2fd0fd296e7e84892a75f26.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
