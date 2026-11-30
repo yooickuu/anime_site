@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T23:50:55.614Z",
+  "updatedAt": "2026-11-30T05:51:17.071Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -33066,6 +33066,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65532",
+      "ids": {
+        "mal": 65532,
+        "shikimori": 65532
+      },
+      "title": "Девушка с сердцем дракона",
+      "originalTitle": "Long Xin Shaonu",
+      "alt": "Long Xin Shaonu",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Long Xin Shaonu",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Экшен",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65532/d7d5e89c3c4ddeefe280fb67fc9dc3dc.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-64317",
       "ids": {
         "mal": 64317,
@@ -33097,46 +33137,6 @@
         "Музыка"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64317/93c98865de4c57216a5e3a4573d465a6.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65532",
-      "ids": {
-        "mal": 65532,
-        "shikimori": 65532
-      },
-      "title": "Девушка с сердцем дракона",
-      "originalTitle": "Long Xin Shaonu",
-      "alt": "Long Xin Shaonu",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Long Xin Shaonu",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Экшен",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65532/d7d5e89c3c4ddeefe280fb67fc9dc3dc.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35333,6 +35333,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-63993",
+      "ids": {
+        "mal": 63993,
+        "shikimori": 63993
+      },
+      "title": "Не называйте меня дьяволом",
+      "originalTitle": "Bie Jiao Wo Emo",
+      "alt": "Bie Jiao Wo Emo",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Bie Jiao Wo Emo",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фэнтези",
+        "городское фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/63993/87157b203ce8da8a2e1e16faf69268b6.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-61653",
       "ids": {
         "mal": 61653,
@@ -35366,47 +35407,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/61653/4e2de71a95404544004f03fa6f1a1002.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-63993",
-      "ids": {
-        "mal": 63993,
-        "shikimori": 63993
-      },
-      "title": "Не называйте меня дьяволом",
-      "originalTitle": "Bie Jiao Wo Emo",
-      "alt": "Bie Jiao Wo Emo",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Bie Jiao Wo Emo",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези",
-        "городское фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/63993/87157b203ce8da8a2e1e16faf69268b6.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35623,46 +35623,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-64424",
-      "ids": {
-        "mal": 64424,
-        "shikimori": 64424
-      },
-      "title": "Морской путь в будущее",
-      "originalTitle": "Mirai e no Kouro",
-      "alt": "Mirai e no Kouro",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Mirai e no Kouro",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Сверхъестественное",
-        "исторический"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64424/98778f395dda96bf9f428e1faf5ad679.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-62792",
       "ids": {
         "mal": 62792,
@@ -35695,6 +35655,46 @@
         "городское фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62792/35fe5be8cf7158f410c492e56eca0ec7.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-64424",
+      "ids": {
+        "mal": 64424,
+        "shikimori": 64424
+      },
+      "title": "Морской путь в будущее",
+      "originalTitle": "Mirai e no Kouro",
+      "alt": "Mirai e no Kouro",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Mirai e no Kouro",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Сверхъестественное",
+        "исторический"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64424/98778f395dda96bf9f428e1faf5ad679.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36239,45 +36239,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-64230",
-      "ids": {
-        "mal": 64230,
-        "shikimori": 64230
-      },
-      "title": "Бедняжка! Театр",
-      "originalTitle": "Kawaisouni! Theater",
-      "alt": "Kawaisouni! Theater",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Kawaisouni! Theater",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64230/4131c6bf541288a1d903614e8c69121a.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65584",
       "ids": {
         "mal": 65584,
@@ -36323,6 +36284,45 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": null
+    },
+    {
+      "id": "mal-64230",
+      "ids": {
+        "mal": 64230,
+        "shikimori": 64230
+      },
+      "title": "Бедняжка! Театр",
+      "originalTitle": "Kawaisouni! Theater",
+      "alt": "Kawaisouni! Theater",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Kawaisouni! Theater",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64230/4131c6bf541288a1d903614e8c69121a.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
     },
     {
       "id": "mal-65422",
