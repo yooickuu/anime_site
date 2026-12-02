@@ -440,3 +440,5 @@ body[data-style="slate"]{--scene-image:url('assets/scenes-v3/slate-mobile.webp')
 body[data-style="sakura"]{--scene-image:url('assets/scenes-v3/sakura-mobile.webp')}
 body[data-style="sand"]{--scene-image:url('assets/scenes-v3/sand-mobile.webp')}
 }
+/* Frameless player surface, including keyboard pause and fullscreen. */
+.watch-page .video-shell,.watch-page .video-shell:focus,.watch-page .video-shell:focus-visible,.watch-page .video-wrap,.watch-page .video-wrap:focus,.watch-page .video-wrap:focus-visible,.watch-page #video,.watch-page #video:focus,.watch-page #video:focus-visible{outline:none!important;border:0!important;box-shadow:none!important}

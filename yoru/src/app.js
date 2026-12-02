@@ -25,7 +25,7 @@ import {improvePoster} from './image-quality.js';
 import artwork from './artwork.json';
 
 import {accountVault} from './account-switcher.js';
-import {playerShortcut} from './player-shortcuts.js';
+import {playerShortcut,changePlayerVolume} from './player-shortcuts.js';
 import {signInIdentifier} from './login.js';
 import {checkNickname,nicknameErrorKey,nicknameChecker} from './nicknames.js';
 import {savedEpisodeNumber,savedEpisodeIndex} from './episode-manifest.js';
@@ -497,7 +497,7 @@ function mountProfileLists(){
  ownListsCleanup?.();ownListsCleanup=null;const root=$('#profile-saved'),owner=user?.id;
  if(!root||!owner)return;
  if(ownListsOwner!==owner){ownListView={};ownListsOwner=owner;}
- ownListsCleanup=mountOwnLists(root,{state,view:ownListView,t,lang,statusName,title,cover,lookup:id=>displayCards.get(id)||byId(id),resolve:resolveDisplayCard,remember:rememberDisplayCard,live:()=>page==='profile'&&user?.id===owner,reveal:revealSurfaces,enhance:()=>enhanceSelects(root)});
+ ownListsCleanup=mountOwnLists(root,{get state(){return state;},view:ownListView,t,lang,statusName,title,cover,lookup:id=>displayCards.get(id)||byId(id),resolve:resolveDisplayCard,remember:rememberDisplayCard,live:()=>page==='profile'&&user?.id===owner,reveal:revealSurfaces,enhance:()=>enhanceSelects(root)});
 }
 function profileSettings(){
  if(!requireUser())return;
@@ -760,6 +760,7 @@ function mutate(op) {
     return false;
   }
   operations.push(op);
+  if(["entry","removeEntry","collectionItem"].includes(op.type))document.dispatchEvent(new Event("yomiku:lists-change"));
   persistDraft();
   updateSync();
   flush();
@@ -1709,6 +1710,7 @@ document.addEventListener("keydown", (event) => {
   const action=playerShortcut(event),v=$('#video');
   if(!action||!v)return;
   event.preventDefault();
+  if(action==='volumeUp'||action==='volumeDown'){changePlayerVolume(v,action==='volumeUp'?1:-1);return;}
   const selector={fullscreen:'[data-video="fullscreen"]',mute:'[data-video="mute"]',cinema:'[data-action="cinema"]',play:'[data-video="play"]'}[action];
   if(selector){$(selector)?.click();return;}
   if(Number.isFinite(v.duration))v.currentTime=Math.min(v.duration,Math.max(0,v.currentTime+(action==='back'?-10:10)));

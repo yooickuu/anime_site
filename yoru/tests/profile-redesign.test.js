@@ -29,3 +29,14 @@ test('achievement cache reads legacy earned badges but never credits or persists
  const data=new Map([['yomiku.activity.v1.a.snapshot',JSON.stringify({seconds:3600,badges:{hour_1:'old'}})]]),storage={getItem:k=>data.get(k),setItem:(k,v)=>data.set(k,v)};
  const a=badgeCache(storage,'a'),b=badgeCache(storage,'b');assert.ok(a.snapshot.badges.hour_1);assert.deepEqual(b.snapshot.badges,{});a.accept({seconds:999,badges:{message:'now'}});assert.deepEqual(Object.keys(JSON.parse(data.get('yomiku.badges.v1.a'))),['badges']);assert.ok(a.snapshot.badges.hour_1);assert.equal(JSON.parse(data.get('yomiku.activity.v1.a.snapshot')).seconds,3600);
 });
+
+test('profile lists immediately use replaced account state and refresh counts',async()=>{
+ const dom=new JSDOM('<div id="root"></div>'),old=globalThis.AbortController;globalThis.AbortController=dom.window.AbortController;
+ let state={entries:{'mal-1':{status:'planned',anime:{title:'Test',genres:[]}}},statuses:[{id:'planned',name:'Planned'},{id:'watching',name:'Watching'}],collections:[]};
+ const root=dom.window.document.querySelector('#root');let cleanup;
+ try{cleanup=mountOwnLists(root,{get state(){return state;},view:{list:'planned'},t,lang:'ru',statusName:s=>s.name,title:a=>a.title,cover:()=>'',lookup:()=>null,resolve:async()=>null,remember:()=>{},live:()=>true});
+ assert.equal(root.querySelectorAll('.anime-card').length,1);
+ state={...state,entries:{'mal-1':{...state.entries['mal-1'],status:'watching'}}};dom.window.document.dispatchEvent(new dom.window.Event('yomiku:lists-change'));
+ assert.equal(root.querySelectorAll('.anime-card').length,0);assert.equal(root.querySelector('[data-profile-list="watching"] small').textContent,'1');root.querySelector('[data-profile-list="watching"]').click();assert.equal(root.querySelectorAll('.anime-card').length,1);
+ }finally{cleanup?.();await Promise.resolve();globalThis.AbortController=old;dom.window.close();}
+});
