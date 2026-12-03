@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T17:19:43.370Z",
+  "updatedAt": "2026-12-03T19:20:20.209Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -137,7 +137,7 @@
         "mal": 65599,
         "shikimori": 65599
       },
-      "title": "Evergreen",
+      "title": "Вечнозелёный",
       "originalTitle": "Evergreen",
       "alt": "Evergreen",
       "description": "",
@@ -7354,7 +7354,7 @@
       "title": "Ведьма и наёмник",
       "originalTitle": "Majo to Youhei",
       "alt": "Majo to Youhei 魔女と傭兵",
-      "description": "Зиг Крейн — высокий широкоплечий наёмник — принимает участие в охоте на ведьму. После ожесточённой схватки с опасной колдуньей он узнаёт о её заветном желании. «Я хочу, чтобы ты защищал меня», — просит она, устав от того, что её жизнью постоянно распоряжаются другие. В поисках места, где можно было бы выжить, ведьма и наёмник обращают свои взоры на неизведанный континент!",
+      "description": "Общеизвестно, что ведьм не существует, а слухи о них — страшные сказки для детей. Поэтому когда местный лорд объявляет о сборе отряда для охоты на ведьму, люди откликнулись с энтузиазмом. Присоединился к вызвавшимся и закалённый боями наёмник по имени Зиг Крейн. В отличие от остальных участников вылазки, он отнёсся к заданию серьёзно. Наверное, поэтому не просто оказался единственным выжившим, но смог одолеть колдунью.\nОднако поняв, что она всего лишь жертва ксенофобии, которую никогда не оставят в покое, он пожалел девушку и не стал убивать. Вместо этого они разговорились и пришли к выводу, что на этом континенте ей жизни не будет. Тогда ведьма, зовут которую Сиаша, предложила Зигу отправиться с ней на недавно открытый континент в качестве телохранителя. Ответив, что его волнует лишь своевременная оплата, Зиг согласился. Так началось их захватывающее путешествие!",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
@@ -23788,7 +23788,7 @@
         "anilist": 220558,
         "shikimori": 65613
       },
-      "title": "Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai",
+      "title": "Высокоразвитая медицина неотличима от магии",
       "originalTitle": "Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai",
       "alt": "Koudo ni Hattatsu shita Igaku wa Mahou to Kubetsu ga Tsukanai 高度に発達した医学は魔法と区別がつかない",
       "description": "Amami is a kind doctor who always puts other people first. Struck by lightning and knocked unconscious, he woke up to find himself in a parallel world peopled by beast folk, with a chimera stalking around to boot! How will Amami fare as a doctor teleported to a strange world where technology is virtually nonexistent, and medicine is treated like magic?\n\n\n\n(Source: K MANGA)",
@@ -33593,16 +33593,21 @@
       "id": "mal-65603",
       "ids": {
         "mal": 65603,
+        "anilist": 220599,
         "shikimori": 65603
       },
-      "title": "Meitantei Conan Movie 30: Futari no Sherlock",
+      "title": "Детектив Конан: Два Шерлока",
       "originalTitle": "Meitantei Conan Movie 30: Futari no Sherlock",
-      "alt": "Meitantei Conan Movie 30: Futari no Sherlock",
-      "description": "",
+      "alt": "Meitantei Conan Movie 30: Futari no Sherlock Detective Conan Movie: The Two Great Detectives 名探偵コナン ふたりの名探偵",
+      "description": "The thirtieth movie of Detective Conan.",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Meitantei Conan Movie 30: Futari no Sherlock",
+          "The thirtieth movie of Detective Conan."
+        ],
+        "ja": [
+          "名探偵コナン ふたりの名探偵",
           ""
         ]
       },
@@ -33613,7 +33618,7 @@
         "month": 4,
         "day": 16
       },
-      "season": null,
+      "season": "SPRING",
       "type": "MOVIE",
       "genres": [
         "Сёнен",
@@ -33628,7 +33633,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-60917",
@@ -36438,6 +36444,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65608",
+      "ids": {
+        "mal": 65608,
+        "shikimori": 65608
+      },
+      "title": "Kuru Hi mo Neko Me~waku",
+      "originalTitle": "Kuru Hi mo Neko Me~waku",
+      "alt": "Kuru Hi mo Neko Me~waku",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Kuru Hi mo Neko Me~waku",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 4,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65608/6e77d892c195dd17a4156ce338e319a9.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62798",
       "ids": {
         "mal": 62798,
@@ -36555,45 +36600,6 @@
         "Фантастика"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65528/eb04652ea06d44e30afcb5fa980823ff.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65608",
-      "ids": {
-        "mal": 65608,
-        "shikimori": 65608
-      },
-      "title": "Kuru Hi mo Neko Me~waku",
-      "originalTitle": "Kuru Hi mo Neko Me~waku",
-      "alt": "Kuru Hi mo Neko Me~waku",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Kuru Hi mo Neko Me~waku",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 4,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65608/6e77d892c195dd17a4156ce338e319a9.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36842,20 +36848,20 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "anilist-220597",
+      "id": "mal-65617",
       "ids": {
-        "mal": null,
+        "mal": 65617,
         "anilist": 220597
       },
       "title": "Jump+ SHORTS",
       "originalTitle": "Jump+ SHORTS",
       "alt": "ジャンプ＋SHORTS",
-      "description": "",
+      "description": "\"One-Shot Stories\" Go Beyond— \"Shonen Jump+\" x Talented Animation Studios: A New Era Film Collection is Born!\n\n\n\nIn 2024, \"Shonen Jump+\", celebrating its 10th anniversary, moves from the forefront of manga to theatrical animation. Featuring one-shots by up-and-coming manga artists, including Taizan 5 of \"Takopi's Original Sin,\" and a grand gathering of three leading studios in the Japanese animation industry!\n\n\n\n\"Utsurou Kanojo-tachi\" (Mameda) x Production I.G\n\n\"King\" (Yusuke Ootori) x CONTRAIL\n\n\"Kiss Shitai Otoko\" (Taizan 5) x WIT STUDIO\n\n\n\nLove, conflict, and surprises. Unique stories merge with animation, creating the ultimate entertainment that transcends the pages. Three worlds come to life in one film—Experience the ultimate cinematic experience in theaters in 2027!\n\n\n(Source: Official Site, translated)",
       "descriptionLanguage": "en",
       "translations": {
         "en": [
           "Jump+ SHORTS",
-          ""
+          "\"One-Shot Stories\" Go Beyond— \"Shonen Jump+\" x Talented Animation Studios: A New Era Film Collection is Born!\n\n\n\nIn 2024, \"Shonen Jump+\", celebrating its 10th anniversary, moves from the forefront of manga to theatrical animation. Featuring one-shots by up-and-coming manga artists, including Taizan 5 of \"Takopi's Original Sin,\" and a grand gathering of three leading studios in the Japanese animation industry!\n\n\n\n\"Utsurou Kanojo-tachi\" (Mameda) x Production I.G\n\n\"King\" (Yusuke Ootori) x CONTRAIL\n\n\"Kiss Shitai Otoko\" (Taizan 5) x WIT STUDIO\n\n\n\nLove, conflict, and surprises. Unique stories merge with animation, creating the ultimate entertainment that transcends the pages. Three worlds come to life in one film—Experience the ultimate cinematic experience in theaters in 2027!\n\n\n(Source: Official Site, translated)"
         ],
         "ja": [
           "ジャンプ＋SHORTS",
@@ -36892,6 +36898,7 @@
     "anilist-220286": "mal-65548",
     "anilist-220311": "mal-65560",
     "mal-62717": "mal-62717",
-    "anilist-220237": "mal-65599"
+    "anilist-220237": "mal-65599",
+    "anilist-220597": "mal-65617"
   }
 }
