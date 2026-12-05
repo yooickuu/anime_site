@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T15:11:09.461Z",
+  "updatedAt": "2026-12-05T23:52:54.712Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -95,13 +95,13 @@
         "shikimori": 64266
       },
       "title": "Первородный грех Такопи: Спасибо, увидимся завтра",
-      "originalTitle": "Takopii no Genzai Movie: Arigatou, Mata Ashita",
-      "alt": "Takopii no Genzai Movie: Arigatou, Mata Ashita",
+      "originalTitle": "Takopii no Genzai: Arigatou, Mata Ashita",
+      "alt": "Takopii no Genzai: Arigatou, Mata Ashita",
       "description": "Кинокомпиляция сериала «Такопи не может печалиться».",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Takopii no Genzai Movie: Arigatou, Mata Ashita",
+          "Takopii no Genzai: Arigatou, Mata Ashita",
           ""
         ]
       },
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.13,
+      "audienceRating": 7.16,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -162,7 +162,7 @@
         "Музыка"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65599/8e1e3e1a029268f5c1262165f8067f8a.jpeg",
-      "audienceRating": 7.26,
+      "audienceRating": 7.27,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -208,49 +208,6 @@
       "banner": null,
       "audienceRating": 0,
       "popularity": 88,
-      "status": "airing",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": true,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-59637",
-      "ids": {
-        "mal": 59637,
-        "shikimori": 59637
-      },
-      "title": "Пылающий огонь",
-      "originalTitle": "Huo Wang",
-      "alt": "Huo Wang",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Huo Wang",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 5
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "Ужасы",
-        "исторический"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/59637/da47a2171ee373a6b30b26c142f0c7cb.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
       "status": "airing",
       "catalogOnly": true,
       "announcement": true,
@@ -995,7 +952,7 @@
       "translations": {
         "en": [
           "The One Piece",
-          "To commemorate the ONE PIECE anime's 25th anniversary: THE ONE PIECE anime by WIT Studio will recreate the story of the original ONE PIECE manga, starting from the East Blue arc.\n\n\n\n(Source: Netflix, edited)"
+          "To commemorate the ONE PIECE anime's 25th anniversary: THE ONE PIECE anime by WIT Studio will recreate the story of the original ONE PIECE manga, starting from the East Blue arc.\n\n\n\nMonkey D. Luffy charts a course for the legendary One Piece, recruiting a ragtag crew as he chases his dream of becoming king of the pirates.\n\n\n\n(Source: Netflix, edited)"
         ],
         "ja": [
           "THE ONE PIECE",
@@ -7274,7 +7231,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 1,
-        "day": null
+        "day": 9
       },
       "season": "WINTER",
       "type": "TV",
@@ -13971,7 +13928,7 @@
       "title": "При попытке отомстить хулиганам родного города началась другая битва",
       "originalTitle": "Jimoto no Ijimekko-tachi ni Shikaeshi Shiyou to Shitara, Betsu no Tatakai ga Hajimatta.",
       "alt": "Jimoto no Ijimekko-tachi ni Shikaeshi Shiyou to Shitara, Betsu no Tatakai ga Hajimatta. 地元のいじめっ子達に仕返ししようとしたら、別の戦いが始まった。",
-      "description": "As a child, Kotarou was humiliated by a group of bullies, Akira, a wrestling prodigy, Kanae, a basketball prodigy, and Sigure, a gamer prodigy, who would beat him at anything they tried. Now in high school, Kotarou is reunited with those three bullies, and he swears he will get back at them this time…!? It's a romantic comedy about taking revenge on bullies!\n\n\n\n(Source: Kodansha, translated)",
+      "description": "Хотя юный Котаро Хинодэ не блистал талантами, он отличался несгибаемым упорством. Он постоянно сражался с тремя хулиганами из своего района и всегда уступал им: проигрывал в баскетбол спортсмену Канаэ Обородзуки, продувал в компьютерные игры геймеру Сигурэ Мангэцу и был регулярно бит рестлером Акирой Микадзуки. Так и не сумев ни разу одолеть противников, Котаро переехал, угрожая вернуться и всех уделать.\nСвоё обещание он исполнил к моменту поступления в старшую школу. Горя желанием отомстить обидчикам, он находит своих старых врагов и, к своему немалому удивлению, обнаруживает, что всё это время ошибался, считая их мальчишками. Это открытие нисколько не пошатнуло решимости Котаро. А подросшие и похорошевшие неприятельницы и вовсе встретила парня с радостью. Ведь на самом деле воевали они с ним только потому, что не знали иного способа выразить свою симпатию!",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
@@ -23841,6 +23798,54 @@
       "banner": null
     },
     {
+      "id": "mal-65631",
+      "ids": {
+        "mal": 65631,
+        "anilist": 206876,
+        "shikimori": 65631
+      },
+      "title": "Douluo Dalu Movie: Shen Jie Chuanshuo",
+      "originalTitle": "Douluo Dalu Movie: Shen Jie Chuanshuo",
+      "alt": "Douluo Dalu Movie: Shen Jie Chuanshuo 斗罗大陆之神界传说",
+      "description": "Years after Tang San became a god, his wife Xiao Wu is pregnant when a coup erupts due to conflicting enforcement ideologies with the God of Destruction. \n\n\n\nAs the Divine Realm expands aggressively, unaware of an approaching temporal catastrophe, Tang San, stripped of his divine powers, must find a way to protect his family and beloved ones while turning the tide of destiny.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Douluo Dalu Movie: Shen Jie Chuanshuo",
+          "Years after Tang San became a god, his wife Xiao Wu is pregnant when a coup erupts due to conflicting enforcement ideologies with the God of Destruction. \n\n\n\nAs the Divine Realm expands aggressively, unaware of an approaching temporal catastrophe, Tang San, stripped of his divine powers, must find a way to protect his family and beloved ones while turning the tide of destiny."
+        ],
+        "ja": [
+          "斗罗大陆之神界传说",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "боевые искусства"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65631/afe3277be32ef1635bd046f116533f58.jpeg",
+      "audienceRating": 0,
+      "popularity": 194,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "anilist-109343",
       "ids": {
         "mal": null,
@@ -23875,50 +23880,6 @@
         "Фэнтези"
       ],
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx109343-FgkNITuTJL6P.png",
-      "banner": null,
-      "audienceRating": 0,
-      "popularity": 194,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "anilist-206876",
-      "ids": {
-        "mal": null,
-        "anilist": 206876
-      },
-      "title": "Douluo Dalu: Shenjie Chuanshuo",
-      "originalTitle": "Douluo Dalu: Shenjie Chuanshuo",
-      "alt": "斗罗大陆之神界传说",
-      "description": "Years after Tang San became a god, his wife Xiao Wu is pregnant when a coup erupts due to conflicting enforcement ideologies with the God of Destruction. \n\n\n\nAs the Divine Realm expands aggressively, unaware of an approaching temporal catastrophe, Tang San, stripped of his divine powers, must find a way to protect his family and beloved ones while turning the tide of destiny.",
-      "descriptionLanguage": "en",
-      "translations": {
-        "en": [
-          "Douluo Dalu: Shenjie Chuanshuo",
-          "Years after Tang San became a god, his wife Xiao Wu is pregnant when a coup erupts due to conflicting enforcement ideologies with the God of Destruction. \n\n\n\nAs the Divine Realm expands aggressively, unaware of an approaching temporal catastrophe, Tang San, stripped of his divine powers, must find a way to protect his family and beloved ones while turning the tide of destiny."
-        ],
-        "ja": [
-          "斗罗大陆之神界传说",
-          ""
-        ]
-      },
-      "year": 2027,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Экшен",
-        "Фэнтези"
-      ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206876-1InFg5PpRhyW.jpg",
       "banner": null,
       "audienceRating": 0,
       "popularity": 194,
@@ -26820,7 +26781,7 @@
         "day": null
       },
       "season": null,
-      "type": "ONA",
+      "type": "MOVIE",
       "genres": [
         "Экшен",
         "Приключения",
@@ -35772,6 +35733,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65608",
+      "ids": {
+        "mal": 65608,
+        "shikimori": 65608
+      },
+      "title": "Kuru Hi mo Neko Me~waku",
+      "originalTitle": "Kuru Hi mo Neko Me~waku",
+      "alt": "Kuru Hi mo Neko Me~waku",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Kuru Hi mo Neko Me~waku",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 4,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65608/6e77d892c195dd17a4156ce338e319a9.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-63994",
       "ids": {
         "mal": 63994,
@@ -35802,45 +35802,6 @@
         "видеоигры"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63994/6664b4a6135226f4758a1fa73b8bdac4.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65608",
-      "ids": {
-        "mal": 65608,
-        "shikimori": 65608
-      },
-      "title": "Kuru Hi mo Neko Me~waku",
-      "originalTitle": "Kuru Hi mo Neko Me~waku",
-      "alt": "Kuru Hi mo Neko Me~waku",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Kuru Hi mo Neko Me~waku",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 4,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65608/6e77d892c195dd17a4156ce338e319a9.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36344,46 +36305,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62795",
-      "ids": {
-        "mal": 62795,
-        "shikimori": 62795
-      },
-      "title": "От ста миллионов к нулю",
-      "originalTitle": "Yi Ci Guiling",
-      "alt": "Yi Ci Guiling",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Yi Ci Guiling",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62795/4f45d438f25080c32f527173458907fa.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65246",
       "ids": {
         "mal": 65246,
@@ -36414,6 +36335,46 @@
         "гонки"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62795",
+      "ids": {
+        "mal": 62795,
+        "shikimori": 62795
+      },
+      "title": "От ста миллионов к нулю",
+      "originalTitle": "Yi Ci Guiling",
+      "alt": "Yi Ci Guiling",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Yi Ci Guiling",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62795/4f45d438f25080c32f527173458907fa.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37089,6 +37050,8 @@
     "mal-62717": "mal-62717",
     "anilist-220237": "mal-65599",
     "anilist-220597": "mal-65617",
-    "anilist-220625": "mal-65622"
+    "anilist-220625": "mal-65622",
+    "mal-59637": "mal-59637",
+    "anilist-206876": "mal-65631"
   }
 }
