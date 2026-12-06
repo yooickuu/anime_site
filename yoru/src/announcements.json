@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T23:52:54.712Z",
+  "updatedAt": "2026-12-06T05:32:55.152Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -12123,7 +12123,7 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
+        "month": 4,
         "day": null
       },
       "season": null,
@@ -12445,7 +12445,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 1,
-        "day": null
+        "day": 4
       },
       "season": "WINTER",
       "type": "TV",
@@ -12454,7 +12454,7 @@
         "Приключения",
         "Фэнтези"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-nY111T5KZCr2.png",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
       "banner": null,
       "audienceRating": 0,
       "popularity": 1918,
@@ -35609,6 +35609,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65608",
+      "ids": {
+        "mal": 65608,
+        "shikimori": 65608
+      },
+      "title": "Kuru Hi mo Neko Me~waku",
+      "originalTitle": "Kuru Hi mo Neko Me~waku",
+      "alt": "Kuru Hi mo Neko Me~waku",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Kuru Hi mo Neko Me~waku",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 4,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65608/6e77d892c195dd17a4156ce338e319a9.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62793",
       "ids": {
         "mal": 62793,
@@ -35723,45 +35762,6 @@
         "пародия"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62222/3036ec491273bf62224d509466b44f86.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65608",
-      "ids": {
-        "mal": 65608,
-        "shikimori": 65608
-      },
-      "title": "Kuru Hi mo Neko Me~waku",
-      "originalTitle": "Kuru Hi mo Neko Me~waku",
-      "alt": "Kuru Hi mo Neko Me~waku",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Kuru Hi mo Neko Me~waku",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 4,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65608/6e77d892c195dd17a4156ce338e319a9.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36184,6 +36184,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65246",
+      "ids": {
+        "mal": 65246,
+        "shikimori": 65246
+      },
+      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
+      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 2,
+        "day": 19
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Фантастика",
+        "гонки"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-64424",
       "ids": {
         "mal": 64424,
@@ -36295,46 +36335,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62783/6f8b47dfb2b04a5b1c48b65335f2041b.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65246",
-      "ids": {
-        "mal": 65246,
-        "shikimori": 65246
-      },
-      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
-      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 2,
-        "day": 19
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Фантастика",
-        "гонки"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
