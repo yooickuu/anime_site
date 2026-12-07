@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T23:58:39.604Z",
+  "updatedAt": "2026-12-07T05:54:46.438Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -162,7 +162,7 @@
         "Музыка"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65599/8e1e3e1a029268f5c1262165f8067f8a.jpeg",
-      "audienceRating": 7.27,
+      "audienceRating": 7.26,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -3097,7 +3097,7 @@
       },
       "title": "Я получил читерские способности в другом мире и стал экстраординарным в реальном мире: История о том, как повышение уровня изменило мою жизнь 2",
       "originalTitle": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
-      "alt": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season 異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
+      "alt": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season 異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
       "description": "Второй сезон «Я получил читерские способности в другом мире и стал экстраординарным в реальном мире: История о том, как повышение уровня изменило мою жизнь».",
       "descriptionLanguage": "ru",
       "translations": {
@@ -4498,7 +4498,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 1,
-        "day": null
+        "day": 9
       },
       "season": "WINTER",
       "type": "TV",
@@ -5167,7 +5167,7 @@
         "Комедия",
         "супер сила"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/63177/e781287b7826fe58fa14ce11c7e5671f.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/63177/5956cdd387059bb1d4f7096182e38838.jpeg",
       "audienceRating": 0,
       "popularity": 7806,
       "status": "announced",
@@ -8528,7 +8528,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 1,
-        "day": null
+        "day": 4
       },
       "season": "WINTER",
       "type": "TV",
@@ -13829,7 +13829,7 @@
       },
       "title": "Тэнкаити: Турнир сильнейших мастеров боевых искусств Японии",
       "originalTitle": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen",
-      "alt": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen テンカイチ　日本最強武芸者決定戦",
+      "alt": "Tenkaichi: Nihon Saikyou Bugeisha Ketteisen Tenkaichi: The Greatest Warrior Under the Rising Sun テンカイチ　日本最強武芸者決定戦",
       "description": "Это не та история, которую мы знаем. Идёт 1600 год. Прошло десять лет с тех пор, как Нобунага Ода объединил всю Японию под своей властью. Чувствуя, что его дни на этом свете сочтены, Нобунага объявляет: власть над страной получит тот, кто представит ему самого сильного воина. И вот полководцы, чьи мечты о покорении страны когда-то были разбиты, выставляют своих лучших бойцов, надеясь наконец стать правителями Японии!",
       "descriptionLanguage": "ru",
       "translations": {
@@ -21617,7 +21617,7 @@
       },
       "title": "С постоянным назначением Вас!",
       "originalTitle": "Eikyuu Shimei Onegaishimasu!",
-      "alt": "Eikyuu Shimei Onegaishimasu! 永久指名おねがいします!",
+      "alt": "Eikyuu Shimei Onegaishimasu! Make It An Eternity 永久指名おねがいします!",
       "description": "Towako is a shut-in who lives a quiet life together with her older brother. But one day, her world is turned upside down when a gaggle of drop-dead handsome hosts suddenly stop by all claiming to be her brother’s friends! Then clothes begin to fly, and the mood gets hot and heavy… What on earth will become of Towako’s peaceful solitude?!\n\n\n(Source: Yen Press)",
       "descriptionLanguage": "ru",
       "translations": {
@@ -22767,12 +22767,12 @@
       "title": "Cardfight!! Vanguard Veil Lift",
       "originalTitle": "Cardfight!! Vanguard Veil Lift",
       "alt": "カードファイト!! ヴァンガード ベールリフト",
-      "description": "A completely new TV anime for the Cardfight!! Vanguard franchise.\n\n\n\nNote: Title and relations are provisional and will be updated when more info is announced.",
+      "description": "A completely new TV anime for the Cardfight!! Vanguard franchise.\n\n\n\nNote: Relations are provisional and will be updated when more info is announced.",
       "descriptionLanguage": "en",
       "translations": {
         "en": [
           "Cardfight!! Vanguard Veil Lift",
-          "A completely new TV anime for the Cardfight!! Vanguard franchise.\n\n\n\nNote: Title and relations are provisional and will be updated when more info is announced."
+          "A completely new TV anime for the Cardfight!! Vanguard franchise.\n\n\n\nNote: Relations are provisional and will be updated when more info is announced."
         ],
         "ja": [
           "カードファイト!! ヴァンガード ベールリフト",
@@ -22788,7 +22788,7 @@
       "season": "WINTER",
       "type": "TV",
       "genres": [],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214537-990UgdCwzNND.jpg",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214537-dskUyweQXUPE.jpg",
       "banner": null,
       "audienceRating": 0,
       "popularity": 234,
@@ -34942,47 +34942,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62722",
-      "ids": {
-        "mal": 62722,
-        "shikimori": 62722
-      },
-      "title": "Огни морских глубин",
-      "originalTitle": "Shenhai Yujin",
-      "alt": "Shenhai Yujin",
-      "description": "Этот мир погрузился во мрак. В тот день, когда всё заволокло туманом, обычный человек по имени Чжоу Мин перенёсся в другое тело и стал капитаном корабля-призрака — ужасающего божества, известного как «Движущийся Бич».\nЦивилизация рухнула. Старый порядок исчез, и единственными островками жизни посреди бескрайнего океана остались изолированные города-государства. За их пределами, в густом тумане, обитают жуткие видения и чудовища, а тени прошлого скрываются в морской пучине, готовые поглотить умирающий мир. Мир, где грань между реальностью и безумием почти стёрта, а стимпанк переплетается с элементами жути и лавкрафтовских ужасов.\nНовоявленному капитану Дункану и его разношёрстной команде предстоит бороздить опасные воды, раскрывая мрачные тайны этого мира. Однако у нового капитана есть одна маленькая проблема... кто-нибудь знает, как управлять этим кораблём?",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Shenhai Yujin",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62722/b29d9a0821034ddde87a54d044c7c231.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-62740",
       "ids": {
         "mal": 62740,
@@ -35015,6 +34974,47 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62740/d2994cc5a8daf2384c91506fd1e2db9a.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62722",
+      "ids": {
+        "mal": 62722,
+        "shikimori": 62722
+      },
+      "title": "Огни морских глубин",
+      "originalTitle": "Shenhai Yujin",
+      "alt": "Shenhai Yujin",
+      "description": "Этот мир погрузился во мрак. В тот день, когда всё заволокло туманом, обычный человек по имени Чжоу Мин перенёсся в другое тело и стал капитаном корабля-призрака — ужасающего божества, известного как «Движущийся Бич».\nЦивилизация рухнула. Старый порядок исчез, и единственными островками жизни посреди бескрайнего океана остались изолированные города-государства. За их пределами, в густом тумане, обитают жуткие видения и чудовища, а тени прошлого скрываются в морской пучине, готовые поглотить умирающий мир. Мир, где грань между реальностью и безумием почти стёрта, а стимпанк переплетается с элементами жути и лавкрафтовских ужасов.\nНовоявленному капитану Дункану и его разношёрстной команде предстоит бороздить опасные воды, раскрывая мрачные тайны этого мира. Однако у нового капитана есть одна маленькая проблема... кто-нибудь знает, как управлять этим кораблём?",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Shenhai Yujin",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62722/b29d9a0821034ddde87a54d044c7c231.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35486,19 +35486,72 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65641",
+      "ids": {
+        "mal": 65641,
+        "anilist": 220698,
+        "shikimori": 65641
+      },
+      "title": "Douluo Dalu III: Longwang Chuanshuo",
+      "originalTitle": "Douluo Dalu III: Longwang Chuanshuo",
+      "alt": "Douluo Dalu III: Longwang Chuanshuo 斗罗大陆3龙王传说",
+      "description": "In an era of highly advanced soul-tool technology, humanity has conquered the oceans and discovered new continents, pushing the power of soul masters to its zenith. Meanwhile, soul beasts face extinction, driven to the brink by relentless hunting. A Soul Beast King, having slumbered for ten millennia, awakens within the final sanctuary of the Star Dou Great Forest—vowing to lead the remnants of his kind in exacting a bloody reckoning from humanity. The ancient pact between humans and soul beasts now teeters on the verge of collapse.\n\n\n\nThe story’s protagonist, Tang Wulin, is an ordinary youth living on the Douluo Continent. Because his awakened martial soul is the \"Blue Silver Grass\"—widely dismissed as \"useless\"—he has long endured mockery and contempt. Following an accidental injury, he discovers that a Golden Dragon, bound by eighteen layers of seals, lies dormant within him. \"Old Tang\"—a divine consciousness watching over him—warns that unless these eighteen seals are unlocked one by one, the surging power trapped inside will eventually tear his body apart. Burdened by the secret of the Dragon King and a ticking clock on his own life, the young man embarks on a path to grow stronger.\n\n\n\nStarting in the \"Zero Class\" in East Sea City, Tang Wulin grows alongside companions such as Gu Yue, Xie Xie, and Xu Xiaoyan. He joins the Tang Sect, undergoes the rigorous trials of the Heaven Sea Alliance Tournament, and ultimately gains admission to the prestigious Shrek Academy. Entering as a work-study student, he emerges victorious in class assessments to become the monitor of the first-year, class one—a feat that earns him the resentment of the many young prodigies in his cohort. Yet, in the subsequent inter-grade competition, he gives his all to lead his team to victory, finally winning the respect of his peers. Through a series of academy assessments and a journey to Mingdu, this group of youths matures amidst their stumbles, leading Tang Wulin to truly grasp the weight of responsibility and the meaning of protection. Meanwhile, his bond with Gu Yuena—a connection that transcends the divide between humans and soul beasts—deepens within the swirling vortex of fate.\n\n\n\nAs the roar of the Dragon King echoes across the continent, can this young man unravel the mystery of his own seals and forge his own path amidst the widening rift between humanity and the soul beasts? A legend of the Dragon King—a tale of growth, bonds, and choices—begins here.\n\n\n\n(Source: Tencent, translated)",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Douluo Dalu III: Longwang Chuanshuo",
+          "In an era of highly advanced soul-tool technology, humanity has conquered the oceans and discovered new continents, pushing the power of soul masters to its zenith. Meanwhile, soul beasts face extinction, driven to the brink by relentless hunting. A Soul Beast King, having slumbered for ten millennia, awakens within the final sanctuary of the Star Dou Great Forest—vowing to lead the remnants of his kind in exacting a bloody reckoning from humanity. The ancient pact between humans and soul beasts now teeters on the verge of collapse.\n\n\n\nThe story’s protagonist, Tang Wulin, is an ordinary youth living on the Douluo Continent. Because his awakened martial soul is the \"Blue Silver Grass\"—widely dismissed as \"useless\"—he has long endured mockery and contempt. Following an accidental injury, he discovers that a Golden Dragon, bound by eighteen layers of seals, lies dormant within him. \"Old Tang\"—a divine consciousness watching over him—warns that unless these eighteen seals are unlocked one by one, the surging power trapped inside will eventually tear his body apart. Burdened by the secret of the Dragon King and a ticking clock on his own life, the young man embarks on a path to grow stronger.\n\n\n\nStarting in the \"Zero Class\" in East Sea City, Tang Wulin grows alongside companions such as Gu Yue, Xie Xie, and Xu Xiaoyan. He joins the Tang Sect, undergoes the rigorous trials of the Heaven Sea Alliance Tournament, and ultimately gains admission to the prestigious Shrek Academy. Entering as a work-study student, he emerges victorious in class assessments to become the monitor of the first-year, class one—a feat that earns him the resentment of the many young prodigies in his cohort. Yet, in the subsequent inter-grade competition, he gives his all to lead his team to victory, finally winning the respect of his peers. Through a series of academy assessments and a journey to Mingdu, this group of youths matures amidst their stumbles, leading Tang Wulin to truly grasp the weight of responsibility and the meaning of protection. Meanwhile, his bond with Gu Yuena—a connection that transcends the divide between humans and soul beasts—deepens within the swirling vortex of fate.\n\n\n\nAs the roar of the Dragon King echoes across the continent, can this young man unravel the mystery of his own seals and forge his own path amidst the widening rift between humanity and the soul beasts? A legend of the Dragon King—a tale of growth, bonds, and choices—begins here.\n\n\n\n(Source: Tencent, translated)"
+        ],
+        "ja": [
+          "斗罗大陆3龙王传说",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "боевые искусства"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65641/fcf5f6e9080b7abccdbe2d3619af8e5d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-65608",
       "ids": {
         "mal": 65608,
+        "anilist": 220722,
         "shikimori": 65608
       },
       "title": "Kuru Hi mo Neko Me~waku",
       "originalTitle": "Kuru Hi mo Neko Me~waku",
-      "alt": "Kuru Hi mo Neko Me~waku",
-      "description": "",
+      "alt": "Kuru Hi mo Neko Me~waku 来る日もねこめ～わく",
+      "description": "Yuriko Murakami is a college student who is repeatedly summoned by evolved bipedal cats living in the future. Having inherited human culture, the cats adore Yuriko and look to her for guidance, but their strange requests lead to a series of peculiar daily encounters.\n\n\n\n(Source: MAL News)",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Kuru Hi mo Neko Me~waku",
+          "Yuriko Murakami is a college student who is repeatedly summoned by evolved bipedal cats living in the future. Having inherited human culture, the cats adore Yuriko and look to her for guidance, but their strange requests lead to a series of peculiar daily encounters.\n\n\n\n(Source: MAL News)"
+        ],
+        "ja": [
+          "来る日もねこめ～わく",
           ""
         ]
       },
@@ -35509,7 +35562,7 @@
         "month": 4,
         "day": null
       },
-      "season": null,
+      "season": "SPRING",
       "type": "TV",
       "genres": [
         "Комедия"
@@ -35522,7 +35575,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-61659",
@@ -36187,6 +36241,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65246",
+      "ids": {
+        "mal": 65246,
+        "shikimori": 65246
+      },
+      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
+      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 2,
+        "day": 19
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Фантастика",
+        "гонки"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-61643",
       "ids": {
         "mal": 61643,
@@ -36218,46 +36312,6 @@
         "исторический"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/61643/e7067d5e29cb18f5710453ccc73c8a70.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65246",
-      "ids": {
-        "mal": 65246,
-        "shikimori": 65246
-      },
-      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
-      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 2,
-        "day": 19
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Фантастика",
-        "гонки"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36308,54 +36362,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65641",
-      "ids": {
-        "mal": 65641,
-        "anilist": 220698,
-        "shikimori": 65641
-      },
-      "title": "Douluo Dalu III: Longwang Chuanshuo",
-      "originalTitle": "Douluo Dalu III: Longwang Chuanshuo",
-      "alt": "Douluo Dalu III: Longwang Chuanshuo 斗罗大陆3龙王传说",
-      "description": "In an era of highly advanced soul-tool technology, humanity has conquered the oceans and discovered new continents, pushing the power of soul masters to its zenith. Meanwhile, soul beasts face extinction, driven to the brink by relentless hunting. A Soul Beast King, having slumbered for ten millennia, awakens within the final sanctuary of the Star Dou Great Forest—vowing to lead the remnants of his kind in exacting a bloody reckoning from humanity. The ancient pact between humans and soul beasts now teeters on the verge of collapse.\n\n\n\nThe story’s protagonist, Tang Wulin, is an ordinary youth living on the Douluo Continent. Because his awakened martial soul is the \"Blue Silver Grass\"—widely dismissed as \"useless\"—he has long endured mockery and contempt. Following an accidental injury, he discovers that a Golden Dragon, bound by eighteen layers of seals, lies dormant within him. \"Old Tang\"—a divine consciousness watching over him—warns that unless these eighteen seals are unlocked one by one, the surging power trapped inside will eventually tear his body apart. Burdened by the secret of the Dragon King and a ticking clock on his own life, the young man embarks on a path to grow stronger.\n\n\n\nStarting in the \"Zero Class\" in East Sea City, Tang Wulin grows alongside companions such as Gu Yue, Xie Xie, and Xu Xiaoyan. He joins the Tang Sect, undergoes the rigorous trials of the Heaven Sea Alliance Tournament, and ultimately gains admission to the prestigious Shrek Academy. Entering as a work-study student, he emerges victorious in class assessments to become the monitor of the first-year, class one—a feat that earns him the resentment of the many young prodigies in his cohort. Yet, in the subsequent inter-grade competition, he gives his all to lead his team to victory, finally winning the respect of his peers. Through a series of academy assessments and a journey to Mingdu, this group of youths matures amidst their stumbles, leading Tang Wulin to truly grasp the weight of responsibility and the meaning of protection. Meanwhile, his bond with Gu Yuena—a connection that transcends the divide between humans and soul beasts—deepens within the swirling vortex of fate.\n\n\n\nAs the roar of the Dragon King echoes across the continent, can this young man unravel the mystery of his own seals and forge his own path amidst the widening rift between humanity and the soul beasts? A legend of the Dragon King—a tale of growth, bonds, and choices—begins here.\n\n\n\n(Source: Tencent, translated)",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Douluo Dalu III: Longwang Chuanshuo",
-          "In an era of highly advanced soul-tool technology, humanity has conquered the oceans and discovered new continents, pushing the power of soul masters to its zenith. Meanwhile, soul beasts face extinction, driven to the brink by relentless hunting. A Soul Beast King, having slumbered for ten millennia, awakens within the final sanctuary of the Star Dou Great Forest—vowing to lead the remnants of his kind in exacting a bloody reckoning from humanity. The ancient pact between humans and soul beasts now teeters on the verge of collapse.\n\n\n\nThe story’s protagonist, Tang Wulin, is an ordinary youth living on the Douluo Continent. Because his awakened martial soul is the \"Blue Silver Grass\"—widely dismissed as \"useless\"—he has long endured mockery and contempt. Following an accidental injury, he discovers that a Golden Dragon, bound by eighteen layers of seals, lies dormant within him. \"Old Tang\"—a divine consciousness watching over him—warns that unless these eighteen seals are unlocked one by one, the surging power trapped inside will eventually tear his body apart. Burdened by the secret of the Dragon King and a ticking clock on his own life, the young man embarks on a path to grow stronger.\n\n\n\nStarting in the \"Zero Class\" in East Sea City, Tang Wulin grows alongside companions such as Gu Yue, Xie Xie, and Xu Xiaoyan. He joins the Tang Sect, undergoes the rigorous trials of the Heaven Sea Alliance Tournament, and ultimately gains admission to the prestigious Shrek Academy. Entering as a work-study student, he emerges victorious in class assessments to become the monitor of the first-year, class one—a feat that earns him the resentment of the many young prodigies in his cohort. Yet, in the subsequent inter-grade competition, he gives his all to lead his team to victory, finally winning the respect of his peers. Through a series of academy assessments and a journey to Mingdu, this group of youths matures amidst their stumbles, leading Tang Wulin to truly grasp the weight of responsibility and the meaning of protection. Meanwhile, his bond with Gu Yuena—a connection that transcends the divide between humans and soul beasts—deepens within the swirling vortex of fate.\n\n\n\nAs the roar of the Dragon King echoes across the continent, can this young man unravel the mystery of his own seals and forge his own path amidst the widening rift between humanity and the soul beasts? A legend of the Dragon King—a tale of growth, bonds, and choices—begins here.\n\n\n\n(Source: Tencent, translated)"
-        ],
-        "ja": [
-          "斗罗大陆3龙王传说",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65641/fcf5f6e9080b7abccdbe2d3619af8e5d.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
     },
     {
       "id": "mal-64424",
@@ -37128,6 +37134,53 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65653",
+      "ids": {
+        "mal": 65653,
+        "anilist": 220733,
+        "shikimori": 65653
+      },
+      "title": "Порочные рыцари и пушистые принцессы, жизнь в замке и маленьком домике",
+      "originalTitle": "Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi",
+      "alt": "Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち",
+      "description": "The knight Lux fully intended to decline the engagement to Princess Cronya, despite the request coming from her father, the king himself. However, upon arriving, he’s surprised to find that the princess is a bit eccentric, living in an old, run-down castle. Soon, they discover they share a secret and begin a new life together—building tiny homes for fairies!\n\n\n\n(Source: Manga UP! Global)",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Hinekure Kishi to Fuwafuwa Himesama: Kojougurashi to Chiisana Ouchi",
+          "The knight Lux fully intended to decline the engagement to Princess Cronya, despite the request coming from her father, the king himself. However, upon arriving, he’s surprised to find that the princess is a bit eccentric, living in an old, run-down castle. Soon, they discover they share a secret and begin a new life together—building tiny homes for fairies!\n\n\n\n(Source: Manga UP! Global)"
+        ],
+        "ja": [
+          "ひねくれ騎士とふわふわ姫様 古城暮らしと小さなおうち",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Сёнен",
+        "Фэнтези",
+        "Повседневность"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65653/d7bc902b80ade90f8cda57d7f5c0dfdb.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     }
   ],
   "aliases": {
