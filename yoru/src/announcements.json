@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T09:53:01.539Z",
+  "updatedAt": "2026-12-16T05:38:20.636Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.14,
+      "audienceRating": 7.16,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -337,6 +337,45 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65422",
+      "ids": {
+        "mal": 65422,
+        "shikimori": 65422
+      },
+      "title": "Интересный приятель",
+      "originalTitle": "Wondering Mate",
+      "alt": "Wondering Mate",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Wondering Mate",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 16
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65422/85fec19b6dc1e316f139ff31e22e861b.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "airing",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": true,
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
@@ -726,50 +765,6 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": null
-    },
-    {
-      "id": "mal-61035",
-      "ids": {
-        "mal": 61035,
-        "anilist": 186822
-      },
-      "title": "Ki ni Natteru Hito ga Otoko ja Nakatta",
-      "originalTitle": "Ki ni Natteru Hito ga Otoko ja Nakatta",
-      "alt": "The Guy She Was Interested In Wasn't a Guy At All 気になってる人が男じゃなかった",
-      "description": "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He's got an air of mystery about him, great style, and an impeccable music taste. Little does she know—this supposedly male employee is actually her female classmate Mitsuki! Mitsuki generally keeps to herself, but since her seat is right next to Aya's, she can't help but be extremely aware of the other's crush. Revealing the truth is out of the question for Mitsuki—but perhaps getting closer to Aya wouldn't be so bad...\n\n\n\n(Source: Yen Press)",
-      "descriptionLanguage": "en",
-      "translations": {
-        "en": [
-          "The Guy She Was Interested In Wasn't a Guy At All",
-          "Fashionable and upbeat high schooler Aya falls head over heels for an employee at a local CD shop. He's got an air of mystery about him, great style, and an impeccable music taste. Little does she know—this supposedly male employee is actually her female classmate Mitsuki! Mitsuki generally keeps to herself, but since her seat is right next to Aya's, she can't help but be extremely aware of the other's crush. Revealing the truth is out of the question for Mitsuki—but perhaps getting closer to Aya wouldn't be so bad...\n\n\n\n(Source: Yen Press)"
-        ],
-        "ja": [
-          "気になってる人が男じゃなかった",
-          ""
-        ]
-      },
-      "year": 2027,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 8
-      },
-      "season": "WINTER",
-      "type": "TV",
-      "genres": [
-        "Музыка",
-        "Романтика"
-      ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186822-B2zr3LYps5Zh.png",
-      "banner": null,
-      "audienceRating": 0,
-      "popularity": 43127,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
     },
     {
       "id": "mal-64516",
@@ -1502,7 +1497,7 @@
         "anilist": 197620,
         "shikimori": 65066
       },
-      "title": "Sekiro: No Defeat (TV)",
+      "title": "Сэкиро: Без поражения",
       "originalTitle": "Sekiro: No Defeat (TV)",
       "alt": "Sekiro: No Defeat (TV) Sekiro: No Defeat SEKIRO: NO DEFEAT",
       "description": "The time is Sengoku.\n\n\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth and ancient mystery. Two decades after Sword Saint Isshin Ashina reclaimed the region in a brutal coup, a new threat emerges from within: The Interior Ministry. Desperate to protect his homeland, Isshin's grandson Genichiro turns to forbidden powers. The only hope lies in a kidnapped boy — the Divine Heir — and his silent protector: a loyal shinobi known only as Sekiro.\n\n\n\nThis is the story of a lord and his retainer — and their quest to restore balance to a nation on the edge.\n\n\n\n(Source: Crunchyroll)",
@@ -1722,7 +1717,7 @@
         "Школа",
         "командный спорт"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/58967/1e0d6c0b1636ce37f4a8bb2c7968dd17.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/58967/64469b2a8d409d295acd3560164d4f87.jpeg",
       "audienceRating": 0,
       "popularity": 22829,
       "status": "announced",
@@ -3155,7 +3150,7 @@
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx126016-9PaIQHxFyyho.png",
       "banner": null,
       "audienceRating": 0,
-      "popularity": 14695,
+      "popularity": 14700,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -6248,7 +6243,7 @@
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b114441-DkWOy3ykZxmt.png",
       "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/114441-AZcxoW9W4YaG.jpg",
       "audienceRating": 0,
-      "popularity": 6680,
+      "popularity": 6695,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -7467,7 +7462,7 @@
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101635-AeukManfmb3t.jpg",
       "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/101635-UGRWsNdmVxts.jpg",
       "audienceRating": 0,
-      "popularity": 5363,
+      "popularity": 5364,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -7981,7 +7976,7 @@
       ],
       "image": "https://shikimori.io/uploads/poster/animes/36419/200a7d77c56ceb002303267e587315ff.jpeg",
       "audienceRating": 0,
-      "popularity": 4720,
+      "popularity": 4721,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -8304,7 +8299,7 @@
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx115566-njgO3GadFJcA.png",
       "banner": null,
       "audienceRating": 0,
-      "popularity": 4345,
+      "popularity": 4348,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -8483,7 +8478,7 @@
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63997/16f0c739bbf9b2393d5f2684d4737c9e.jpeg",
       "audienceRating": 0,
-      "popularity": 4239,
+      "popularity": 4256,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -8969,6 +8964,52 @@
       "banner": null
     },
     {
+      "id": "mal-56837",
+      "ids": {
+        "mal": 56837,
+        "anilist": 110275,
+        "shikimori": 56837
+      },
+      "title": "Сэнкоролл 3",
+      "originalTitle": "Cencoroll 3",
+      "alt": "Cencoroll 3 センコロール 3",
+      "description": "Третий фильм в серии «Сэнкоролл».",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Cencoroll 3",
+          "Director Atsuya Uki announced on the opening day of the Cencoroll Connect film screenings in Tokyo that production on the Cencoroll 3 sequel has been green-lit. He also presented a teaser still from the upcoming sequel. \n\n\n(Source Anime News Network)"
+        ],
+        "ja": [
+          "センコロール 3",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Экшен",
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/56837/58954ca6a8c8645e2f6843f62420f179.jpeg",
+      "audienceRating": 0,
+      "popularity": 3884,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-62483",
       "ids": {
         "mal": 62483,
@@ -9014,52 +9055,6 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/198728-1l9S59E7b5QI.jpg"
-    },
-    {
-      "id": "mal-56837",
-      "ids": {
-        "mal": 56837,
-        "anilist": 110275,
-        "shikimori": 56837
-      },
-      "title": "Сэнкоролл 3",
-      "originalTitle": "Cencoroll 3",
-      "alt": "Cencoroll 3 センコロール 3",
-      "description": "Третий фильм в серии «Сэнкоролл».",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Cencoroll 3",
-          "Director Atsuya Uki announced on the opening day of the Cencoroll Connect film screenings in Tokyo that production on the Cencoroll 3 sequel has been green-lit. He also presented a teaser still from the upcoming sequel. \n\n\n(Source Anime News Network)"
-        ],
-        "ja": [
-          "センコロール 3",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Экшен",
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/56837/58954ca6a8c8645e2f6843f62420f179.jpeg",
-      "audienceRating": 0,
-      "popularity": 3880,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
     },
     {
       "id": "mal-64599",
@@ -9377,7 +9372,7 @@
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6504-hZ8PYSEFN8l7.jpg",
       "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6504-gHr7UdQ57oD1.jpg",
       "audienceRating": 0,
-      "popularity": 3578,
+      "popularity": 3582,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -9395,7 +9390,7 @@
       "title": "О служебной жизни Мацурики",
       "originalTitle": "Matsurika Kanriden",
       "alt": "Matsurika Kanriden 茉莉花官吏伝",
-      "description": "Мацурика Ко, придворная дама императорского дворца, обладает особым талантом — великолепной памятью. Однажды её просят выступить в роли партнёрши для тренировочной встречи знатного господина перед смотринами, и каково же её удивление, когда она узнаёт, что её партнёр — не кто иной, как сам император Хакуё, пожелавший опробовать формат брачных смотрин. Впечатлённый её способностями, император неожиданно заявляет: «Сначала сдай императорский экзамен». Так начинается история девушки, замеченной самим императором, — история в духе китайской Золушки.",
+      "description": "Мацурика Ко родилась простолюдинкой, но обладала одним тихим талантом, о котором знала только она сама: памятью, что цепко удерживала каждую мелочь, каждое лицо, каждое слово. Этот дар привёл её в императорский дворец, где она служила одной из многих придворных дам, старательно держась в тени и не высовываясь.\nОднажды ей поручают нелепое задание: заменить кого-то на тренировочной встрече перед смотринами, разыграв роль невесты для сына знатного рода. Мацурика приходит в назначенное место и обнаруживает, что «жених» — не какой-то там наследник, а сам император Хакуё, пожелавший испытать формат брачных смотрин на себе. Во время встречи происходит уличная кража, и Мацурика с поразительной точностью восстанавливает приметы преступника, чем привлекает внимание императора.\nХакуё впечатлён. Вместо того чтобы приблизить её к себе, он бросает ей вызов: «Сначала сдай императорский экзамен». Так для девушки, чьим единственным желанием было спокойное существование, начинается путь, полный испытаний, интриг и неожиданных встреч.",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
@@ -10405,7 +10400,7 @@
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110356-Fow4Yl6xiASX.jpg",
       "banner": null,
       "audienceRating": 0,
-      "popularity": 2985,
+      "popularity": 2986,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -10738,7 +10733,7 @@
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/99839-aaXe8aEMoVkE.jpg",
       "banner": null,
       "audienceRating": 0,
-      "popularity": 2783,
+      "popularity": 2782,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -11793,7 +11788,7 @@
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx120815-pnpY4m3g15JJ.jpg",
       "banner": null,
       "audienceRating": 0,
-      "popularity": 2277,
+      "popularity": 2278,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -12605,6 +12600,50 @@
       "banner": null
     },
     {
+      "id": "anilist-121998",
+      "ids": {
+        "mal": null,
+        "anilist": 121998
+      },
+      "title": "Long Xin Shaonü",
+      "originalTitle": "Long Xin Shaonü",
+      "alt": "龙心少女",
+      "description": "In a cursed city, a human girl who holds the power of the giant dragon, shifts between light and darkness.\n\n\n\n(Source: Studio Tumble Youtube Channel, edited)",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "Long Xin Shaonü",
+          "In a cursed city, a human girl who holds the power of the giant dragon, shifts between light and darkness.\n\n\n\n(Source: Studio Tumble Youtube Channel, edited)"
+        ],
+        "ja": [
+          "龙心少女",
+          ""
+        ]
+      },
+      "year": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фэнтези"
+      ],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx121998-LTgfL3XonOr6.png",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/121998-hMpKrHhls9Fc.jpg",
+      "audienceRating": 0,
+      "popularity": 2026,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-63573",
       "ids": {
         "mal": 63573,
@@ -12614,7 +12653,7 @@
       "title": "Книги, купленные за счёт налогов",
       "originalTitle": "Zeikin de Katta Hon",
       "alt": "Zeikin de Katta Hon 税金で買った本",
-      "description": "Киити Исидайра — трудный подросток, который впервые с начальной школы заглянул в библиотеку. Там он выяснил, что за ним всё ещё числится книга, взятая десять лет назад и так и не возвращённая. В итоге ему пришлось устроиться в библиотеку на подработку, чтобы отработать долг. Так начинается манга, после прочтения которой обязательно захочется сходить в библиотеку.",
+      "description": "Киити Исидайра — старшеклассник, чей облик и манеры кричат «хулиган»: короткая стрижка, тяжёлый взгляд, привычка огрызаться. Когда он впервые за долгие годы переступает порог публичной библиотеки, выясняется, что десять лет назад он взял книгу и так её и не вернул. Книга потеряна, а значит, её нужно возместить — ведь она была куплена на налоги всех жителей.\nТак Киити становится сначала частым гостем, а потом и подработчиком в библиотеке. Под руководством Саяки Хаясэмару, библиотекаря с мягким голосом и обширными знаниями, и Сатоюки Сираи, внушительного силача, некогда бывшего хрупким книжником, он погружается в мир, о котором раньше не задумывался",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
@@ -12698,50 +12737,6 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": null
-    },
-    {
-      "id": "anilist-121998",
-      "ids": {
-        "mal": null,
-        "anilist": 121998
-      },
-      "title": "Long Xin Shaonü",
-      "originalTitle": "Long Xin Shaonü",
-      "alt": "龙心少女",
-      "description": "In a cursed city, a human girl who holds the power of the giant dragon, shifts between light and darkness.\n\n\n\n(Source: Studio Tumble Youtube Channel, edited)",
-      "descriptionLanguage": "en",
-      "translations": {
-        "en": [
-          "Long Xin Shaonü",
-          "In a cursed city, a human girl who holds the power of the giant dragon, shifts between light and darkness.\n\n\n\n(Source: Studio Tumble Youtube Channel, edited)"
-        ],
-        "ja": [
-          "龙心少女",
-          ""
-        ]
-      },
-      "year": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези"
-      ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx121998-LTgfL3XonOr6.png",
-      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/121998-hMpKrHhls9Fc.jpg",
-      "audienceRating": 0,
-      "popularity": 2020,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
     },
     {
       "id": "mal-63424",
@@ -14540,7 +14535,7 @@
       "translations": {
         "en": [
           "Love Live! Nijigasaki Gakuen School Idol Doukoukai: Kanketsu-hen Saishuushou",
-          "The final in the trilogy of Love Live! Nijigasaki Gakuen School Idol Doukoukai films that continues the story beyond season two and the OVA."
+          "The finale in the trilogy of Love Live! Nijigasaki Gakuen School Idol Doukoukai films that concludes the story."
         ],
         "ja": [
           "ラブライブ！虹ヶ咲学園スクールアイドル同好会 完結編 最終章",
@@ -14554,7 +14549,7 @@
         "month": 2,
         "day": 5
       },
-      "season": null,
+      "season": "WINTER",
       "type": "MOVIE",
       "genres": [
         "Повседневность",
@@ -14626,39 +14621,39 @@
       "id": "mal-64731",
       "ids": {
         "mal": 64731,
-        "anilist": 214725
+        "anilist": 214725,
+        "shikimori": 64731
       },
-      "title": "Digimon (Shinsaku Anime)",
-      "originalTitle": "Digimon (Shinsaku Anime)",
-      "alt": "デジモン (新作アニメ)",
-      "description": "Digimon new anime project.\n\n\n\nNote: Title and Relations are provisional and will be updated when more info is announced.",
-      "descriptionLanguage": "en",
+      "title": "Дигимон",
+      "originalTitle": "Digimon Ao no Akashi",
+      "alt": "Digimon Ao no Akashi Digimon Crest Azul デジモンアオノアカシ",
+      "description": "A world where humans and Digimon live together.\n\n\n\nThe Tsukuyomi Private Tamer Academy, established by the Four Great Noble Houses—the four chosen lineages possessing Crests that evolve Digimon—is a prestigious elite school where talented boys and girls hone their skills alongside their partner Digimon.\n\n\n\nThe mysterious transfer student Aochika Utsugi and his partner Digimon, Doppelmon, arrive at the academy.\n\n\n\nHe enters the Knight Dorm, the weakest at the academy. Its members are Kasumi Shidare, who cannot evolve her partner despite being of noble lineage; Oboro Tsuji, who has a cold attitude and hides his true feelings; and the genius girl Yamame Yukishiro, who is bad at socializing.\n\n\n\nAochika and Doppelmon aim to become the top: \"the first star\" of Tsukuyomi Private Tamer Academy alongside their new companions, each with their own quirks.\n\n\n\nHowever, Aochika had his secrets. He possesses a fifth Crest that does not belong to any of the Four Great Noble Houses. He also made a certain precious promise with Doppelmon.\n\n\n\nWhy do the \"Crests\" cause Digimon to evolve?\nWhat secrets do Aochika, Doppelmon, and the Academy hold?\n\n\n\nAmidst the dazzling days of their youth, Aochika and Doppelmon set out to find their way in the world...\n\n\n\n(Source: Digimon Crest Azul Official Website)",
+      "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Digimon (Shinsaku Anime)",
-          "Digimon new anime project.\n\n\n\nNote: Title and Relations are provisional and will be updated when more info is announced."
+          "Digimon Ao no Akashi",
+          "A world where humans and Digimon live together.\n\n\n\nThe Tsukuyomi Private Tamer Academy, established by the Four Great Noble Houses—the four chosen lineages possessing Crests that evolve Digimon—is a prestigious elite school where talented boys and girls hone their skills alongside their partner Digimon.\n\n\n\nThe mysterious transfer student Aochika Utsugi and his partner Digimon, Doppelmon, arrive at the academy.\n\n\n\nHe enters the Knight Dorm, the weakest at the academy. Its members are Kasumi Shidare, who cannot evolve her partner despite being of noble lineage; Oboro Tsuji, who has a cold attitude and hides his true feelings; and the genius girl Yamame Yukishiro, who is bad at socializing.\n\n\n\nAochika and Doppelmon aim to become the top: \"the first star\" of Tsukuyomi Private Tamer Academy alongside their new companions, each with their own quirks.\n\n\n\nHowever, Aochika had his secrets. He possesses a fifth Crest that does not belong to any of the Four Great Noble Houses. He also made a certain precious promise with Doppelmon.\n\n\n\nWhy do the \"Crests\" cause Digimon to evolve?\nWhat secrets do Aochika, Doppelmon, and the Academy hold?\n\n\n\nAmidst the dazzling days of their youth, Aochika and Doppelmon set out to find their way in the world...\n\n\n\n(Source: Digimon Crest Azul Official Website)"
         ],
         "ja": [
-          "デジモン (新作アニメ)",
+          "デジモンアオノアカシ",
           ""
         ]
       },
       "year": 2027,
+      "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
-        "day": null
+        "month": 4,
+        "day": 4
       },
-      "season": null,
-      "type": "",
+      "season": "SPRING",
+      "type": "TV",
       "genres": [
         "Экшен",
-        "Приключения",
         "Фэнтези",
-        "Фантастика"
+        "Школа"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214725-mEFQHdswYkwU.png",
-      "banner": null,
+      "image": "https://shikimori.io/uploads/poster/animes/64731/7f768bc4bc16877c6a6846e22928a3e0.jpeg",
       "audienceRating": 0,
       "popularity": 1389,
       "status": "announced",
@@ -14666,7 +14661,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-65539",
@@ -16850,13 +16846,13 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
+        "month": 4,
         "day": null
       },
-      "season": null,
+      "season": "SPRING",
       "type": "TV",
       "genres": [],
-      "image": "https://shikimori.io/uploads/poster/animes/64354/26b9ccd2f57a75aba82f32fa04ea1cc6.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/64354/4619d5ab000562224bf533721dc6924a.jpeg",
       "audienceRating": 0,
       "popularity": 967,
       "status": "announced",
@@ -17657,6 +17653,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "anilist-112932",
+      "ids": {
+        "mal": null,
+        "anilist": 112932
+      },
+      "title": "Onmyou Hyakki Monogatari",
+      "originalTitle": "Onmyou Hyakki Monogatari",
+      "alt": "陰陽百鬼物語",
+      "description": "",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "Onmyou Hyakki Monogatari",
+          ""
+        ],
+        "ja": [
+          "陰陽百鬼物語",
+          ""
+        ]
+      },
+      "year": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b112932-cLp5VIXLL1Pa.jpg",
+      "banner": null,
+      "audienceRating": 0,
+      "popularity": 743,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-50405",
       "ids": {
         "mal": 50405,
@@ -17708,47 +17745,6 @@
       "banner": null
     },
     {
-      "id": "anilist-112932",
-      "ids": {
-        "mal": null,
-        "anilist": 112932
-      },
-      "title": "Onmyou Hyakki Monogatari",
-      "originalTitle": "Onmyou Hyakki Monogatari",
-      "alt": "陰陽百鬼物語",
-      "description": "",
-      "descriptionLanguage": "en",
-      "translations": {
-        "en": [
-          "Onmyou Hyakki Monogatari",
-          ""
-        ],
-        "ja": [
-          "陰陽百鬼物語",
-          ""
-        ]
-      },
-      "year": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b112932-cLp5VIXLL1Pa.jpg",
-      "banner": null,
-      "audienceRating": 0,
-      "popularity": 742,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-35854",
       "ids": {
         "mal": 35854,
@@ -17794,16 +17790,17 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "anilist-220983",
+      "id": "mal-65737",
       "ids": {
-        "mal": null,
-        "anilist": 220983
+        "mal": 65737,
+        "anilist": 220983,
+        "shikimori": 65737
       },
-      "title": "Exorcist no Kiyoshi-kun",
+      "title": "Экзорцист Киёси",
       "originalTitle": "Exorcist no Kiyoshi-kun",
-      "alt": "悪祓士のキヨシくん",
+      "alt": "Exorcist no Kiyoshi-kun 悪祓士のキヨシくん",
       "description": "The most powerful exorcist in history--Kiyoshi! In order to protect that which is precious to him, Kiyoshi has attained ultimate strength. But he has a secret he can't tell anyone... Become a sword that slays evil! Become a shield that protects the weak! It all comes together in this new dramatic exorcist battle comedy series!\n\n\n\n(Source: MANGA Plus)",
-      "descriptionLanguage": "en",
+      "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Exorcist no Kiyoshi-kun",
@@ -17815,6 +17812,7 @@
         ]
       },
       "year": null,
+      "airedAt": null,
       "releaseDate": {
         "year": null,
         "month": null,
@@ -17823,12 +17821,13 @@
       "season": null,
       "type": "TV",
       "genres": [
+        "Сёнен",
         "Экшен",
         "Комедия",
-        "Сверхъестественное"
+        "Сверхъестественное",
+        "гэг юмор"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220983-WANymrTlsFAj.jpg",
-      "banner": null,
+      "image": "https://shikimori.io/uploads/poster/animes/65737/9cedafa59be20b4d4f50bf980e2ee68c.jpeg",
       "audienceRating": 0,
       "popularity": 731,
       "status": "announced",
@@ -17836,7 +17835,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-64712",
@@ -27345,7 +27345,7 @@
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx122510-JI5EKFr88yZ2.png",
       "banner": null,
       "audienceRating": 0,
-      "popularity": 122,
+      "popularity": 123,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -27471,8 +27471,8 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2026,
-        "month": null,
-        "day": null
+        "month": 12,
+        "day": 27
       },
       "season": null,
       "type": "ONA",
@@ -29319,6 +29319,49 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "anilist-122571",
+      "ids": {
+        "mal": null,
+        "anilist": 122571
+      },
+      "title": "Daihao: Chise",
+      "originalTitle": "Daihao: Chise",
+      "alt": "代号:赤色",
+      "description": "",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "Daihao: Chise",
+          ""
+        ],
+        "ja": [
+          "代号:赤色",
+          ""
+        ]
+      },
+      "year": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фантастика"
+      ],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx122571-uOr89rvLHnTT.png",
+      "banner": null,
+      "audienceRating": 0,
+      "popularity": 87,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-49983",
       "ids": {
         "mal": 49983,
@@ -29493,49 +29536,6 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": null
-    },
-    {
-      "id": "anilist-122571",
-      "ids": {
-        "mal": null,
-        "anilist": 122571
-      },
-      "title": "Daihao: Chise",
-      "originalTitle": "Daihao: Chise",
-      "alt": "代号:赤色",
-      "description": "",
-      "descriptionLanguage": "en",
-      "translations": {
-        "en": [
-          "Daihao: Chise",
-          ""
-        ],
-        "ja": [
-          "代号:赤色",
-          ""
-        ]
-      },
-      "year": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фантастика"
-      ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx122571-uOr89rvLHnTT.png",
-      "banner": null,
-      "audienceRating": 0,
-      "popularity": 86,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
     },
     {
       "id": "anilist-153451",
@@ -34572,49 +34572,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65737",
-      "ids": {
-        "mal": 65737,
-        "shikimori": 65737
-      },
-      "title": "Экзорцист Киёси",
-      "originalTitle": "Exorcist no Kiyoshi-kun",
-      "alt": "Exorcist no Kiyoshi-kun",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Exorcist no Kiyoshi-kun",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Сёнен",
-        "Экшен",
-        "Комедия",
-        "Сверхъестественное",
-        "гэг юмор"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65737/9cedafa59be20b4d4f50bf980e2ee68c.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-60917",
       "ids": {
         "mal": 60917,
@@ -35359,46 +35316,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65247",
-      "ids": {
-        "mal": 65247,
-        "shikimori": 65247
-      },
-      "title": "Кибер-Формула ГПИкс нового времени: Асурада",
-      "originalTitle": "Future GPX Cyber Formula Asurada",
-      "alt": "Future GPX Cyber Formula Asurada",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Future GPX Cyber Formula Asurada",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 2,
-        "day": 19
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Фантастика",
-        "гонки"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65247/74288e386630adc0ef79e6b76c1ffa3e.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-63989",
       "ids": {
         "mal": 63989,
@@ -35432,6 +35349,46 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63989/ff13e727289858a977292c18c1f6625e.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65247",
+      "ids": {
+        "mal": 65247,
+        "shikimori": 65247
+      },
+      "title": "Кибер-Формула ГПИкс нового времени: Асурада",
+      "originalTitle": "Future GPX Cyber Formula Asurada",
+      "alt": "Future GPX Cyber Formula Asurada",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Future GPX Cyber Formula Asurada",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 2,
+        "day": 19
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Фантастика",
+        "гонки"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65247/74288e386630adc0ef79e6b76c1ffa3e.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35514,6 +35471,50 @@
         "Сверхъестественное"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62211/ee4d1d9effc6f08b3d67009b55e6663f.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62748",
+      "ids": {
+        "mal": 62748,
+        "shikimori": 62748
+      },
+      "title": "Звёздные врата",
+      "originalTitle": "Xing Men",
+      "alt": "Xing Men",
+      "description": "Путь мести, свидетельство духа военного мира.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Xing Men",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 31
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "тайна",
+        "Триллер",
+        "городское фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62748/dbad5b6ba41b60c0995a44bde00d792b.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35688,19 +35689,19 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62748",
+      "id": "mal-62722",
       "ids": {
-        "mal": 62748,
-        "shikimori": 62748
+        "mal": 62722,
+        "shikimori": 62722
       },
-      "title": "Звёздные врата",
-      "originalTitle": "Xing Men",
-      "alt": "Xing Men",
-      "description": "Путь мести, свидетельство духа военного мира.",
+      "title": "Огни морских глубин",
+      "originalTitle": "Shenhai Yujin",
+      "alt": "Shenhai Yujin",
+      "description": "Этот мир погрузился во мрак. В тот день, когда всё заволокло туманом, обычный человек по имени Чжоу Мин перенёсся в другое тело и стал капитаном корабля-призрака — ужасающего божества, известного как «Движущийся Бич».\nЦивилизация рухнула. Старый порядок исчез, и единственными островками жизни посреди бескрайнего океана остались изолированные города-государства. За их пределами, в густом тумане, обитают жуткие видения и чудовища, а тени прошлого скрываются в морской пучине, готовые поглотить умирающий мир. Мир, где грань между реальностью и безумием почти стёрта, а стимпанк переплетается с элементами жути и лавкрафтовских ужасов.\nНовоявленному капитану Дункану и его разношёрстной команде предстоит бороздить опасные воды, раскрывая мрачные тайны этого мира. Однако у нового капитана есть одна маленькая проблема... кто-нибудь знает, как управлять этим кораблём?",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Xing Men",
+          "Shenhai Yujin",
           ""
         ]
       },
@@ -35708,20 +35709,17 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2026,
-        "month": 12,
-        "day": 31
+        "month": null,
+        "day": null
       },
       "season": null,
       "type": "ONA",
       "genres": [
         "Экшен",
         "Приключения",
-        "Фэнтези",
-        "тайна",
-        "Триллер",
-        "городское фэнтези"
+        "Фэнтези"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/62748/dbad5b6ba41b60c0995a44bde00d792b.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/62722/b29d9a0821034ddde87a54d044c7c231.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35762,47 +35760,6 @@
         "Фантастика"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/51389/398e23957d1bfe9864c82d222d6e3e74.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-62722",
-      "ids": {
-        "mal": 62722,
-        "shikimori": 62722
-      },
-      "title": "Огни морских глубин",
-      "originalTitle": "Shenhai Yujin",
-      "alt": "Shenhai Yujin",
-      "description": "Этот мир погрузился во мрак. В тот день, когда всё заволокло туманом, обычный человек по имени Чжоу Мин перенёсся в другое тело и стал капитаном корабля-призрака — ужасающего божества, известного как «Движущийся Бич».\nЦивилизация рухнула. Старый порядок исчез, и единственными островками жизни посреди бескрайнего океана остались изолированные города-государства. За их пределами, в густом тумане, обитают жуткие видения и чудовища, а тени прошлого скрываются в морской пучине, готовые поглотить умирающий мир. Мир, где грань между реальностью и безумием почти стёрта, а стимпанк переплетается с элементами жути и лавкрафтовских ужасов.\nНовоявленному капитану Дункану и его разношёрстной команде предстоит бороздить опасные воды, раскрывая мрачные тайны этого мира. Однако у нового капитана есть одна маленькая проблема... кто-нибудь знает, как управлять этим кораблём?",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Shenhai Yujin",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62722/b29d9a0821034ddde87a54d044c7c231.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36356,6 +36313,48 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-63992",
+      "ids": {
+        "mal": 63992,
+        "shikimori": 63992
+      },
+      "title": "Глупая игра богов",
+      "originalTitle": "Zhu Shen Yu Xi",
+      "alt": "Zhu Shen Yu Xi",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Zhu Shen Yu Xi",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "психологическое"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/63992/db7716e42f33838910464a4ac7eba414.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62709",
       "ids": {
         "mal": 62709,
@@ -36439,48 +36438,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-63992",
-      "ids": {
-        "mal": 63992,
-        "shikimori": 63992
-      },
-      "title": "Глупая игра богов",
-      "originalTitle": "Zhu Shen Yu Xi",
-      "alt": "Zhu Shen Yu Xi",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Zhu Shen Yu Xi",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "психологическое"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/63992/db7716e42f33838910464a4ac7eba414.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-62793",
       "ids": {
         "mal": 62793,
@@ -36511,6 +36468,46 @@
         "Фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62793/e2de75231d309400781d463a83ba53c5.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-63994",
+      "ids": {
+        "mal": 63994,
+        "shikimori": 63994
+      },
+      "title": "Непревзойдённый под небесами: Дрейфующий ледяной город",
+      "originalTitle": "Tianxia Wushuang: Fubing Cheng Pian",
+      "alt": "Tianxia Wushuang: Fubing Cheng Pian",
+      "description": "Король возвращается, не имеющий себе равных в мире! Это история о падении на дно и возвращении на вершину.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Tianxia Wushuang: Fubing Cheng Pian",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "видеоигры"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/63994/6664b4a6135226f4758a1fa73b8bdac4.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36553,46 +36550,6 @@
         "пародия"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62222/3036ec491273bf62224d509466b44f86.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-63994",
-      "ids": {
-        "mal": 63994,
-        "shikimori": 63994
-      },
-      "title": "Непревзойдённый под небесами: Дрейфующий ледяной город",
-      "originalTitle": "Tianxia Wushuang: Fubing Cheng Pian",
-      "alt": "Tianxia Wushuang: Fubing Cheng Pian",
-      "description": "Король возвращается, не имеющий себе равных в мире! Это история о падении на дно и возвращении на вершину.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Tianxia Wushuang: Fubing Cheng Pian",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "видеоигры"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/63994/6664b4a6135226f4758a1fa73b8bdac4.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37588,45 +37545,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65422",
-      "ids": {
-        "mal": 65422,
-        "shikimori": 65422
-      },
-      "title": "Интересный приятель",
-      "originalTitle": "Wondering Mate",
-      "alt": "Wondering Mate",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Wondering Mate",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 16
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65422/85fec19b6dc1e316f139ff31e22e861b.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65526",
       "ids": {
         "mal": 65526,
@@ -37767,6 +37685,8 @@
     "mal-62958": "mal-62958",
     "anilist-220953": "mal-65703",
     "mal-62312": "mal-65066",
-    "mal-65170": "mal-65170"
+    "mal-65170": "mal-65170",
+    "mal-61035": "mal-61035",
+    "anilist-220983": "mal-65737"
   }
 }
