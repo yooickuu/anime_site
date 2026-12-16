@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T16:51:43.824Z",
+  "updatedAt": "2026-12-16T23:50:06.517Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.16,
+      "audienceRating": 7.18,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -305,12 +305,12 @@
       "title": "Tirori Mix (2026)",
       "originalTitle": "Tirori Mix (2026)",
       "alt": "ティロリミックス (2026)",
-      "description": "The 2026 animated music video from McDonald's: a special mashup called Tirori Mix featuring songs by FRUITS ZIPPER, BABYMETAL, PinocchioP feat. Hatsune Miku, and Mikito-P ft. Kiyoharu along with the sounds of a McDonald's fryer chime as the backing beat.",
+      "description": "The 2026 animated music video from McDonald's: a special mashup called Tirori Mix featuring the songs \"Watashi no Ichiban Kawaii Tokoro\" by FRUITS ZIPPER, \"Megitsune\" by BABYMETAL, \"Kamippoi na\" by PinocchioP feat. Hatsune Miku, and \"Roki\" by mikitoP feat. Kiyoharu along with the sounds of a McDonald's fryer chime as the backing beat.",
       "descriptionLanguage": "en",
       "translations": {
         "en": [
           "Tirori Mix (2026)",
-          "The 2026 animated music video from McDonald's: a special mashup called Tirori Mix featuring songs by FRUITS ZIPPER, BABYMETAL, PinocchioP feat. Hatsune Miku, and Mikito-P ft. Kiyoharu along with the sounds of a McDonald's fryer chime as the backing beat."
+          "The 2026 animated music video from McDonald's: a special mashup called Tirori Mix featuring the songs \"Watashi no Ichiban Kawaii Tokoro\" by FRUITS ZIPPER, \"Megitsune\" by BABYMETAL, \"Kamippoi na\" by PinocchioP feat. Hatsune Miku, and \"Roki\" by mikitoP feat. Kiyoharu along with the sounds of a McDonald's fryer chime as the backing beat."
         ],
         "ja": [
           "ティロリミックス (2026)",
@@ -326,10 +326,12 @@
       "season": null,
       "type": "MUSIC",
       "genres": [
-        "Экшен"
+        "Экшен",
+        "mecha",
+        "Фантастика"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220855-1JzSQMuPBNYp.jpg",
-      "banner": null,
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220855-ubMvr425qrbd.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/220855-WI7U9WLl13y2.jpg",
       "audienceRating": 0,
       "popularity": 76,
       "status": "finished",
@@ -9119,12 +9121,12 @@
       },
       "title": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
       "originalTitle": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
-      "alt": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
+      "alt": "My Sword Saint Master Is Too Cute to Live With! 同居している剣聖の女師匠が可愛すぎて毎日幸せです",
       "description": "Eugene Dawson, a lad who aims to get stronger, is currently training under his master, Liza Pulsandra, who is extolled as the Sword Saint. His days are spent happily with his master, who is the strongest in terms of physical strength, but whose private life is a bit of a mess. Or so one would think, but her undefended and erotic body and unconscious physical contact make something like training seem impossible...!? Can he really get stronger like this?\n\n\n\n(Source: KADOKAWA, translated)",
       "descriptionLanguage": "en",
       "translations": {
         "en": [
-          "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu",
+          "My Sword Saint Master Is Too Cute to Live With!",
           "Eugene Dawson, a lad who aims to get stronger, is currently training under his master, Liza Pulsandra, who is extolled as the Sword Saint. His days are spent happily with his master, who is the strongest in terms of physical strength, but whose private life is a bit of a mess. Or so one would think, but her undefended and erotic body and unconscious physical contact make something like training seem impossible...!? Can he really get stronger like this?\n\n\n\n(Source: KADOKAWA, translated)"
         ],
         "ja": [
@@ -9352,7 +9354,7 @@
       },
       "title": "О служебной жизни Мацурики",
       "originalTitle": "Matsurika Kanriden",
-      "alt": "Matsurika Kanriden 茉莉花官吏伝",
+      "alt": "Matsurika Kanriden Tales of Matsurika: The Girl Who Never Forgets 茉莉花官吏伝",
       "description": "Мацурика Ко родилась простолюдинкой, но обладала одним тихим талантом, о котором знала только она сама: памятью, что цепко удерживала каждую мелочь, каждое лицо, каждое слово. Этот дар привёл её в императорский дворец, где она служила одной из многих придворных дам, старательно держась в тени и не высовываясь.\nОднажды ей поручают нелепое задание: заменить кого-то на тренировочной встрече перед смотринами, разыграв роль невесты для сына знатного рода. Мацурика приходит в назначенное место и обнаруживает, что «жених» — не какой-то там наследник, а сам император Хакуё, пожелавший испытать формат брачных смотрин на себе. Во время встречи происходит уличная кража, и Мацурика с поразительной точностью восстанавливает приметы преступника, чем привлекает внимание императора.\nХакуё впечатлён. Вместо того чтобы приблизить её к себе, он бросает ей вызов: «Сначала сдай императорский экзамен». Так для девушки, чьим единственным желанием было спокойное существование, начинается путь, полный испытаний, интриг и неожиданных встреч.",
       "descriptionLanguage": "ru",
       "translations": {
@@ -11581,7 +11583,7 @@
       },
       "title": "Рана и бинт",
       "originalTitle": "Kizuguchi to Houtai",
-      "alt": "Kizuguchi to Houtai 傷口と包帯",
+      "alt": "Kizuguchi to Houtai Wound & Bandage 傷口と包帯",
       "description": "Го Киритани, правая рука главы клана «Куроторикай», привык к опасностям и грязной работе. Но новое поручение ставит его в тупик: ему велят присматривать за Риё Васидзу, наследницей великого председателя «Васидзугуми». Тихая, вежливая девушка не доставляет хлопот, и Киритани решает, что задача окажется простой.\nОчень скоро он понимает, как сильно ошибался. У Риё есть странная, тщательно скрываемая страсть: она теряет голову, когда сильный мужчина превращается в беспомощного и уязвимого. Это открытие переворачивает всё с ног на голову, и теперь каждый день рядом с юной госпожой становится для Киритани проверкой на прочность.\nТак двое оказываются втянуты в водоворот, где долг, желание и опасность переплетаются в тугой узел. Киритани изо всех сил пытается держать лицо, Риё ищет то, что заставляет её сердце биться чаще, а за их спинами уже плетут интриги те, кто не прочь воспользоваться слабостью наследницы. И где-то между долгом и желанием рождается чувство, которого ни один из них не ожидал.",
       "descriptionLanguage": "ru",
       "translations": {
@@ -12568,7 +12570,7 @@
       },
       "title": "Реинкарнация в игровом мире «Жизнь в подземелье»: Геймер проходит «Руководство по трудоустройству в подземельях» с самого начала",
       "originalTitle": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru",
-      "alt": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
+      "alt": "Game Sekai Tensei \"Dankatsu\": Gamer wa \"Dungeon Shuukatsu no Susume\" wo \"Hajime kara\" Play suru REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\" ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
       "description": "Обнаружив, что переродился в главном герое суперпопулярной игры «Рекомендации по поиску подземельной работы», также известной как «ДанКацу», Зефир вовсе не в панике. Наоборот, он в полном восторге! Как заядлый геймер, знающий этот мир вдоль и поперёк, теперь у него есть шанс жить внутри масштабной системы, включающей невероятные 1021 играбельный класс и более 400 различных концовок.Вооружённый энциклопедическими знаниями игровой механики, Зефир без промедления поступает в Академию Лабиринта — центральную сцену, где начинается настоящее приключение. Его цель одна: заполучить легендарный класс «Герой». Вместе со своей подругой детства, которую он направляет по пути Алхимика, Зефир готов собирать редкий лут и прокачиваться с головокружительной скоростью!",
       "descriptionLanguage": "ru",
       "translations": {
@@ -14278,7 +14280,7 @@
         "Романтика",
         "гарем"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/64569/28c3d95b1925cc1baafe1ce5c1173856.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/64569/6ffc616309d237a0face3e938100a659.jpeg",
       "audienceRating": 0,
       "popularity": 1538,
       "status": "announced",
@@ -14440,7 +14442,7 @@
         "anilist": 214725,
         "shikimori": 64731
       },
-      "title": "Дигимон",
+      "title": "Дигимон: Лазурный герб",
       "originalTitle": "Digimon Ao no Akashi",
       "alt": "Digimon Ao no Akashi Digimon Crest Azul デジモンアオノアカシ",
       "description": "A world where humans and Digimon live together.\n\n\n\nThe Tsukuyomi Private Tamer Academy, established by the Four Great Noble Houses—the four chosen lineages possessing Crests that evolve Digimon—is a prestigious elite school where talented boys and girls hone their skills alongside their partner Digimon.\n\n\n\nThe mysterious transfer student Aochika Utsugi and his partner Digimon, Doppelmon, arrive at the academy.\n\n\n\nHe enters the Knight Dorm, the weakest at the academy. Its members are Kasumi Shidare, who cannot evolve her partner despite being of noble lineage; Oboro Tsuji, who has a cold attitude and hides his true feelings; and the genius girl Yamame Yukishiro, who is bad at socializing.\n\n\n\nAochika and Doppelmon aim to become the top: \"the first star\" of Tsukuyomi Private Tamer Academy alongside their new companions, each with their own quirks.\n\n\n\nHowever, Aochika had his secrets. He possesses a fifth Crest that does not belong to any of the Four Great Noble Houses. He also made a certain precious promise with Doppelmon.\n\n\n\nWhy do the \"Crests\" cause Digimon to evolve?\nWhat secrets do Aochika, Doppelmon, and the Academy hold?\n\n\n\nAmidst the dazzling days of their youth, Aochika and Doppelmon set out to find their way in the world...\n\n\n\n(Source: Digimon Crest Azul Official Website)",
@@ -34305,6 +34307,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65766",
+      "ids": {
+        "mal": 65766,
+        "shikimori": 65766
+      },
+      "title": "Ао Аси 2. Часть 2",
+      "originalTitle": "Ao Ashi Season 2 Part 2",
+      "alt": "Ao Ashi Season 2 Part 2",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Ao Ashi Season 2 Part 2",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "сэйнэн",
+        "Спорт",
+        "командный спорт"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65766/e63b8fe9d4e4fa34436bcefa61ea8c2d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-65532",
       "ids": {
         "mal": 65532,
@@ -34376,47 +34419,6 @@
         "Комедия"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63697/e90b7af3309add3b566c076fd1547776.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65766",
-      "ids": {
-        "mal": 65766,
-        "shikimori": 65766
-      },
-      "title": "Ао Аси 2. Часть 2",
-      "originalTitle": "Ao Ashi Season 2 Part 2",
-      "alt": "Ao Ashi Season 2 Part 2",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Ao Ashi Season 2 Part 2",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "сэйнэн",
-        "Спорт",
-        "командный спорт"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65766/e63b8fe9d4e4fa34436bcefa61ea8c2d.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -34994,6 +34996,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65332",
+      "ids": {
+        "mal": 65332,
+        "shikimori": 65332
+      },
+      "title": "Дом секретов Харадзюку",
+      "originalTitle": "Harajuku Himegoto House",
+      "alt": "Harajuku Himegoto House",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Harajuku Himegoto House",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "взрослые персонажи"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65332/80f38d0ded4762b77e50cb85aa584675.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-61652",
       "ids": {
         "mal": 61652,
@@ -35025,45 +35066,6 @@
         "Сверхъестественное"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/61652/e619073ed7bfbeffe82f9b94e6472918.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65332",
-      "ids": {
-        "mal": 65332,
-        "shikimori": 65332
-      },
-      "title": "Дом секретов Харадзюку",
-      "originalTitle": "Harajuku Himegoto House",
-      "alt": "Harajuku Himegoto House",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Harajuku Himegoto House",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "взрослые персонажи"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65332/80f38d0ded4762b77e50cb85aa584675.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35370,6 +35372,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65247",
+      "ids": {
+        "mal": 65247,
+        "shikimori": 65247
+      },
+      "title": "Кибер-Формула ГПИкс нового времени: Асурада",
+      "originalTitle": "Future GPX Cyber Formula Asurada",
+      "alt": "Future GPX Cyber Formula Asurada",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Future GPX Cyber Formula Asurada",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 2,
+        "day": 19
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Фантастика",
+        "гонки"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65247/74288e386630adc0ef79e6b76c1ffa3e.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-63989",
       "ids": {
         "mal": 63989,
@@ -35403,46 +35445,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63989/ff13e727289858a977292c18c1f6625e.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65247",
-      "ids": {
-        "mal": 65247,
-        "shikimori": 65247
-      },
-      "title": "Кибер-Формула ГПИкс нового времени: Асурада",
-      "originalTitle": "Future GPX Cyber Formula Asurada",
-      "alt": "Future GPX Cyber Formula Asurada",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Future GPX Cyber Formula Asurada",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 2,
-        "day": 19
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Фантастика",
-        "гонки"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65247/74288e386630adc0ef79e6b76c1ffa3e.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37684,12 +37686,12 @@
       "title": "Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.",
       "originalTitle": "Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.",
       "alt": "落ちこぼれ衛士見習いの少年。（実は）最強最悪の暗殺者。",
-      "description": "",
+      "description": "The story of the series follows Il, a boy living in the capital of a certain kingdom that is ravaged by war. Trained as a gate guard, Il has a reputation for being useless and lazy, spending his carefree days leaning on the charity of his step-sister. Meanwhile, rumors swirl about a mysterious group of assassins known as the “Nocturnals” that operate in the shadows...\n\n\n\n(Source: Crunchyroll News)",
       "descriptionLanguage": "en",
       "translations": {
         "en": [
           "Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.",
-          ""
+          "The story of the series follows Il, a boy living in the capital of a certain kingdom that is ravaged by war. Trained as a gate guard, Il has a reputation for being useless and lazy, spending his carefree days leaning on the charity of his step-sister. Meanwhile, rumors swirl about a mysterious group of assassins known as the “Nocturnals” that operate in the shadows...\n\n\n\n(Source: Crunchyroll News)"
         ],
         "ja": [
           "落ちこぼれ衛士見習いの少年。（実は）最強最悪の暗殺者。",
