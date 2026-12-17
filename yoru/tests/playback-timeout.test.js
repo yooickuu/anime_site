@@ -97,3 +97,16 @@ test('repeated metadata does not rewind a seek or repeat autoplay',()=>{
  h.video.dispatchEvent(new Event('loadedmetadata'));
  assert.equal(h.video.currentTime,5);assert.equal(plays,2);
 });
+test('stalled native HLS changes route once with the same position and respects pause',()=>{
+ const h=harness(),v=h.video;
+ const url='https://project.supabase.co/functions/v1/anime-source?stream=1&p=a&s=b';
+ v.play=async()=>{};v.paused=false;v.readyState=2;v.canPlayType=()=> 'probably';
+ h.player.load({url,stream:true});
+ v.dispatchEvent(new Event('loadedmetadata'));v.currentTime=4;
+ v.dispatchEvent(new Event('waiting'));v.dispatchEvent(new Event('pause'));assert.equal(h.timers.size,0);
+ v.dispatchEvent(new Event('waiting'));[...h.timers.values()][0]();
+ assert.equal(new URL(v.src).searchParams.get('mediaRegion'),'ap-northeast-1');
+ v.currentTime=0;v.dispatchEvent(new Event('loadedmetadata'));assert.equal(v.currentTime,4);
+ v.dispatchEvent(new Event('waiting'));[...h.timers.values()].at(-1)();
+ assert.equal(h.states.at(-1),'error');h.player.destroy();
+});

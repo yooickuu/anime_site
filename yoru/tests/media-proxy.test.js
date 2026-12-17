@@ -14,7 +14,7 @@ test('master variants, media segments, encryption keys and init fragments all st
  const proxy=make();const input='#EXTM3U\n#EXT-X-MEDIA:TYPE=AUDIO,URI="audio/list.m3u8"\n#EXT-X-STREAM-INF:BANDWIDTH=300000\n720/list.m3u8\n#EXT-X-KEY:METHOD=AES-128,URI="key.bin"\n#EXT-X-MAP:URI="init.mp4"\n#EXTINF:6,\n//sky.solodcdn.com/part.ts';
  const output=await proxy.playlist(input,base,Math.floor(Date.now()/1000)+600);
  const links=[...output.matchAll(/URI="([^"]+)"/g)].map(x=>x[1]).concat(output.split('\n').filter(x=>x&&!x.startsWith('#')));
- assert.equal(links.length,5);for(const link of links){assert.equal(new URL(link).origin,new URL(endpoint).origin);const decoded=await proxy.verify(new URL(link));assert.ok(decoded.url.includes('solodcdn.com/'));}
+ assert.equal(links.length,5);for(const link of links){assert.equal(new URL(link).searchParams.get('forceFunctionRegion'),'us-east-1');assert.equal(new URL(link).origin,new URL(endpoint).origin);const decoded=await proxy.verify(new URL(link));assert.ok(decoded.url.includes('solodcdn.com/'));}
  await assert.rejects(proxy.playlist('#EXTM3U\nhttps://evil.test/steal.ts',base,9999999999),/not_allowed/);
 });
 test('HLS manifests and ranged segments are served with CORS, types and required origin headers',async()=>{

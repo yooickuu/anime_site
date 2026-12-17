@@ -42,7 +42,28 @@ export function createPlayback(video, onState = () => {}, {schedule=setTimeout,c
     };
     emit('loading');
     armTimeout();
+    // A stalled fragment may never emit an error, particularly on native HLS.
+    let stallTimer=null;
+    const disarm=()=>{if(stallTimer!==null)cancel(stallTimer);stallTimer=null;};
+    events.signal.addEventListener('abort',disarm,{once:true});
+    function watchStall(){
+      if(stallTimer!==null||failed||video.paused||video.ended||!initialized||!stream)return;
+      const position=video.currentTime;
+      stallTimer=schedule(()=>{
+        stallTimer=null;
+        if(own!==generation||failed||video.paused||video.ended||video.readyState>=3)return;
+        if(Math.abs(video.currentTime-position)>.25){watchStall();return;}
+        const signed=new URL(url,'https://localhost/');
+        if(signed.pathname!=='/functions/v1/anime-source'||signed.searchParams.get('stream')!=='1')return;
+        if(signed.searchParams.has('mediaRegion')){fail();return;}
+        signed.searchParams.set('mediaRegion','ap-northeast-1');
+        signed.searchParams.set('forceFunctionRegion','ap-northeast-1');
+        load({url:signed.href,stream,autoplay:true,startAt:video.currentTime||startAt,speed:video.playbackRate||speed,onState:notify,onMetadata});
+      },12000);
+    }
     let initialized=false;
+    for(const event of ['playing','canplay','pause','ended','error','emptied'])listen(event,disarm);
+    listen('stalled',watchStall);
     listen('loadedmetadata', () => {
       // A transport recovery can emit metadata again after a manual seek.
       if(initialized)return;
@@ -58,7 +79,7 @@ export function createPlayback(video, onState = () => {}, {schedule=setTimeout,c
     });
     listen('canplay', () => emit('ready'));
     listen('playing', () => {networkRetries=0;retryPending=false;cancel(retryTimer);retryTimer=null;emit('playing');});
-    listen('waiting', () => emit('buffering'));
+    listen('waiting', () => {emit('buffering');watchStall();});
     listen('error', () => {if(hls&&video.error?.code===2)retryNetwork();else if(video.getAttribute('src'))fail();});
     if (stream && !video.canPlayType?.('application/vnd.apple.mpegurl') && HlsClass.isSupported()) {
       hls = new HlsClass({ startPosition: startAt > 0 ? startAt : -1, maxBufferLength: 30, maxMaxBufferLength: 60, manifestLoadPolicy:{default:{...HlsClass.DefaultConfig.manifestLoadPolicy.default,maxTimeToFirstByteMs:85000,maxLoadTimeMs:90000}},fragLoadPolicy:{default:{...HlsClass.DefaultConfig.fragLoadPolicy.default,maxTimeToFirstByteMs:85000,maxLoadTimeMs:90000}},playlistLoadPolicy:{default:{...HlsClass.DefaultConfig.playlistLoadPolicy.default,maxTimeToFirstByteMs:85000,maxLoadTimeMs:90000}} });

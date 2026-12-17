@@ -27,14 +27,21 @@ export function createMediaProxy({secret,endpoint,fetcher=fetch,now=Date.now,cry
   if(!Number.isSafeInteger(data.expires)||data.expires<=now()/1000||data.expires>now()/1000+7210)throw Error('media_signature_expired');
   return {...data,url:mediaURL(data.url).href};
  }
- async function playlist(text,base,expires){
+ async function playlist(text,base,expires,region='us-east-1'){
+  // Native Safari requests each signed fragment independently of the manifest.
+  const child=async target=>{
+   const signed=new URL(await sign(target,expires));
+   signed.searchParams.set('forceFunctionRegion',region);
+   signed.searchParams.set('mediaRegion',region);
+   return signed.href;
+  };
   if(!text.trimStart().startsWith('#EXTM3U'))throw Error('invalid_media_playlist');
   return (await Promise.all(text.split(/\r?\n/).map(async line=>{
    if(!line.trim())return line;
-   if(!line.startsWith('#'))return sign(mediaURL(line.trim(),base).href,expires);
+   if(!line.startsWith('#'))return child(mediaURL(line.trim(),base).href);
    // Covers keys, initialization fragments, alternate audio and child manifests.
    const matches=[...line.matchAll(/\bURI="([^"]+)"/g)];
-   for(const m of matches)line=line.replace(m[0],`URI="${await sign(mediaURL(m[1],base).href,expires)}"`);
+   for(const m of matches)line=line.replace(m[0],`URI="${await child(mediaURL(m[1],base).href)}"`);
    return line;
   }))).join('\n');
  }
@@ -53,12 +60,13 @@ export function createMediaProxy({secret,endpoint,fetcher=fetch,now=Date.now,cry
   if(!['GET','HEAD'].includes(request.method))return new Response(null,{status:405,headers:cors});
   let token;try{token=await verify(new URL(request.url));}catch{return new Response('Invalid or expired media link',{status:403,headers:{...cors,'Cache-Control':'no-store'}});}
   try{
+   const region=new URL(request.url).searchParams.get('mediaRegion')==='ap-northeast-1'?'ap-northeast-1':'us-east-1';
    const cacheKey=token.url;
    const cached=cache.get(cacheKey);
    if(cached&&cached.until<=now())cache.delete(cacheKey);
    const ttl=Math.max(0,Math.min(600,Math.floor(token.expires-now()/1000)));
    if(cached&&cached.until>now()&&!request.headers.has('range')){
-    const body=request.method==='HEAD'?null:await playlist(cached.text,cached.url,token.expires);
+    const body=request.method==='HEAD'?null:await playlist(cached.text,cached.url,token.expires,region);
     return new Response(body,{headers:{...cors,'Content-Type':'application/x-mpegURL','Cache-Control':`private, max-age=${Math.min(ttl,Math.floor((cached.until-now())/1000))}`}});
    }
    const {response:r,url}=await upstream(token.url,request);
@@ -70,7 +78,7 @@ export function createMediaProxy({secret,endpoint,fetcher=fetch,now=Date.now,cry
     const reader=r.body.getReader();let size=0,parts=[];
     try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>2000000)throw Error('media_playlist_too_large');parts.push(value);}}finally{await reader.cancel().catch(()=>{});}
     const bytes=new Uint8Array(size);let offset=0;for(const part of parts){bytes.set(part,offset);offset+=part.length;}
-    const text=decoder.decode(bytes),rewritten=await playlist(text,url,token.expires);
+    const text=decoder.decode(bytes),rewritten=await playlist(text,url,token.expires,region);
     // Cache only immutable VOD/master playlists; ongoing/live manifests must refresh.
     const cacheable=/#EXT-X-ENDLIST|#EXT-X-STREAM-INF:/.test(text)&&!request.headers.has('range');
     headers['Cache-Control']=cacheable?`private, max-age=${ttl}`:'no-store';

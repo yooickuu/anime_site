@@ -270,13 +270,19 @@ function createMediaProxy({ secret, endpoint, fetcher = fetch, now = Date.now, c
     if (!Number.isSafeInteger(data.expires) || data.expires <= now() / 1e3 || data.expires > now() / 1e3 + 7210) throw Error("media_signature_expired");
     return { ...data, url: mediaURL(data.url).href };
   }
-  async function playlist(text, base, expires) {
+  async function playlist(text, base, expires, region = "us-east-1") {
+    const child = async (target) => {
+      const signed = new URL(await sign(target, expires));
+      signed.searchParams.set("forceFunctionRegion", region);
+      signed.searchParams.set("mediaRegion", region);
+      return signed.href;
+    };
     if (!text.trimStart().startsWith("#EXTM3U")) throw Error("invalid_media_playlist");
     return (await Promise.all(text.split(/\r?\n/).map(async (line) => {
       if (!line.trim()) return line;
-      if (!line.startsWith("#")) return sign(mediaURL(line.trim(), base).href, expires);
+      if (!line.startsWith("#")) return child(mediaURL(line.trim(), base).href);
       const matches = [...line.matchAll(/\bURI="([^"]+)"/g)];
-      for (const m of matches) line = line.replace(m[0], `URI="${await sign(mediaURL(m[1], base).href, expires)}"`);
+      for (const m of matches) line = line.replace(m[0], `URI="${await child(mediaURL(m[1], base).href)}"`);
       return line;
     }))).join("\n");
   }
@@ -307,12 +313,13 @@ function createMediaProxy({ secret, endpoint, fetcher = fetch, now = Date.now, c
       return new Response("Invalid or expired media link", { status: 403, headers: { ...cors, "Cache-Control": "no-store" } });
     }
     try {
+      const region = new URL(request.url).searchParams.get("mediaRegion") === "ap-northeast-1" ? "ap-northeast-1" : "us-east-1";
       const cacheKey = token.url;
       const cached2 = cache2.get(cacheKey);
       if (cached2 && cached2.until <= now()) cache2.delete(cacheKey);
       const ttl = Math.max(0, Math.min(600, Math.floor(token.expires - now() / 1e3)));
       if (cached2 && cached2.until > now() && !request.headers.has("range")) {
-        const body = request.method === "HEAD" ? null : await playlist(cached2.text, cached2.url, token.expires);
+        const body = request.method === "HEAD" ? null : await playlist(cached2.text, cached2.url, token.expires, region);
         return new Response(body, { headers: { ...cors, "Content-Type": "application/x-mpegURL", "Cache-Control": `private, max-age=${Math.min(ttl, Math.floor((cached2.until - now()) / 1e3))}` } });
       }
       const { response: r, url } = await upstream(token.url, request);
@@ -347,7 +354,7 @@ function createMediaProxy({ secret, endpoint, fetcher = fetch, now = Date.now, c
           bytes.set(part, offset);
           offset += part.length;
         }
-        const text = decoder.decode(bytes), rewritten = await playlist(text, url, token.expires);
+        const text = decoder.decode(bytes), rewritten = await playlist(text, url, token.expires, region);
         const cacheable = /#EXT-X-ENDLIST|#EXT-X-STREAM-INF:/.test(text) && !request.headers.has("range");
         headers["Cache-Control"] = cacheable ? `private, max-age=${ttl}` : "no-store";
         if (cacheable && size <= 262144) {
