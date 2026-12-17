@@ -8,41 +8,5 @@ export function watchView({a,t,title,cover,speed=1,related=[],lang='ru'}){
 
 export function similarHTML(related,title,cover){
  const esc=escapeHTML;
- return related.map((item,index)=>`<button class="watch-recommendation" data-details="${esc(item.id)}"><img data-poster="${esc(item.id)}" src="${esc(cover(item))}" alt="" decoding="async" loading="${index<4?'eager':'lazy'}" referrerpolicy="no-referrer"><span><strong>${esc(title(item))}</strong><small>${item.year||''}</small></span>${icon('arrow')}</button>`).join('');
-}
-
-// A slow poster host should not stall the whole rail. One batched lookup per title.
-const alternateCovers=new Map();
-export function recoverPosters(sidebar,items){
- const images=[...sidebar.querySelectorAll('img[data-poster]')];
- const rows=images.map((img,i)=>({img,id:Number(items[i]?.ids?.mal||items[i]?.malId)}))
-   .filter(({id})=>Number.isSafeInteger(id)&&id>0);
- const missing=({img})=>img.isConnected&&!img.naturalWidth;
- function apply({img,id}){
-   const src=alternateCovers.get(id);
-   if(!src||!missing({img})||img.src===src)return;
-   const original=img.src;
-   img.dataset.retried='true';
-   img.dataset.retryOnce='true';
-   img.addEventListener('error',()=>{if(img.src===src)img.src=original;},{once:true});
-   img.src=src;
- }
- rows.forEach(apply);
- setTimeout(async()=>{
-   const pending=rows.filter(row=>missing(row)&&!alternateCovers.has(row.id));
-   if(!pending.length)return;
-   try{
-     const response=await fetch('https://graphql.anilist.co',{
-       method:'POST',headers:{'Content-Type':'application/json'},signal:AbortSignal.timeout(4500),
-       body:JSON.stringify({query:'query($ids:[Int]){Page{media(type:ANIME,idMal_in:$ids){idMal coverImage{large}}}}',variables:{ids:pending.map(r=>r.id)}})
-     });
-     if(!response.ok)return;
-     for(const {idMal,coverImage} of (await response.json()).data?.Page?.media||[]){
-       if(!/^https:\/\/s\d+\.anilist\.co\//.test(coverImage?.large))continue;
-       alternateCovers.set(idMal,coverImage.large);
-       if(alternateCovers.size>100)alternateCovers.delete(alternateCovers.keys().next().value);
-     }
-     pending.forEach(apply);
-   }catch{/* Keep the original poster request alive. */}
- },950);
+ return related.map(item=>`<button class="watch-recommendation" data-details="${esc(item.id)}"><img data-poster="${esc(item.id)}" src="${esc(cover(item))}" alt="" loading="lazy"><span><strong>${esc(title(item))}</strong><small>${item.year||''}</small></span>${icon('arrow')}</button>`).join('');
 }
