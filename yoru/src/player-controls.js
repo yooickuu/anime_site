@@ -60,11 +60,20 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
         row(input.getAttribute('aria-label'),()=>renderMenu(input,true),input.selectedOptions[0]?.text||'—').disabled=input.disabled;
       }
     }
+    if(field){
+      const choices=document.createElement('div');
+      choices.className='option-choices';
+      choices.append(...Array.from(list.children).slice(1));
+      list.append(choices);
+    }
     panel.replaceChildren(list);
     options.scrollTop=0;
     const active=list.querySelector('[aria-pressed=true]')||list.firstElementChild;
     if(focus)active?.focus({preventScroll:true});
-    if(field&&active)options.scrollTop=Math.max(0,active.offsetTop-options.clientHeight/2);
+    if(field&&active){
+      const choices=list.lastElementChild;
+      choices.scrollTop=Math.max(0,active.offsetTop-choices.clientHeight/2);
+    }
   }
   const observer=new root.ownerDocument.defaultView.MutationObserver(()=>{
     if(!options.hidden)renderMenu(selected);
@@ -110,7 +119,6 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
     idle.reveal();
   }
   const fullscreen=async()=>{
-    ++attempt;closeMini();
     if(root.classList.contains('screen-fit'))return fit(false);
     if(document.fullscreenElement)return document.exitFullscreen().catch(onError);
     const nativeVideo=video.webkitEnterFullscreen||video.webkitEnterFullScreen;
@@ -122,47 +130,8 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
     }
     if(root.isConnected)fit(true);
   };
-  const touch=(globalThis.navigator?.maxTouchPoints||0)>0;
-  const miniAvailable=touch&&typeof root.showPopover==='function';
-  let miniSpace,attempt=0;
-  const nativeActive=()=>video.webkitPresentationMode==='picture-in-picture'||document.pictureInPictureElement===video;
-  function closeMini(){
-    if(!miniSpace)return;
-    if(root.matches(':popover-open'))root.hidePopover();
-    root.removeAttribute('popover');
-    root.classList.remove('mini-player');
-    miniSpace.remove();miniSpace=null;
-    pip.setAttribute('aria-pressed',String(nativeActive()));
-  }
-  function mini(){
-    if(!miniAvailable||!root.isConnected||miniSpace||nativeActive())return;
-    miniSpace=document.createElement('div');
-    miniSpace.style.height=root.offsetHeight+'px';
-    root.before(miniSpace);
-    root.classList.add('mini-player');
-    root.setAttribute('popover','manual');
-    try{root.showPopover();pip.setAttribute('aria-pressed','true');}
-    catch(error){closeMini();onError(error);}
-  }
-  const pictureInPicture=async()=>{
-    const ticket=++attempt;
-    if(miniSpace){closeMini();return;}
-    if(nativeActive()){try{await togglePiP(video);}catch(error){onError(error);}return;}
-    const current=()=>ticket===attempt&&root.isConnected&&!nativeActive();
-    try{
-      video.disablePictureInPicture=false;
-      await togglePiP(video);
-      if(!touch||nativeActive())return;
-      // Some iOS versions silently ignore the legacy presentation call.
-      await new Promise(resolve=>setTimeout(resolve,350));
-      if(!current())return;
-      if(video.webkitSetPresentationMode&&document.pictureInPictureEnabled&&video.requestPictureInPicture){
-        await video.requestPictureInPicture();
-      }
-      if(current())mini();
-    }catch(error){if(current()){if(miniAvailable)mini();else onError(error);}}
-  };
-  const updatePiP=()=>{if(nativeActive()){++attempt;closeMini();}const supported=supportsPiP(video)||miniAvailable;pip.disabled=!supported;pip.hidden=!supported;root.dataset.nativePip=String(supported);pip.setAttribute('aria-pressed',String(nativeActive()||!!miniSpace));};
+  const pictureInPicture=async()=>{try{await togglePiP(video);}catch(error){onError(error);}};
+  const updatePiP=()=>{const supported=supportsPiP(video);pip.disabled=!supported;pip.hidden=!supported;root.dataset.nativePip=String(supported);pip.setAttribute('aria-pressed',String(video.webkitPresentationMode==='picture-in-picture'||document.pictureInPictureElement===video));};
   for(const event of ['loadedmetadata','canplay','playing','webkitpresentationmodechanged','enterpictureinpicture','leavepictureinpicture'])video.addEventListener(event,updatePiP);
   updatePiP();
   function update(){
@@ -204,7 +173,7 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
   for(const e of ['canplay','playing','seeked','pause','error','ended'])video.addEventListener(e,()=>{loading.hidden=true;});
   update();
   return ()=>{
-    ++attempt;closeMini();observer.disconnect();
+    observer.disconnect();
     document.removeEventListener('pointerdown',outside,true);
     document.removeEventListener('keydown',exitKey);
     if(root.classList.contains('screen-fit'))fit(false);

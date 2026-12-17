@@ -193,10 +193,19 @@ body[data-style="sand"]{--scene-image:url("assets/scenes-v4/sand-mobile.webp")}
  body.dark .mobile-topbar .mobile-search-button{min-width:0;box-sizing:border-box;margin:0}
 }
 
-#watch-page .video-shell.mini-player:popover-open{
- position:fixed!important;inset:auto 10px calc(var(--mobile-bottom,0px) + 12px) auto!important;
- width:min(78vw,340px)!important;max-width:none!important;height:auto!important;
- padding:0!important;margin:0!important;border:0;box-shadow:0 6px 26px #0006;background:#111318
+/* Keep keyboard focus visible without a ring around the selected row. */
+@media (forced-colors:none){
+ body.dark :is(button,a,input,textarea,select,[tabindex]):focus{outline:none!important;outline-offset:0!important}
+ body.dark :is(button,a,[tabindex]):focus-visible{background-color:rgba(var(--accent-rgb),.14)}
+ body.dark :is(input,textarea,select):focus-visible{caret-color:var(--accent);border-color:transparent}
 }
-#watch-page .mini-player .video-controls :is(.video-time,[data-action=cinema]):not([hidden]){display:none!important}
-#watch-page .mini-player .video-wrap{height:auto!important;aspect-ratio:16/9}
+#watch-page .play-options{display:flex;flex-direction:column;overflow:hidden}
+#watch-page .play-options>div,#watch-page .option-list{display:flex;flex-direction:column;min-height:0}
+#watch-page .option-list .option-back{position:static;flex:none;margin-bottom:5px;box-shadow:none}
+#watch-page .option-choices{min-height:0;overflow-y:auto;overscroll-behavior:contain;position:relative;scrollbar-width:thin}
+#watch-page .option-list button{flex:none;box-shadow:none!important}
+#watch-page .option-list button[aria-pressed=true]{background:rgba(var(--accent-rgb),.1)}
+.profile-v3 #social-root .social-heading>a[href="#profile"]{display:none}
+@media(max-width:700px),(max-height:550px) and (pointer:coarse){
+ #watch-page .video-shell .video-controls button.icon-button[data-action=cinema]:not([hidden]){display:none!important}
+}

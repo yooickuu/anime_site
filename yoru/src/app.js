@@ -1,4 +1,4 @@
-import {installPosterRecovery} from './poster-recovery.js';
+import {installOriginalPosters} from './poster-recovery.js';
 import {installLiquidMotion} from './liquid-motion.js';
 import {installMobileShell} from './mobile-shell.js';
 import {historyAgo} from './history-display.js';
@@ -281,8 +281,9 @@ function render(newWatch=false) {
   const preservedWatch=page==='watch'&&!newWatch?$('#watch-page'):null;
   clearInterval(heroTimer);
   applyAppearance();
+  const ownFriends=page==='social'&&location.hash==='#social/friends'&&user;
   const markup =
-    `${headerHTML({brand:brand(),lang,user,avatarUrl,page,unreadCount,t})}<main class="page-${page} ${page==='watch'?'watch-container':page==='home'?'home-container':''}">${page === "home" ? homeHTML() : ""}${page==='social'?`<div id="social-root">${t('loading')}</div>`:page==='watch' ? (current ? playerHTML() : `<p class="watch-loading">${t('loading')}</p>`) : page === "profile" ? profileHTML() : ["achievements","history"].includes(page) ? profileSectionHTML() : page === "library" && !user ? guestHTML() : page==='home'?recommendationsShell():catalogShell()}</main><footer>${brand()}<button data-action="about">${t("about")}</button></footer>`;
+    `${headerHTML({brand:brand(),lang,user,avatarUrl,page,unreadCount,t})}<main class="page-${ownFriends||['achievements','history'].includes(page)?'profile':page} ${page==='watch'?'watch-container':page==='home'?'home-container':''}">${page === "home" ? homeHTML() : ""}${ownFriends?profileHTML('social/friends'):page==='social'?`<div id="social-root">${t('loading')}</div>`:page==='watch' ? (current ? playerHTML() : `<p class="watch-loading">${t('loading')}</p>`) : page === "profile" ? profileHTML() : ["achievements","history"].includes(page) ? profileHTML(page) : page === "library" && !user ? guestHTML() : page==='home'?recommendationsShell():catalogShell()}</main><footer>${brand()}<button data-action="about">${t("about")}</button></footer>`;
   if(preservedWatch){
     // Replacing the app root detaches the fullscreen element, even if reinserted.
     const template=document.createElement('template');template.innerHTML=markup;
@@ -490,10 +491,11 @@ function renderGrid() {
 const profileDraft = createProfileDraft();
 const accounts=accountVault(localStorage);
 let ownListsCleanup,ownListsOwner,ownListView={};
-function profileHTML(){
+function profileHTML(section='profile'){
  if(!user)return guestHTML();
- if(!ready&&!cachedProfileVisible&&!dataError)return `<p role="status">${t('loading')}</p>`;
- return ownProfileView({p:state.preferences,name:state.preferences.name||user.user_metadata?.name||'yomiku',avatar:avatarUrl,banner:bannerUrl,stats:profileStats(state),saved:savedCount(),t,lang,error:dataError?`<p class="form-error">${t('readError')}</p><button class="button soft" data-action="reload-profile">${t('retry')}</button>`:''});
+ if(section!=='social/friends'&&!ready&&!cachedProfileVisible&&!dataError)return `<p role="status">${t('loading')}</p>`;
+ const content=section==='history'?historyHTML(true):section==='achievements'?'<div id="profile-activity"></div>':section==='social/friends'?`<div id="social-root">${t('loading')}</div>`:undefined;
+ return ownProfileView({section,content,p:state.preferences,name:state.preferences.name||user.user_metadata?.name||'yomiku',avatar:avatarUrl,banner:bannerUrl,stats:profileStats(state),saved:savedCount(),t,lang,error:dataError?`<p class="form-error">${t('readError')}</p><button class="button soft" data-action="reload-profile">${t('retry')}</button>`:''});
 }
 function mountProfileLists(){
  ownListsCleanup?.();ownListsCleanup=null;const root=$('#profile-saved'),owner=user?.id;
@@ -511,7 +513,6 @@ function appearanceHTML() {
  return `<section class="profile-appearance glass-panel"><div class="panel-heading"><span class="overline">${t('yourAtmosphere')}</span><h2>${t('siteStyle')}</h2></div><div class="style-options" role="group" aria-label="${t('siteStyle')}">${styles.map(id=>`<button class="style-option" data-style-choice="${id}" aria-pressed="${appearance===id}"><span class="style-swatch" data-style="${id}" aria-hidden="true"><i></i><i></i><i></i></span><span>${t('style_'+id)}</span><span class="style-selected" aria-hidden="true">${icon('check')}</span></button>`).join('')}</div></section>`;
 }
 let historyVisible=40,historyLoadKey='';
-function profileSectionHTML(){if(!user)return guestHTML();return `<section class="profile-detail-page"><a class="text-button profile-return" href="#profile">← ${t('profile')}</a>${page==='achievements'?'<div id="profile-activity"></div>':historyHTML(true)}</section>`;}
 function historyHTML(full=false){
  const history=recentHistory(state.progress),shown=history.slice(0,full?historyVisible:5),more=({ru:'Ещё',en:'More',ja:'もっと見る'})[lang];
  return `<section class="profile-history" id="profile-history-list" data-history-stamp="${esc(history.map(p=>p.id+':'+p.updated).join('|'))}"><div class="profile-history-heading"><${full?'h1':'h3'}>${t('history')}</${full?'h1':'h3'}></div><div class="profile-history-items">${shown.length?shown.map(p=>{const a=displayCards.get(p.id)||byId(p.id)||p.anime;return `<button class="history-item" data-watch="${esc(p.id)}" data-episode="${Number(p.episode)||1}">${a?`<img src="${esc(cover(a))}" alt="" loading="lazy" decoding="async">`:''}<span><strong>${a?esc(title(a)):t('loading')}</strong><small>${t('episode')} ${esc(savedEpisodeNumber(p))} · ${t('season')} ${Math.max(1,Number(p.season)||1)} · ${historyAgo(p.updated,lang)}</small></span>${icon('play')}</button>`;}).join(''):`<p class="notice">${t('historyEmpty')}</p>`}</div>${!full&&history.length>5?`<a class="button soft history-more" href="#history">${more} ${icon('arrow')}</a>`:full&&history.length>shown.length?`<button class="button soft history-more" data-action="history-more">${more}</button>`:''}</section>`;
@@ -1829,9 +1830,6 @@ document.addEventListener("error", event => {
     if(a&&!img.dataset.artFallback){img.dataset.artFallback='true';img.dataset.poster=a.id;img.src=cover(a);img.closest('.details-artwork')?.classList.add('portrait-art');}
     return;
   }
-  if(!img.dataset.poster)return;
-  const a=byId(img.dataset.poster);
-  if(a?.posterFallback && img.src!==a.posterFallback && !img.dataset.retried){img.dataset.retried="true";img.src=a.posterFallback;}
 },true);
 
 window.addEventListener('yoru:posters-ready',()=>{
@@ -1842,7 +1840,7 @@ window.addEventListener('yoru:source-ready',()=>{combinedCatalogue.clear();resol
 
 window.addEventListener('scroll',()=>document.querySelector('.header')?.classList.toggle('scrolled',window.scrollY>40),{passive:true});
 
-document.addEventListener('load',event=>{const img=event.target;if(!(img instanceof HTMLImageElement))return;if(img.id==='profile-banner-image'){img.parentElement?.classList.toggle('portrait-banner',img.naturalHeight>img.naturalWidth);const fill=img.parentElement?.querySelector('.profile-banner-fill');if(fill){fill.src=img.currentSrc;fill.hidden=false;}}if(img.dataset.detailsArt){const fill=img.closest('.details-artwork')?.querySelector('.details-art-fill');if(fill){fill.hidden=false;if(fill.getAttribute('src')!==img.getAttribute('src'))fill.src=img.getAttribute('src');}}if(img.dataset.detailsArt){img.closest('.details-artwork')?.classList.toggle('portrait-art',img.naturalWidth<img.naturalHeight);void import(new URL(__DETAIL_ART_ASSET__,document.baseURI).href).then(m=>m.improveDetailImage(img,byId(img.dataset.detailsArt))).catch(()=>{});}else if(img.dataset.poster)void improvePoster(img,byId(img.dataset.poster));},true);
+document.addEventListener('load',event=>{const img=event.target;if(!(img instanceof HTMLImageElement))return;if(img.id==='profile-banner-image'){img.parentElement?.classList.toggle('portrait-banner',img.naturalHeight>img.naturalWidth);const fill=img.parentElement?.querySelector('.profile-banner-fill');if(fill){fill.src=img.currentSrc;fill.hidden=false;}}if(img.dataset.detailsArt){const fill=img.closest('.details-artwork')?.querySelector('.details-art-fill');if(fill){fill.hidden=false;if(fill.getAttribute('src')!==img.getAttribute('src'))fill.src=img.getAttribute('src');}}if(img.dataset.detailsArt){img.closest('.details-artwork')?.classList.toggle('portrait-art',img.naturalWidth<img.naturalHeight);void import(new URL(__DETAIL_ART_ASSET__,document.baseURI).href).then(m=>m.improveDetailImage(img,byId(img.dataset.detailsArt))).catch(()=>{});}else if(img.dataset.poster&&img.closest('.details-dialog'))void improvePoster(img,byId(img.dataset.poster));},true);
 
 function closeSearchSuggestions(){
  ++searchSuggestionsVersion;
@@ -1886,5 +1884,5 @@ async function interfacePending(element,action){const notice=document.createElem
 
 installMobileShell({lang:()=>lang});
 installLiquidMotion();
-installPosterRecovery();
+installOriginalPosters();
 installShell({user:()=>user,displayName:()=>state.preferences.name||user?.user_metadata?.name,avatar:()=>avatarUrl,appearance:appearanceHTML,lang:()=>lang,title,cover,search:searchCatalogue,local:q=>q.trim()?suggestions(publishedItems,q):publishedItems.slice(0,6),subtitle:key=>({titles:{ru:'Найди свою следующую историю',en:'Find your next story',ja:'次の物語を探す'},people:{ru:'Найти по никнейму',en:'Search by nickname',ja:'ニックネームで検索'},chats:{ru:'Друзья и групповые чаты',en:'Friends and group chats',ja:'友達とグループチャット'}})[key][lang]});

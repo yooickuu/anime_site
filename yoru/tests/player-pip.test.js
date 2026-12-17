@@ -13,3 +13,13 @@ test('WebKit presentation receives the original gesture even if standard PiP exi
  assert.deepEqual(calls,['picture-in-picture']);
  await result;
 });
+test('iPhone requests system PiP immediately from the tap',async()=>{
+ const old=Object.getOwnPropertyDescriptor(navigator,'maxTouchPoints');
+ Object.defineProperty(navigator,'maxTouchPoints',{value:5,configurable:true});
+ try{
+  let entered=false;
+  const video={disablePictureInPicture:true,webkitSetPresentationMode:()=>assert.fail(),requestPictureInPicture:()=>{entered=true;}};
+  const request=togglePiP(video,{pictureInPictureEnabled:true});
+  assert.ok(entered);assert.equal(video.disablePictureInPicture,false);await request;
+ }finally{if(old)Object.defineProperty(navigator,'maxTouchPoints',old);else delete navigator.maxTouchPoints;}
+});
