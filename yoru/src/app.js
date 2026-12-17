@@ -23,7 +23,7 @@ import {within,nextHero,fadeHero,scheduledHeroes} from './hero-rotation.js';
 import {revealSurfaces} from './motion.js';
 import {applyGuestPlaybackOperation} from './guest-playback.js';
 import {styles,normalizeStyle,styleColors} from './appearance.js';
-import {improvePoster} from './image-quality.js';
+
 import artwork from './artwork.json';
 
 import {accountVault} from './account-switcher.js';
@@ -1851,7 +1851,7 @@ document.addEventListener('load',event=>{const img=event.target;if(!(img instanc
    art.classList.toggle('portrait-art',ratio<1);
    art.style.setProperty('--scene-ratio',String(Math.max(1.6,Math.min(3.4,ratio))));
  }
-}else if(img.dataset.poster&&img.closest('.details-dialog'))void improvePoster(img,byId(img.dataset.poster));},true);
+}},true);
 
 function closeSearchSuggestions(){
  ++searchSuggestionsVersion;

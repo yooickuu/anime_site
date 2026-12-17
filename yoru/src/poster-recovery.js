@@ -1,4 +1,4 @@
-// Only request the original URL. Keep first-screen browser priority intact.
+import {nextPoster} from './poster-delivery.js';
 export function installOriginalPosters(){
   const pending=new Set(),retried=new WeakSet();
   const limit=window.matchMedia('(max-width:700px)').matches?2:4;
@@ -31,12 +31,15 @@ export function installOriginalPosters(){
   }
   document.addEventListener('error',e=>{
     const img=e.target;
-    if(!img?.matches?.('img[data-poster]')||retried.has(img))return;
+    if(img?.tagName!=='IMG')return;
+    const next=nextPoster(img.getAttribute('src')||'');
+    if(next){img.src=next;return;}
+    if(!img.matches('img[data-poster]')||retried.has(img))return;
     const url=img.getAttribute('src');
     if(!url)return;
     retried.add(img);
     setTimeout(()=>{
-      if(!img.isConnected||img.naturalWidth||img.getAttribute('src')!==url)return;
+      if(!img.isConnected||img.getAttribute('src')!==url)return;
       img.referrerPolicy='no-referrer';
       img.src=url;
     },700);
