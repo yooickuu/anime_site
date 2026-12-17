@@ -3,6 +3,36 @@ export function installOriginalPosters(){
   const pending=new Set(),retried=new WeakSet();
   const limit=window.matchMedia('(max-width:700px)').matches?2:4;
   let active=0,scheduled=false;
+  // A scroll can overtake the background queue. Prioritize the next viewport.
+  const deadlines=new WeakMap();
+  function clearDeadline(img){
+    clearTimeout(deadlines.get(img));
+    deadlines.delete(img);
+  }
+  const nearby=!navigator.connection?.saveData&&typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
+    for(const {target:img,isIntersecting} of entries){
+      clearDeadline(img);
+      if(!isIntersecting||!img.isConnected||img.complete)continue;
+      pending.delete(img);
+      if(img.fetchPriority!=='high')img.fetchPriority='high';
+      img.loading='eager';
+      const url=img.getAttribute('src')||'';
+      if(!url.startsWith('https://images.weserv.nl/'))continue;
+      const next=nextPoster(url);
+      if(next)deadlines.set(img,setTimeout(()=>{
+        if(img.isConnected&&!img.complete&&img.getAttribute('src')===url)img.src=next;
+      },6000));
+    }
+    schedule();
+  },{rootMargin:'350px 150px'}):null;
+  function stop(img){
+    nearby?.unobserve(img);
+    clearDeadline(img);
+    pending.delete(img);
+  }
+  document.addEventListener('load',e=>{
+    if(e.target?.matches?.('img[data-poster]'))stop(e.target);
+  },true);
   function schedule(){
     if(scheduled||!pending.size||active>=limit||document.hidden)return;
     scheduled=true;
@@ -32,6 +62,7 @@ export function installOriginalPosters(){
   document.addEventListener('error',e=>{
     const img=e.target;
     if(img?.tagName!=='IMG')return;
+    clearDeadline(img);
     const next=nextPoster(img.getAttribute('src')||'');
     if(next){img.src=next;return;}
     if(!img.matches('img[data-poster]')||retried.has(img))return;
@@ -44,16 +75,24 @@ export function installOriginalPosters(){
       img.src=url;
     },700);
   },true);
-  if(navigator.connection?.saveData)return;
+  const saveData=navigator.connection?.saveData;
   document.addEventListener('visibilitychange',schedule);
-  function scan(node){
+  function scan(node,removed=false){
     if(node.nodeType!==1)return;
-    if(node.matches('img[data-poster][loading=lazy]'))pending.add(node);
-    else if(node.childElementCount)for(const img of node.querySelectorAll('img[data-poster][loading=lazy]'))pending.add(img);
+    const selector='img[data-poster]';
+    const images=node.matches(selector)?[node]:node.querySelectorAll(selector);
+    for(const img of images){
+      if(removed||!img.isConnected){stop(img);continue;}
+      if(img.complete)continue;
+      nearby?.observe(img);
+      if(!saveData&&img.loading==='lazy')pending.add(img);
+    }
   }
   new MutationObserver(records=>{
-    for(const r of records)r.addedNodes.forEach(scan);
-    if(pending.size)for(const img of pending)if(!img.isConnected)pending.delete(img);
+    for(const r of records){
+      r.removedNodes.forEach(node=>scan(node,true));
+      r.addedNodes.forEach(node=>scan(node));
+    }
     schedule();
   }).observe(document.body,{childList:true,subtree:true});
   scan(document.body);schedule();
