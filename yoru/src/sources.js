@@ -89,12 +89,13 @@ const similarShard=requestCache(async n=>{
  if(!res.ok)throw Error('similarUnavailable');
  return res.json();
 },{max:3});
-export async function similarCards(id,active){
+export async function similarCards(id,active,onFirstBatch){
  const ids=(await similarShard(Number(id.split('-')[1])%64))[id]||[];
  const cards=[];
  for(let i=0;i<ids.length&&active();i+=3){
   const rows=await Promise.all(ids.slice(i,i+3).map(key=>store.card(key).catch(()=>null)));
   cards.push(...rows.filter(Boolean));
+  if(i===0&&active())onFirstBatch?.(cards.slice());
  }
  return active()?cards.map(registerAnime):[];
 }

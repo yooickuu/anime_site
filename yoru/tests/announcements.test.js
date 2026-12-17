@@ -55,3 +55,23 @@ test('first validated episode promotes once under its saved ID and retains all r
   const again=await updateAnnouncements({catalogPath,feedPath,reportPath:null,collect:async()=>({items:[sh()],errors:[]}),wait:async()=>{},api,assemble});assert.equal(again.checked,0);assert.equal(again.promoted,0);
  }finally{await rm(dir,{recursive:true,force:true});}
 });
+
+test('announcement pagination passes page 60 and stops if a provider repeats a page',async()=>{
+ const result=await collectAnnouncements({
+  wait:async()=>{},
+  primary:async({page})=>({items:[sh(Math.min(page,61))],next:true}),
+  secondary:async()=>({items:[sh(62)],next:false})
+ });
+ assert.equal(result.items.length,62);
+ assert.deepEqual(result.errors,[{source:'shikimori',reason:'announcement_page_stalled'}]);
+});
+test('a temporary feed outage retries the same page without losing older results',async()=>{
+ const pages=[];
+ const result=await collectAnnouncements({wait:async()=>{},primary:async({page})=>{
+  pages.push(page);
+  if(pages.length===2)throw Error('announcement_http_429');
+  return {items:[sh(page)],next:page<2};
+ },secondary:async()=>({items:[],next:false})});
+ assert.deepEqual(pages,[1,2,2]);
+ assert.equal(result.items.length,2);
+});

@@ -12,7 +12,25 @@ const pause=ms=>new Promise(r=>setTimeout(r,ms));
 export async function collectAnnouncements({wait=pause,primary=shikiDetails,secondary=aniListPage}={}){
  const feeds=[],errors=[];
  for(const [name,load] of [['shikimori',page=>primary({page})],['anilist',page=>secondary(page)]]){
-  const items=[];try{for(let page=1;page<=60;page++){const result=await load(page);items.push(...result.items);if(!result.next)break;await wait(800);}feeds.push(items);}catch(e){errors.push({source:name,reason:e.message});if(items.length)feeds.push(items);}
+  const items=[],seen=new Set();
+  try{
+   for(let page=1;;page++){
+    let result;
+    for(let attempt=0;attempt<3;attempt++){
+     try{result=await load(page);break;}
+     catch(error){
+      if(attempt===2||/^announcement_http_4(?!29|08)/.test(error.message))throw error;
+      await wait((error.message==='announcement_http_429'?30000:1500)*(attempt+1));
+     }
+    }
+    const fresh=result.items.filter(card=>!seen.has(card.id));
+    if(!fresh.length&&result.next)throw Error('announcement_page_stalled');
+    for(const card of fresh){seen.add(card.id);items.push(card);}
+    if(!result.next)break;
+    await wait(800);
+   }
+   feeds.push(items);
+  }catch(e){errors.push({source:name,reason:e.message});if(items.length)feeds.push(items);}
  }
  if(!feeds.length)throw Error('announcement_sources_unavailable');
  return {items:mergeAnnouncements(feeds[0]||[],feeds[1]||[]).sort((a,b)=>(b.popularity||0)-(a.popularity||0)),errors};

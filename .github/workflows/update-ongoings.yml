@@ -1,7 +1,7 @@
 name: Auto-update Ongoing Anime
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '23 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -47,6 +47,14 @@ jobs:
             yoru/checks/announcements.json
           if-no-files-found: ignore
           retention-days: 7
+      - name: Include concurrent site edits before generating bundles
+        run: |
+          git fetch --no-tags --depth=1 origin refs/heads/main
+          if ! git diff --quiet HEAD FETCH_HEAD -- src/published-catalog.json.gz src/ongoing-retries.json src/announcements.json; then
+            echo "::error::Another catalogue was published during refresh. Preserve it for the next scheduled run."
+            exit 1
+          fi
+          git switch --detach FETCH_HEAD
       - name: Validate and build
         run: npm test && npm run build
       - name: Commit complete publication

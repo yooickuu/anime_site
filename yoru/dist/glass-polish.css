@@ -236,3 +236,11 @@ body.dark[data-style] #details.details-dialog{
  body.dark[data-style] #details.details-dialog{width:calc(100vw - 24px);border-radius:16px}
  #details .details-layout{margin-top:clamp(28px,6dvh,68px)}
 }
+
+/* Reserve space inside the highlight even while the arrow and poster move. */
+.watch-sidebar .watch-recommendation{
+  box-sizing:border-box;padding:10px 14px 10px 10px;gap:12px
+}
+.watch-sidebar .watch-recommendation:hover{transform:none}
+.watch-sidebar .watch-recommendation>.ui-icon{flex:0 0 15px}
+.watch-sidebar .watch-recommendation strong{overflow-wrap:anywhere}

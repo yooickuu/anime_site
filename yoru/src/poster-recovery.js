@@ -1,7 +1,8 @@
 import {nextPoster} from './poster-delivery.js';
 export function installOriginalPosters(){
   const pending=new Set(),retried=new WeakSet();
-  const limit=window.matchMedia('(max-width:700px)').matches?2:4;
+  const mobile=window.matchMedia('(max-width:700px)').matches;
+  const limit=mobile?2:4;
   let active=0,scheduled=false;
   // A scroll can overtake the background queue. Prioritize the next viewport.
   const deadlines=new WeakMap();
@@ -14,7 +15,8 @@ export function installOriginalPosters(){
       clearDeadline(img);
       if(!isIntersecting||!img.isConnected||img.complete)continue;
       pending.delete(img);
-      if(img.fetchPriority!=='high')img.fetchPriority='high';
+      const box=img.getBoundingClientRect();
+      img.fetchPriority=box.top<innerHeight&&box.bottom>0&&box.left<innerWidth&&box.right>0?'high':'auto';
       img.loading='eager';
       const url=img.getAttribute('src')||'';
       if(!url.startsWith('https://images.weserv.nl/'))continue;
@@ -24,7 +26,7 @@ export function installOriginalPosters(){
       },6000));
     }
     schedule();
-  },{rootMargin:'350px 150px'}):null;
+  },{rootMargin:mobile?'450px 240px':'750px 400px'}):null;
   function stop(img){
     nearby?.unobserve(img);
     clearDeadline(img);

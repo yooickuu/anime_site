@@ -972,7 +972,18 @@ function latestProgress(id) {
 async function refreshSimilar(id,sidebar){
   const active=()=>sidebar.isConnected&&current?.id===id;
   try{
-    const [rows,view]=await Promise.all([similarCards(id,active),import(new URL(__WATCH_VIEW_ASSET__,document.baseURI).href)]);
+    // Start the first posters while the remaining recommendation metadata loads.
+    const warm=cards=>{
+      if(navigator.connection?.saveData||sidebar.getBoundingClientRect().top>innerHeight+400)return;
+      for(const card of cards){
+        const url=cover(card);
+        if(!url)continue;
+        const img=new Image();
+        img.decoding='async';
+        img.src=url;
+      }
+    };
+    const [rows,view]=await Promise.all([similarCards(id,active,warm),import(new URL(__WATCH_VIEW_ASSET__,document.baseURI).href)]);
     if(!active()||!rows.length)return;
     const next=[...new Map([...rows,...similarTitles(current,publishedItems,10)].map(a=>[a.id,a])).values()].slice(0,10);
     sidebar.innerHTML=view.similarHTML(next,title,cover);
