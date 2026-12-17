@@ -546,9 +546,9 @@ async function openDetails(id) {
   a={...a,catalogOnly:!isPublished(a.id)};
   id = a.id;
   detailId = id;
-  if(!a.catalogOnly&&!watchView&&!navigator.connection?.saveData){
+  if(!a.catalogOnly&&!navigator.connection?.saveData){
     void findWatchRelease(id).catch(()=>{});
-    void import(new URL(__WATCH_VIEW_ASSET__,document.baseURI).href).then(m=>{watchView=m.watchView;}).catch(()=>{});
+    if(!watchView)void import(new URL(__WATCH_VIEW_ASSET__,document.baseURI).href).then(m=>{watchView=m.watchView;}).catch(()=>{});
   }
   const e = state.entries[id] || {};
   $("#details").className = "details-dialog";
@@ -970,6 +970,7 @@ async function refreshSimilar(id,sidebar){
     if(!active()||!rows.length)return;
     const next=[...new Map([...rows,...similarTitles(current,publishedItems,10)].map(a=>[a.id,a])).values()].slice(0,10);
     sidebar.innerHTML=view.similarHTML(next,title,cover);
+    view.recoverPosters(sidebar,next);
   }catch{/* Keep local suggestions offline. */}
 }
 function playerHTML() {

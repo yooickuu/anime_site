@@ -8,7 +8,7 @@ import {togglePiP} from '../src/player-pip.js';
 import {descriptionFor} from '../src/catalog.js';
 import {similarIndex} from '../scripts/lib/similar.mjs';
 
-test('watch controls keep native settings together and preserve the video in screen-fit mode',()=>{
+test('watch controls keep settings together and preserve the video in screen-fit mode',()=>{
  const dom=new JSDOM(watchView({a:{id:'mal-1'},title:()=>'',t:k=>k}));
  const d=dom.window.document,prior=globalThis.document;
  globalThis.document=d;
@@ -22,6 +22,23 @@ test('watch controls keep native settings together and preserve the video in scr
   assert.deepEqual([...root.querySelectorAll('.video-controls button')].map(b=>b.dataset.video||b.dataset.action),['play','mute','cinema','pip','options','fullscreen']);
   assert.ok(d.querySelector('[data-watch-back]'));
   root.querySelector('[data-video=options]').click();assert.equal(menu.hidden,false);
+  const speed=menu.querySelector('#speed');
+  let changes=0;
+  speed.addEventListener('change',()=>changes++);
+  menu.querySelector('.option-list button').click();
+  menu.querySelectorAll('.deeper button')[4].click();
+  assert.equal(speed.value,'1.25');
+  assert.equal(changes,1);
+  assert.equal(menu.querySelector('small').textContent,'1.25×');
+  const seek=root.querySelector('.video-seek');
+  Object.defineProperty(v,'duration',{value:100});
+  for(const event of ['pointerdown','input','input']){
+    seek.value='42';
+    seek.dispatchEvent(new dom.window.Event(event));
+  }
+  assert.equal(v.currentTime,0);
+  seek.dispatchEvent(new dom.window.Event('change'));
+  assert.equal(v.currentTime,42);
   d.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape'}));assert.ok(menu.hidden);
   root.querySelector('[data-video=fullscreen]').click();
   assert.equal(d.querySelector('.screen-fit video'),v);assert.ok(root.querySelector('#skip-segment'));

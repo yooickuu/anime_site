@@ -3,7 +3,7 @@ import {idleControls} from './idle-controls.js';
 import {icon} from './icons.js';
 import {timeLabel} from './state.js';
 export function controlsHTML(t, {speed = 1} = {}) {
-  return `<div class="video-controls" role="group" aria-label="${t('videoControls')}"><input class="video-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="${t('seek')}" disabled><button class="icon-button" data-video="play" aria-label="${t('play')}" title="${t('play')}">${icon('play')}</button><span class="video-time" data-video-time>0:00 / 0:00</span><span class="video-sound"><button class="icon-button" data-video="mute" aria-label="${t('mute')}" title="${t('mute')}">${icon('volume')}</button><span class="video-volume-reveal"><input class="video-volume" type="range" min="0" max="1" value="1" step="0.05" aria-label="${t('volume')}"></span></span><button class="icon-button" data-action="cinema" aria-label="${t('cinema')}" title="${t('cinema')}" aria-pressed="false">${icon('screen')}</button><button class="icon-button" data-video="pip" aria-label="${t('pip')}" title="${t('pip')}">${icon('pip')}</button><button class="icon-button" data-video="options" aria-expanded="false" aria-controls="play-options" aria-label="${t('playerSettings')}" title="${t('playerSettings')}">${icon('settings')}</button><button class="icon-button" data-video="fullscreen" aria-label="${t('fullscreen')}" title="${t('fullscreen')}">${icon('fullscreen')}</button></div><div class="play-options" id="play-options" hidden><label>${t("speed")}<select id="speed" aria-label="${t('speed')}">${[0.5,0.75,1,1.25,1.5,1.75,2].map(v=>`<option value="${v}" ${Number(speed)===v?'selected':''}>${v}×</option>`).join('')}</select></label><label id="quality-control" hidden>${t("quality")}<select id="quality" aria-label="${t('quality')}"></select></label><label id="audio-control"><span>${t('audio')}</span><select id="audio-picker" aria-label="${t('audio')}"></select></label></div><span class="video-loading" role="status" hidden>${t('loading')}</span>`;
+  return `<div class="video-controls" role="group" aria-label="${t('videoControls')}"><input class="video-seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="${t('seek')}" disabled><button class="icon-button" data-video="play" aria-label="${t('play')}" title="${t('play')}">${icon('play')}</button><span class="video-time" data-video-time>0:00 / 0:00</span><span class="video-sound"><button class="icon-button" data-video="mute" aria-label="${t('mute')}" title="${t('mute')}">${icon('volume')}</button><span class="video-volume-reveal"><input class="video-volume" type="range" min="0" max="1" value="1" step="0.05" aria-label="${t('volume')}"></span></span><button class="icon-button" data-action="cinema" aria-label="${t('cinema')}" title="${t('cinema')}" aria-pressed="false">${icon('screen')}</button><button class="icon-button" data-video="pip" aria-label="${t('pip')}" title="${t('pip')}">${icon('pip')}</button><button class="icon-button" data-video="options" aria-expanded="false" aria-controls="play-options" aria-label="${t('playerSettings')}" title="${t('playerSettings')}">${icon('watchGear')}</button><button class="icon-button" data-video="fullscreen" aria-label="${t('fullscreen')}" title="${t('fullscreen')}">${icon('fullscreen')}</button></div><div class="play-options" id="play-options" hidden><label>${t("speed")}<select id="speed" aria-label="${t('speed')}">${[0.5,0.75,1,1.25,1.5,1.75,2].map(v=>`<option value="${v}" ${Number(speed)===v?'selected':''}>${v}×</option>`).join('')}</select></label><label id="quality-control" hidden>${t("quality")}<select id="quality" aria-label="${t('quality')}"></select></label><label id="audio-control"><span>${t('audio')}</span><select id="audio-picker" aria-label="${t('audio')}"></select></label></div><span class="video-loading" role="status" hidden>${t('loading')}</span>`;
 }
 export function attachControls(root, video, t, onError, {sound, onSoundChange = () => {}} = {}) {
   if(sound){video.volume=sound.volume;video.muted=sound.muted;}
@@ -15,8 +15,64 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
   const seek=root.querySelector('.video-seek'),volume=root.querySelector('.video-volume'),time=root.querySelector('[data-video-time]');
   const pip=root.querySelector('[data-video="pip"]'),full=root.querySelector('[data-video="fullscreen"]');
   const options=root.querySelector('.play-options'),gear=root.querySelector('[data-video=options]');
+  const panel=document.createElement('div');
+  options.append(panel);
+  let selected=null;
+  function renderMenu(field=null,focus=false){
+    if(field?.closest('label').hidden)field=null;
+    selected=field;
+    const list=document.createElement('div');
+    list.className=field?'option-list deeper':'option-list';
+    function row(label,action,value){
+      const b=document.createElement('button');
+      b.type='button';
+      const key=document.createElement('span');
+      key.textContent=label;
+      b.append(key);
+      if(value!==undefined){
+        const v=document.createElement('small');
+        v.textContent=value;
+        b.append(v);
+        b.insertAdjacentHTML('beforeend',icon('arrow'));
+      }
+      b.addEventListener('click',action);
+      list.append(b);
+      return b;
+    }
+    if(field){
+      const back=row(field.getAttribute('aria-label'),()=>renderMenu(null,true));
+      back.className='option-back';
+      back.insertAdjacentHTML('afterbegin',icon('back'));
+      for(const item of field.options){
+        const b=row(item.text,()=>{
+          if(!item.selected){
+            field.selectedIndex=item.index;
+            field.dispatchEvent(new field.ownerDocument.defaultView.Event('change',{bubbles:true}));
+          }
+          renderMenu(null,true);
+        });
+        b.disabled=item.disabled;
+        b.setAttribute('aria-pressed',String(item.selected));
+      }
+    }else{
+      for(const input of options.querySelectorAll('select')){
+        if(input.closest('label').hidden||!input.options.length)continue;
+        row(input.getAttribute('aria-label'),()=>renderMenu(input,true),input.selectedOptions[0]?.text||'—').disabled=input.disabled;
+      }
+    }
+    panel.replaceChildren(list);
+    options.scrollTop=0;
+    const active=list.querySelector('[aria-pressed=true]')||list.firstElementChild;
+    if(focus)active?.focus({preventScroll:true});
+    if(field&&active)options.scrollTop=Math.max(0,active.offsetTop-options.clientHeight/2);
+  }
+  const observer=new root.ownerDocument.defaultView.MutationObserver(()=>{
+    if(!options.hidden)renderMenu(selected);
+  });
+  for(const label of options.querySelectorAll('label'))observer.observe(label,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden','disabled','selected']});
   const setOptions=open=>{
     options.hidden=!open;
+    if(open)renderMenu();
     gear.setAttribute('aria-expanded',String(open));
     idle.reveal();
   };
@@ -70,9 +126,10 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
     seek.disabled=!duration;
     seek.max=String(duration||100);
     if(!dragging)seek.value=String(video.currentTime||0);
-    seek.setAttribute('aria-valuetext',timeLabel(video.currentTime||0));
-    time.textContent=`${timeLabel(video.currentTime||0)} / ${timeLabel(duration)}`;
-    seek.style.setProperty('--played',`${duration?video.currentTime/duration*100:0}%`);
+    const preview=dragging?Number(seek.value):video.currentTime||0;
+    seek.setAttribute('aria-valuetext',timeLabel(preview));
+    time.textContent=`${timeLabel(preview)} / ${timeLabel(duration)}`;
+    seek.style.setProperty('--played',`${duration?preview/duration*100:0}%`);
     if(play.dataset.paused!==String(video.paused)){play.dataset.paused=String(video.paused);play.innerHTML=icon(video.paused?'play':'pause');
     play.title=t(video.paused?'play':'pause');play.setAttribute('aria-label',play.title);}
     const silent=video.muted||video.volume===0;
@@ -86,15 +143,24 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
   video.addEventListener('pointerdown',event=>{touchReveal=event.pointerType==='touch'&&root.classList.contains('controls-idle');});
   video.addEventListener('click',()=>{if(touchReveal){touchReveal=false;idle.reveal();return;}togglePlay();});
   mute.addEventListener('click',toggleMute);full.addEventListener('click',fullscreen);pip.addEventListener('click',pictureInPicture);
-  seek.addEventListener('pointerdown',()=>{dragging=true;});
-  seek.addEventListener('pointerup',()=>{dragging=false;});seek.addEventListener('pointercancel',()=>{dragging=false;});
-  seek.addEventListener('input',()=>{if(Number.isFinite(video.duration))video.currentTime=Math.min(video.duration,Math.max(0,Number(seek.value)));});
+  // Preview drags locally so a single gesture requests just one new segment.
+  seek.addEventListener('pointerdown',event=>{
+    dragging=true;
+    seek.setPointerCapture?.(event.pointerId);
+  });
+  seek.addEventListener('input',()=>{if(dragging)update();});
+  seek.addEventListener('change',()=>{
+    dragging=false;
+    if(Number.isFinite(video.duration))video.currentTime=Math.min(video.duration,Math.max(0,Number(seek.value)));
+  });
+  for(const event of ['pointerup','pointercancel','lostpointercapture'])seek.addEventListener(event,()=>{dragging=false;});
   volume.addEventListener('input',()=>{video.volume=Number(volume.value);if(video.volume>0)lastVolume=video.volume;video.muted=video.volume===0;});
   for(const e of ['loadedmetadata','durationchange','timeupdate','play','pause','ended','volumechange','emptied'])video.addEventListener(e,update);
   for(const e of ['waiting','seeking','loadstart'])video.addEventListener(e,()=>{loading.hidden=false;});
   for(const e of ['canplay','playing','seeked','pause','error','ended'])video.addEventListener(e,()=>{loading.hidden=true;});
   update();
   return ()=>{
+    observer.disconnect();
     document.removeEventListener('pointerdown',outside,true);
     document.removeEventListener('keydown',exitKey);
     if(root.classList.contains('screen-fit'))fit(false);

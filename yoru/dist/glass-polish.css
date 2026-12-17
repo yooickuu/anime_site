@@ -100,14 +100,36 @@ body .profile-list-nav>.profile-list-edit{display:none}
  max-height:calc(100% - 60px);overflow:auto;overscroll-behavior:contain;padding:7px;
  border-radius:12px;box-sizing:border-box;background:#171a21fa;color:white;box-shadow:0 4px 20px #0005;color-scheme:dark
 }
-#watch-page .play-options label{display:grid;grid-template-columns:32% minmax(0,1fr);gap:6px;align-items:center;padding:3px 6px;font-size:13px;margin:0;color:#dcdde4}
-#watch-page .play-options select{display:block;position:static;opacity:1;appearance:auto;pointer-events:auto;min-width:0;width:100%;max-width:100%;height:36px;min-height:0;padding:0 6px;border:0;border-radius:6px;background:#292d36;color:white;font-size:14px;text-overflow:ellipsis}
-#watch-page :is(.player-pickers,.episode-nav){display:flex;flex-wrap:nowrap;align-items:end;gap:10px;max-width:570px;margin:10px auto;padding:0}
-#watch-page :is(.player-pickers,.episode-nav)>:is(label,button):not([hidden]){min-width:0;flex:1;margin:0;max-width:100%}
+#watch-page .play-options label{display:none!important}
+#watch-page .option-list button{
+ display:flex;align-items:center;gap:9px;width:100%;min-height:40px;padding:8px 10px;
+ border:none;border-radius:8px;background:none;color:inherit;text-align:left;font:inherit;font-size:14px;cursor:pointer
+}
+#watch-page .option-list button:is(:hover,:focus-visible,[aria-pressed=true]){background:#ffffff10;color:var(--accent)}
+#watch-page .option-list button[aria-pressed=true]:after{content:'✓';margin-left:auto}
+#watch-page .option-list button:disabled{opacity:.55}
+#watch-page .option-list span{overflow-wrap:anywhere}
+#watch-page .option-list small{margin-left:auto;color:#caced8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-size:13px}
+#watch-page .option-list svg{flex:none;width:16px;height:16px}
+#watch-page .option-list .option-back{position:sticky;top:0;background:#191d25;border-bottom:1px solid #ffffff16;font-weight:650}
+#watch-page .option-list .option-back:hover{background:#242934}
+@keyframes watch-panel{from{opacity:0;transform:translateX(var(--slide,-10px))}}
+@media(prefers-reduced-motion:no-preference){
+ #watch-page .option-list{animation:watch-panel .18s ease-out}
+ #watch-page .option-list.deeper{--slide:14px}
+}
+@media(min-width:801px){
+ #watch-page:not(.cinema) .watch-layout{grid-template-columns:minmax(0,1fr) clamp(230px,22vw,340px);gap:clamp(26px,3.6vw,62px);max-width:1620px;margin-inline:auto}
+ #watch-page:not(.cinema) .watch-main,#watch-page:not(.cinema) .video-shell{width:100%;max-width:none}
+}
+#watch-page .episode-nav>button:not([hidden]){align-self:stretch;flex:0 1 auto;width:auto;max-width:49%;box-sizing:border-box}
+#watch-page .episode-nav>#next-episode:not([hidden]){margin-left:auto}
+#watch-page :is(.player-pickers,.episode-nav){display:flex;flex-wrap:nowrap;align-items:end;gap:10px;width:100%;max-width:none;margin:10px auto;padding:0}
+#watch-page .player-pickers>label:not([hidden]){min-width:0;flex:1;margin:0;max-width:100%}
 #watch-page .player-pickers .site-select{min-width:0;width:100%}
 #watch-page .player-pickers .select-trigger,#watch-page .episode-nav button{min-height:42px;padding:9px 12px;font-size:14px;border-radius:11px}
 #watch-page .episode-nav button[hidden]{display:none!important}
-#watch-page .season-tabs{max-width:570px;margin-inline:auto}
+#watch-page .season-tabs{width:100%;max-width:none;margin-inline:auto}
 .similar-rows{display:contents}
 html.watch-expanded,html.watch-expanded body{overflow:hidden!important}
 html.watch-expanded :is(.mobile-bottom-nav,.header,.mobile-topbar){display:none!important}
@@ -119,14 +141,14 @@ html.watch-expanded #watch-page .video-shell.screen-fit{position:fixed!important
 #watch-page .video-shell:is(.screen-fit,:fullscreen) .play-options{bottom:calc(54px + env(safe-area-inset-bottom));right:max(8px,env(safe-area-inset-right));max-height:calc(100% - 66px - env(safe-area-inset-bottom))}
 #watch-page .video-shell.controls-idle .video-controls{opacity:0;pointer-events:none}
 @media(max-width:760px),(pointer:coarse){
- #watch-page .video-shell .video-controls{--hit:clamp(30px,8.7vw,36px);gap:1px;padding:3px 4px}
+ #watch-page .video-shell .video-controls{--hit:clamp(29px,8.2vw,34px);gap:1px;padding:3px 4px}
  #watch-page .video-controls .video-volume-reveal{display:none}
- #watch-page .video-controls svg{width:18px;height:18px}
+ #watch-page .video-controls svg{width:16px;height:16px}
  #watch-page .video-controls .video-time{font-size:10px;padding:0 3px}
  #watch-page .play-options{bottom:44px;max-height:calc(100% - 48px);padding:4px}
- #watch-page .play-options select{font-size:16px}
+ #watch-page .option-list button{font-size:13px;min-height:38px}
  #watch-page .episode-nav button,#watch-page .player-pickers .select-trigger{font-size:12px;line-height:1.25;padding:8px 5px;gap:4px}
- #watch-page .episode-nav button{min-height:46px}
+ #watch-page .episode-nav button{min-height:44px;white-space:normal}
  #watch-page .episode-nav svg{width:15px;flex:none}
  #watch-page .player-pickers,#watch-page .episode-nav{gap:7px}
 }
@@ -163,4 +185,10 @@ body[data-style="wine"]{--scene-image:url("assets/scenes-v4/wine-mobile.webp")}
 body[data-style="slate"]{--scene-image:url("assets/scenes-v4/slate-mobile.webp")}
 body[data-style="sakura"]{--scene-image:url("assets/scenes-v4/sakura-mobile.webp")}
 body[data-style="sand"]{--scene-image:url("assets/scenes-v4/sand-mobile.webp")}
+}
+
+@media(max-width:700px){
+ body.dark[data-style] .header.liquid-header{width:100%!important;max-width:none!important;margin:0!important;overflow:visible;display:flex!important;align-items:center;height:auto!important;min-height:var(--mobile-top)!important}
+ body.dark[data-style] .header.liquid-header .mobile-topbar{box-sizing:border-box;padding:8px 0;min-height:58px;height:auto;backdrop-filter:none;-webkit-backdrop-filter:none}
+ body.dark .mobile-topbar .mobile-search-button{min-width:0;box-sizing:border-box;margin:0}
 }
