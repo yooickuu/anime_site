@@ -553,10 +553,14 @@ async function openDetails(id) {
     if(!watchView)void import(new URL(__WATCH_VIEW_ASSET__,document.baseURI).href).then(m=>{watchView=m.watchView;}).catch(()=>{});
   }
   const e = state.entries[id] || {};
+  // Compact catalogue cards carry the same title’s wide artwork outside the media manifest.
+  const primaryArt=detailArtwork(a,artwork);
+  const wideArt=[a.detailsBanner,a.banner].find(url=>url&&url!==a.image&&!url.includes('101922-33MtJGsUSxga'));
+  const detailImage=primaryArt===a.image&&wideArt?wideArt:primaryArt;
   $("#details").className = "details-dialog";
   $("#details").innerHTML =
     `<div class="details-toolbar">${closeButton("details")}</div>` +
-    `<div ${a.announcement&&!a.banner?'hidden':''} class="details-artwork ${bannerFor(a)?'':'portrait-art'}" aria-hidden="true"><img decoding="async" fetchpriority="high" class="details-manga" data-details-art="${esc(a.id)}" src="${esc(detailArtwork(a,artwork))}" alt=""><div class="details-art-shade"></div></div><div class="details-layout"><aside class="details-visual"><img decoding="async" fetchpriority="high" class="details-poster" src="${esc(cover(a))}" data-poster="${esc(a.id)}" alt="${esc(title(a))}">${!a.catalogOnly?`<button class="button primary full-width" data-watch="${a.id}">${icon("play")} ${t("watch")}</button>`:""}<p class="poster-caption">${esc(title(a))}</p></aside><div class="details-copy"><span class="overline">${a.announcement?esc(announcementDate(a)):a.year} · ${a.announcement?t(a.status==='announced'?'announced':'airing'):matchesType(a,"MOVIE") ? t("movie") : a.episodes ? a.episodes + " " + t("episodes") : t("announced")}</span><h2>${esc(title(a))}</h2>${audienceHTML(a)}<div class="details-tags">${a.genres.map((g) => `<span>${esc(genreText(g))}</span>`).join("")}</div><section class="details-story"><h3>${t("synopsis")}</h3><p class="details-description">${esc(descriptionFor(a, lang))}</p></section>${a.ongoing ? `<p class="airing-line"><i></i>${t("ongoingTooltip")}</p>` : ""}${a.catalogOnly ? `<p class="availability-note">${t("catalogNoVideo")}</p>` : ""}${
+    `<div ${!detailImage?'hidden':''} class="details-artwork" aria-hidden="true"><img decoding="async" fetchpriority="high" class="details-manga" data-details-art="${esc(a.id)}" src="${esc(detailImage)}" alt=""><div class="details-art-shade"></div></div><div class="details-layout"><aside class="details-visual"><img decoding="async" fetchpriority="high" class="details-poster" src="${esc(cover(a))}" data-poster="${esc(a.id)}" alt="${esc(title(a))}">${!a.catalogOnly?`<button class="button primary full-width" data-watch="${a.id}">${icon("play")} ${t("watch")}</button>`:""}<p class="poster-caption">${esc(title(a))}</p></aside><div class="details-copy"><span class="overline">${a.announcement?esc(announcementDate(a)):a.year} · ${a.announcement?t(a.status==='announced'?'announced':'airing'):matchesType(a,"MOVIE") ? t("movie") : a.episodes ? a.episodes + " " + t("episodes") : t("announced")}</span><h2>${esc(title(a))}</h2>${audienceHTML(a)}<div class="details-tags">${a.genres.map((g) => `<span>${esc(genreText(g))}</span>`).join("")}</div><section class="details-story"><h3>${t("synopsis")}</h3><p class="details-description">${esc(descriptionFor(a, lang))}</p></section>${a.ongoing ? `<p class="airing-line"><i></i>${t("ongoingTooltip")}</p>` : ""}${a.catalogOnly ? `<p class="availability-note">${t("catalogNoVideo")}</p>` : ""}${
       user && ready
         ? `<div class="detail-library"><label>${t("status")}<select id="detail-status"><option value="">${t("none")}</option>${state.statuses
             .filter((s) => s.id !== "favorites")
@@ -1840,7 +1844,14 @@ window.addEventListener('yoru:source-ready',()=>{combinedCatalogue.clear();resol
 
 window.addEventListener('scroll',()=>document.querySelector('.header')?.classList.toggle('scrolled',window.scrollY>40),{passive:true});
 
-document.addEventListener('load',event=>{const img=event.target;if(!(img instanceof HTMLImageElement))return;if(img.id==='profile-banner-image'){img.parentElement?.classList.toggle('portrait-banner',img.naturalHeight>img.naturalWidth);const fill=img.parentElement?.querySelector('.profile-banner-fill');if(fill){fill.src=img.currentSrc;fill.hidden=false;}}if(img.dataset.detailsArt){const fill=img.closest('.details-artwork')?.querySelector('.details-art-fill');if(fill){fill.hidden=false;if(fill.getAttribute('src')!==img.getAttribute('src'))fill.src=img.getAttribute('src');}}if(img.dataset.detailsArt){img.closest('.details-artwork')?.classList.toggle('portrait-art',img.naturalWidth<img.naturalHeight);void import(new URL(__DETAIL_ART_ASSET__,document.baseURI).href).then(m=>m.improveDetailImage(img,byId(img.dataset.detailsArt))).catch(()=>{});}else if(img.dataset.poster&&img.closest('.details-dialog'))void improvePoster(img,byId(img.dataset.poster));},true);
+document.addEventListener('load',event=>{const img=event.target;if(!(img instanceof HTMLImageElement))return;if(img.id==='profile-banner-image'){img.parentElement?.classList.toggle('portrait-banner',img.naturalHeight>img.naturalWidth);const fill=img.parentElement?.querySelector('.profile-banner-fill');if(fill){fill.src=img.currentSrc;fill.hidden=false;}}if(img.dataset.detailsArt){
+ const art=img.closest('.details-artwork');
+ if(art&&img.naturalHeight){
+   const ratio=img.naturalWidth/img.naturalHeight;
+   art.classList.toggle('portrait-art',ratio<1);
+   art.style.setProperty('--scene-ratio',String(Math.max(1.6,Math.min(3.4,ratio))));
+ }
+}else if(img.dataset.poster&&img.closest('.details-dialog'))void improvePoster(img,byId(img.dataset.poster));},true);
 
 function closeSearchSuggestions(){
  ++searchSuggestionsVersion;
