@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T23:50:06.517Z",
+  "updatedAt": "2026-12-17T04:25:04.202Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -328,7 +328,8 @@
       "genres": [
         "Экшен",
         "mecha",
-        "Фантастика"
+        "Фантастика",
+        "Сверхъестественное"
       ],
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220855-ubMvr425qrbd.jpg",
       "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/220855-WI7U9WLl13y2.jpg",
@@ -25049,54 +25050,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62945",
-      "ids": {
-        "mal": 62945,
-        "anilist": 206283,
-        "shikimori": 62945
-      },
-      "title": "Первый порядок 2",
-      "originalTitle": "Di Yi Xulie 2",
-      "alt": "Di Yi Xulie 2 The First Order 2 第一序列2",
-      "description": "Nuclear winter descends, civilization collapses, and humanity is no longer the master of the world. To protect themselves, humans have built one fortress after another, while beyond the walls, survival comes only through blood and fire.\n\n\n\nRen Xiaosu and his younger brother Yan Liuyuan are among those left outside. Once ordinary boys of the wilderness, they have no shelter and nowhere to run. The only thing they can rely on is each other. When a massive earthquake strikes Jingshan, Fortress 113 comes crashing down, laying bare the chaos of the post-apocalyptic world. During their escape, Ren Xiaosu and his family rescue Luo Lan, a military leader, and make their way into Fortress 109. A new life seems about to begin, but the real trials have only just started…\n\n(Source: Bilibili TV)",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Di Yi Xulie 2",
-          "Nuclear winter descends, civilization collapses, and humanity is no longer the master of the world. To protect themselves, humans have built one fortress after another, while beyond the walls, survival comes only through blood and fire.\n\n\n\nRen Xiaosu and his younger brother Yan Liuyuan are among those left outside. Once ordinary boys of the wilderness, they have no shelter and nowhere to run. The only thing they can rely on is each other. When a massive earthquake strikes Jingshan, Fortress 113 comes crashing down, laying bare the chaos of the post-apocalyptic world. During their escape, Ren Xiaosu and his family rescue Luo Lan, a military leader, and make their way into Fortress 109. A new life seems about to begin, but the real trials have only just started…\n\n(Source: Bilibili TV)"
-        ],
-        "ja": [
-          "第一序列2",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "season": "WINTER",
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62945/a46e6591549891a73b8f0fc7af2df8b5.jpeg",
-      "audienceRating": 0,
-      "popularity": 172,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
-    },
-    {
       "id": "mal-62685",
       "ids": {
         "mal": 62685,
@@ -34224,6 +34177,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65766",
+      "ids": {
+        "mal": 65766,
+        "shikimori": 65766
+      },
+      "title": "Ао Аси 2. Часть 2",
+      "originalTitle": "Ao Ashi Season 2 Part 2",
+      "alt": "Ao Ashi Season 2 Part 2",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Ao Ashi Season 2 Part 2",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "сэйнэн",
+        "Спорт",
+        "командный спорт"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65766/e63b8fe9d4e4fa34436bcefa61ea8c2d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-56929",
       "ids": {
         "mal": 56929,
@@ -34297,47 +34291,6 @@
         "Музыка"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/53646/207123e62de6ec56fab436dc85d1c9cb.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65766",
-      "ids": {
-        "mal": 65766,
-        "shikimori": 65766
-      },
-      "title": "Ао Аси 2. Часть 2",
-      "originalTitle": "Ao Ashi Season 2 Part 2",
-      "alt": "Ao Ashi Season 2 Part 2",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Ao Ashi Season 2 Part 2",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "сэйнэн",
-        "Спорт",
-        "командный спорт"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65766/e63b8fe9d4e4fa34436bcefa61ea8c2d.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -34780,6 +34733,48 @@
         "меха"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/57150/d03364637e8ab3f480cd162c9eea3505.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62945",
+      "ids": {
+        "mal": 62945,
+        "shikimori": 62945
+      },
+      "title": "Первый порядок 2",
+      "originalTitle": "Di Yi Xulie 2",
+      "alt": "Di Yi Xulie 2",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Di Yi Xulie 2",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 17
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62945/a46e6591549891a73b8f0fc7af2df8b5.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37557,46 +37552,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65526",
-      "ids": {
-        "mal": 65526,
-        "shikimori": 65526
-      },
-      "title": "Сокрушительный приём",
-      "originalTitle": "Da Zhao",
-      "alt": "Da Zhao",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Da Zhao",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65526/72d1e63bbc2cfd67007eb4876a03f261.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65601",
       "ids": {
         "mal": 65601,
@@ -37628,6 +37583,46 @@
         "исторический"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65601/2aed37287288a2e67bbb356b4f378ac6.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65526",
+      "ids": {
+        "mal": 65526,
+        "shikimori": 65526
+      },
+      "title": "Сокрушительный приём",
+      "originalTitle": "Da Zhao",
+      "alt": "Da Zhao",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Da Zhao",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65526/72d1e63bbc2cfd67007eb4876a03f261.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
