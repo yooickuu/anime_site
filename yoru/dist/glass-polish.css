@@ -1,84 +1,43 @@
-/* Liquid Glass finish. Appearance only; no media geometry or interaction overrides. */
-:root,body[data-style]{
- --glass-reflection:radial-gradient(ellipse 110% 80% at 12% -28%,#ffffff2b,transparent 62%),radial-gradient(ellipse 90% 65% at 115% 118%,rgba(var(--accent-rgb),.16),transparent 70%),linear-gradient(125deg,#ffffff08,transparent 38%,#ffffff03 64%,#ffffff0c);
- --glass-surface:rgba(var(--surface-rgb,24,26,30),.66);
- --glass-stroke:transparent;
- --glass-depth:inset 0 1px 1px #ffffff25,inset 1px 0 3px #ffffff08,inset 0 -2px 3px #0003,0 3px 8px #0002,0 18px 38px #0003;
- --glass-motion:cubic-bezier(.22,1,.36,1);
- --polish-glass:var(--glass-reflection),var(--glass-surface);
- --polish-border:var(--glass-stroke);--polish-shadow:var(--glass-depth);--polish-blur:14px;
+/* Matte surfaces. Keep blur limited to navigation and overlays. */
+body.dark[data-style]{
+ --glass-reflection:none;--glass-surface:rgba(var(--surface-rgb),.91);--glass-stroke:#ffffff13;
+ --glass-depth:0 6px 24px #0002;--glass-motion:ease-out;--polish-blur:5px;
+ --polish-glass:rgba(var(--surface-rgb),.96);--polish-shadow:0 8px 32px #0003;
+ --polish-border:#ffffff12;--lg-shadow:var(--polish-shadow);--lg-edge:#ffffff14
 }
-/* One backdrop per panel; inner elements use reflections without stacked blur. */
-body.dark :is(.liquid-glass,.profile-settings-dialog,.shell-dialog,.catalog-filter-panel,.library-sidebar,.guest-panel,.social-panel:not(.social-comments)){
- background:var(--glass-reflection),var(--glass-surface);border-color:var(--glass-stroke);box-shadow:var(--glass-depth);
- backdrop-filter:blur(var(--polish-blur)) saturate(155%) brightness(1.04);-webkit-backdrop-filter:blur(var(--polish-blur)) saturate(155%) brightness(1.04);
+body.dark[data-style] :is(.liquid-glass,.social-panel:not(.social-comments),.glass-panel,.profile-fields,.profile-history,.profile-card,.library-sidebar,.details-copy,.catalog-filter-panel,.profile-lists-dialog,.select-menu){
+ background:var(--glass-surface)!important;border-color:var(--glass-stroke);box-shadow:var(--glass-depth);backdrop-filter:none!important;-webkit-backdrop-filter:none!important
 }
-body.dark :is(#auth-dialog,#collection-dialog,#about-dialog){
- background:var(--glass-reflection),rgba(var(--surface-rgb),.92);color:var(--text);border:1px solid var(--glass-stroke);box-shadow:var(--glass-depth);
- backdrop-filter:blur(20px) saturate(145%);-webkit-backdrop-filter:blur(20px) saturate(145%);
+body.dark[data-style] :is(dialog:not(.details-dialog),.select-menu){background:var(--polish-glass)!important;color:var(--text)}
+body.dark[data-style] :is(.header.liquid-header,.mobile-bottom-nav,.mobile-topbar,.hero-buttons .button.soft){
+ backdrop-filter:blur(6px)!important;-webkit-backdrop-filter:blur(6px)!important;box-shadow:none!important
 }
-body.dark :is(.profile-v3-stats>div,.social-stats>div,.achievement,.public-badge,.social-friend,.social-room-row,.public-friends-grid>.social-person){
- background-image:var(--glass-reflection);border-color:transparent;box-shadow:inset 0 1px #ffffff27,0 5px 18px #0001;
+body.dark[data-style] :is(.button,.icon-button,.shell-nav,.shell-menu-button,.select-trigger,.social-friend,.social-room-row,.profile-list-nav button,.achievement,.public-badge,.social-bubble,.style-option,.friend-icon,.profile-v3-stats>div,.social-stats>div){
+ background-image:none!important;box-shadow:none!important;text-shadow:none;transition:background-color .16s,color .16s,opacity .16s;
+ backdrop-filter:none!important;-webkit-backdrop-filter:none!important
 }
-body.dark .achievement.is-unlocked,body.dark .public-badge{
- border-color:transparent;background-image:var(--glass-reflection),linear-gradient(130deg,rgba(var(--accent-rgb),.14),transparent);
- box-shadow:inset 0 1px rgba(var(--accent-rgb),.36),0 0 18px rgba(var(--accent-rgb),.15);
-}
-/* Shared controls. Deliberately exclude the video toolbar and seek surfaces. */
-body.dark :is(.shell-dialog,.profile-settings-dialog,.profile-v3,.social-panel,.catalog-v2,.library-sidebar,.hero-buttons,.together-panel) :is(.button.soft,.glass-button,.friend-icon,.style-option,.shell-nav,.social-tabs>button,.profile-v3-tabs>button,.profile-list-nav>button,.profile-settings-tabs>button){
- background-image:var(--glass-reflection);background-size:220% 100%;background-position:100% 50%;border-color:transparent;box-shadow:inset 0 1px #ffffff29,0 3px 12px #0001;
-}
-body.dark :is(.shell-dialog,.profile-settings-dialog,.profile-v3,.social-panel,.catalog-v2,.library-sidebar,.hero-buttons,.together-panel) :is(.button.soft,.glass-button,.friend-icon,.style-option,.social-tabs>button,.profile-v3-tabs>button,.profile-list-nav>button,.profile-settings-tabs>button):is(:hover,:focus-visible){
- background-position:0 50%;border-color:transparent;box-shadow:inset 0 1px #ffffff45,0 0 18px rgba(var(--accent-rgb),.12);
-}
-body.dark :is(.profile-list-nav,.profile-v3-tabs,.profile-settings-tabs,.social-tabs)>:is(button,a)[aria-selected=true],body.dark .style-option[aria-pressed=true]{
- border-color:transparent;box-shadow:inset 0 1px rgba(var(--accent-rgb),.45),0 0 16px rgba(var(--accent-rgb),.13);
-}
-body.dark .select-menu{background:var(--polish-glass);border-color:var(--glass-stroke);box-shadow:var(--glass-depth)}
-body.dark :is(.profile-list-filters,.catalog-search,.shell-search-top,.social-panel,.profile-settings-dialog) :is(input:not([type=checkbox]):not([type=radio]),textarea){color:var(--text);caret-color:var(--accent)}
-body.dark .social-chat .social-bubble{background:var(--glass-reflection),rgba(var(--surface-rgb),.55);border-color:transparent;box-shadow:inset 0 1px #ffffff20,0 4px 14px #0002}
-body.dark .social-chat .is-own .social-bubble{background:var(--glass-reflection),rgba(var(--accent-rgb),.19);border-color:transparent}
-body.dark .social-chat .social-input-row{background:var(--glass-reflection),rgba(var(--surface-rgb),.68);border-color:#ffffff30;box-shadow:inset 0 1px #ffffff24}
-body.dark .social-comments{background:transparent;box-shadow:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none}
-body.dark .social-comment{border-bottom-color:rgba(var(--accent-rgb),.15)}
-body.dark :is(.shell-dialog,.profile-settings-dialog,#auth-dialog,#collection-dialog,#about-dialog)::backdrop{background:#06091182;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
-/* Subtle refraction on artwork is driven by the existing single pointer RAF. */
-@media(hover:hover) and (pointer:fine){
- .anime-card.is-tilting .poster-button,.recent-card.is-tilting .recent-poster{box-shadow:0 10px 28px #0004,0 0 0 1px rgba(var(--accent-rgb),.4),0 0 22px rgba(var(--accent-rgb),.13)}
- .social-room-row:hover,.social-friend:hover{border-color:transparent}
-}
-@media(prefers-reduced-motion:no-preference){
- body.dark :is(.shell-dialog,.profile-settings-dialog,.profile-v3,.social-panel,.catalog-v2,.library-sidebar,.hero-buttons,.together-panel) :is(.button.soft,.glass-button,.friend-icon,.style-option,.social-tabs>button,.profile-v3-tabs>button,.profile-list-nav>button,.profile-settings-tabs>button){transition:background-position .65s var(--glass-motion),border-color .22s,box-shadow .3s,transform .22s var(--glass-motion)}
- .shell-dialog[open]:not(.is-leaving):not(.shell-drawer),.profile-settings-dialog[open],#auth-dialog[open],#collection-dialog[open],#about-dialog[open]{animation:glass-unfold .34s var(--glass-motion)}
- .shell-dialog[open]::backdrop,.profile-settings-dialog[open]::backdrop,#auth-dialog[open]::backdrop{animation:glass-dim .3s ease}
- .select-menu:popover-open{animation:glass-unfold .22s var(--glass-motion)}
- .achievement,.public-badge{transition:box-shadow .3s,border-color .3s,transform .25s var(--glass-motion)}
- .social-friend,.social-room-row,.shell-result{transition:background-color .2s,border-color .25s,box-shadow .25s}
- .social-comment{animation:glass-fade .3s ease}
- .social-chat .social-message{animation:glass-bubble .25s var(--glass-motion)}
- .social-chat .social-message.is-own{--bubble-offset:8px}
- .social-chat .social-message:not(.is-own){--bubble-offset:-8px}
- .profile-settings-dialog [role=tabpanel]:not([hidden]),[data-public-panel]:not([hidden]){animation:glass-fade .28s ease}
- @keyframes glass-unfold{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
- @keyframes glass-dim{from{background-color:transparent}to{background-color:#06091182}}
- @keyframes glass-fade{from{opacity:0}to{opacity:1}}
- @keyframes glass-bubble{from{opacity:0;translate:var(--bubble-offset,0px) 5px}to{opacity:1;translate:0 0}}
-}
-/* Phone: fewer backdrop layers, readable inputs, no hover-only layout. */
-@media(max-width:700px){:root,body[data-style]{--polish-blur:12px;--glass-surface:rgba(var(--surface-rgb),.78)}
- body.dark :is(.profile-list-nav,.catalog-filter-panel){backdrop-filter:none;-webkit-backdrop-filter:none}
- body.dark :is(.social-panel,.profile-settings-dialog,.shell-dialog,#auth-dialog,#collection-dialog) :is(input:not([type=checkbox]):not([type=radio]),textarea){font-size:16px}
-}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root,body[data-style]{--glass-surface:rgba(var(--surface-rgb),.97)}}
-@media(prefers-reduced-transparency:reduce){:root,body[data-style]{--glass-surface:rgb(var(--surface-rgb))}body.dark :is(.liquid-glass,.social-panel,.profile-settings-dialog,.shell-dialog,#auth-dialog,#collection-dialog,#about-dialog){backdrop-filter:none;-webkit-backdrop-filter:none}}
-@media(prefers-reduced-motion:reduce){body.dark :is(.shell-dialog,.profile-settings-dialog,.achievement,.public-badge,.social-message,.social-comment,.select-menu){animation:none!important;transition:none!important}.anime-card.is-tilting .poster-button,.recent-card.is-tilting .recent-poster{box-shadow:none}}
-/* A broad specular highlight follows the existing desktop pointer frame.
-   This is opt-in to hovered glass only, never a timer or a video overlay. */
+body.dark .social-chat .is-own .social-bubble,body.dark .achievement.is-unlocked,body.dark .public-badge{background-color:rgba(var(--accent-rgb),.17);border-color:rgba(var(--accent-rgb),.35)}
+body.dark .social-comments{background:transparent;box-shadow:none;border:0;backdrop-filter:none}
+/* Only the image moves. Titles and tap targets keep their layout. */
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
- body.dark :is(.shell-dialog,.profile-v3-identity,.catalog-filter-panel,.social-panel:not(.social-comments)).is-tilting{
-  background:radial-gradient(ellipse 260px 200px at var(--glow-x,50%) var(--glow-y,0%),#ffffff0e,transparent 85%),var(--glass-reflection),var(--glass-surface);
-  box-shadow:inset 0 1px 2px #ffffff35,inset 1px 0 5px #ffffff0a,inset 0 -2px 4px #0003,0 4px 10px #0002,0 18px 38px #0003;
+ body.dark :is(.anime-card,.recent-card,.watch-recommendation,.details-visual,.style-option) :is(.poster-button,.recent-poster,.details-poster,.style-swatch),body.dark .watch-recommendation img{
+  transition:transform .36s cubic-bezier(.18,.72,.28,1),box-shadow .32s!important;
  }
+ body.dark :is(.anime-card,.recent-card,.details-visual,.style-option).is-tilting :is(.poster-button,.recent-poster,.details-poster,.style-swatch),body.dark .watch-recommendation.is-tilting img{
+  transform:perspective(810px) rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg)) translateZ(16px)!important;
+  box-shadow:0 12px 26px #0005!important;transition-duration:.13s!important
+ }
+ body.dark :is(.poster-button,.recent-poster) img{transition:transform .45s ease-out!important}
+ body.dark .is-tilting :is(.poster-button,.recent-poster) img{transform:scale(1.045) translate(calc((var(--glow-x,50%) - 50%)*.025),calc((var(--glow-y,50%) - 50%)*.025))!important}
+ .watch-recommendation svg{transition:transform .2s}
+ .watch-recommendation:hover svg{transform:translateX(3px)}
+ body.dark .is-tilting :is(.poster-button,.recent-poster):after{opacity:.44}
+ body.dark .video-controls button:active svg{transform:scale(.87)}
+ body.dark .video-controls svg{transition:transform .18s}
+ body.dark .video-controls [data-video=options][aria-expanded=true] svg{transform:rotate(90deg)}
+}
+@media(prefers-reduced-motion:reduce),(hover:none){
+ body.dark .anime-card .poster-button,body.dark .recent-poster{transform:none!important}
 }
 /* Preserve contrast over busy promotional artwork on a small screen. */
 @media(max-width:700px){.home-container .hero-content h1{text-shadow:0 2px 18px #0007}.home-container .hero-content>p{color:#f0eef4;opacity:.94;text-shadow:0 1px 7px #0009}}
@@ -104,13 +63,6 @@ body.dark :is(.profile-v3-stats,.social-stats)>div>span{max-width:100%;line-heig
  body.dark .mobile-catalog-dialog .mobile-panel-heading{margin-bottom:20px}
  body.dark :is(.profile-v3-stats,.social-stats)>div{border-radius:16px}
 }
-@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
- .profile-v3-stats>div{transition:transform .38s var(--glass-motion),box-shadow .38s;transform:perspective(600px) translateY(0) rotateX(0deg)}
- .profile-v3-stats>div:hover{transform:perspective(600px) translateY(-2px) rotateX(2deg);box-shadow:inset 0 1px #ffffff30,inset 0 -2px 4px #0002,0 9px 22px #0002}
- .shell-destinations>:is(a,button){transition:background-position .5s var(--glass-motion),transform .28s var(--glass-motion),box-shadow .3s}
- .shell-destinations>:is(a,button):hover{transform:translateX(3px);box-shadow:inset 0 1px #ffffff20,0 4px 14px #0001}
- :is(.profile-settings-dialog,.shell-dialog,.social-panel) .button:active{transform:scale(.98)}
-}
 /* Compact mobile list tabs; the menu uses the same read-only selection and actions. */
 body .profile-list-nav>.profile-list-edit{display:none}
 .profile-lists-dialog{width:min(420px,calc(100vw - 24px));max-height:80dvh;box-sizing:border-box;padding:18px;border-radius:24px;overflow:auto;color:var(--text)}
@@ -122,4 +74,93 @@ body .profile-list-nav>.profile-list-edit{display:none}
  body .profile-v3 .profile-list-nav>button{flex:0 0 auto!important;white-space:nowrap!important;min-height:44px;padding:10px 12px!important}
  body .profile-v3 .profile-list-nav>[data-action]{display:none}
  body .profile-v3 .profile-list-nav>.profile-list-edit{display:flex;align-items:center;justify-content:center;width:44px;min-width:44px;padding:10px!important}
+}
+
+/* A single row, including on narrow screens and in landscape. */
+#watch-page .video-shell .video-controls{
+ --hit:38px;display:flex!important;flex-flow:row nowrap!important;align-items:center;justify-content:start;
+ width:100%;height:auto!important;min-height:0;gap:4px;padding:5px 9px;box-sizing:border-box;
+ background:#111318;backdrop-filter:none;-webkit-backdrop-filter:none;transition:opacity .2s
+}
+#watch-page .video-controls>*{order:0!important;margin:0!important}
+#watch-page .video-controls [data-video=play]{order:-1!important}
+#watch-page .video-controls .video-seek{flex:1 1 0!important;min-width:0;width:0;height:30px;max-width:none;padding:0}
+#watch-page .video-controls .video-time{flex:none;min-width:0;display:block;font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap;padding:0 5px}
+#watch-page .video-controls .icon-button:not([hidden]){
+ display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 var(--hit)!important;
+ width:var(--hit)!important;min-width:0!important;height:var(--hit)!important;min-height:0!important;
+ padding:0!important;border:0;border-radius:8px;background:transparent;color:#fafafa
+}
+#watch-page .video-controls .icon-button:is(:hover,[aria-expanded=true],[aria-pressed=true]){background:#ffffff16}
+#watch-page .video-controls svg{width:20px;height:20px}
+#watch-page .video-controls .video-sound{display:inline-flex;flex:0 0 auto;min-width:0}
+#watch-page .video-shell [hidden]{display:none!important}
+#watch-page .play-options{
+ position:absolute;z-index:20;right:8px;bottom:52px;width:min(310px,calc(100% - 16px));
+ max-height:calc(100% - 60px);overflow:auto;overscroll-behavior:contain;padding:7px;
+ border-radius:12px;box-sizing:border-box;background:#171a21fa;color:white;box-shadow:0 4px 20px #0005;color-scheme:dark
+}
+#watch-page .play-options label{display:grid;grid-template-columns:32% minmax(0,1fr);gap:6px;align-items:center;padding:3px 6px;font-size:13px;margin:0;color:#dcdde4}
+#watch-page .play-options select{display:block;position:static;opacity:1;appearance:auto;pointer-events:auto;min-width:0;width:100%;max-width:100%;height:36px;min-height:0;padding:0 6px;border:0;border-radius:6px;background:#292d36;color:white;font-size:14px;text-overflow:ellipsis}
+#watch-page :is(.player-pickers,.episode-nav){display:flex;flex-wrap:nowrap;align-items:end;gap:10px;max-width:570px;margin:10px auto;padding:0}
+#watch-page :is(.player-pickers,.episode-nav)>:is(label,button):not([hidden]){min-width:0;flex:1;margin:0;max-width:100%}
+#watch-page .player-pickers .site-select{min-width:0;width:100%}
+#watch-page .player-pickers .select-trigger,#watch-page .episode-nav button{min-height:42px;padding:9px 12px;font-size:14px;border-radius:11px}
+#watch-page .episode-nav button[hidden]{display:none!important}
+#watch-page .season-tabs{max-width:570px;margin-inline:auto}
+.similar-rows{display:contents}
+html.watch-expanded,html.watch-expanded body{overflow:hidden!important}
+html.watch-expanded :is(.mobile-bottom-nav,.header,.mobile-topbar){display:none!important}
+html.watch-expanded #watch-page .video-shell.screen-fit{position:fixed!important;inset:0!important;width:100%!important;height:100dvh!important;max-width:none!important;max-height:none!important;z-index:9999;margin:0!important;border-radius:0;background:black}
+#watch-page .video-shell:is(.screen-fit,:fullscreen) .video-wrap{height:100%!important;width:100%;max-height:none;aspect-ratio:auto}
+#watch-page .video-shell:is(.screen-fit,:fullscreen) video{height:100%!important;width:100%;object-fit:contain}
+#watch-page .video-shell:is(.screen-fit,:fullscreen) .video-controls{position:absolute;inset:auto 0 0;z-index:8;padding:5px max(8px,env(safe-area-inset-right)) max(6px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));background:#090b10df}
+#watch-page .video-shell:is(.screen-fit,:fullscreen) .skip-segment{bottom:calc(64px + env(safe-area-inset-bottom));right:max(12px,env(safe-area-inset-right))}
+#watch-page .video-shell:is(.screen-fit,:fullscreen) .play-options{bottom:calc(54px + env(safe-area-inset-bottom));right:max(8px,env(safe-area-inset-right));max-height:calc(100% - 66px - env(safe-area-inset-bottom))}
+#watch-page .video-shell.controls-idle .video-controls{opacity:0;pointer-events:none}
+@media(max-width:760px),(pointer:coarse){
+ #watch-page .video-shell .video-controls{--hit:clamp(30px,8.7vw,36px);gap:1px;padding:3px 4px}
+ #watch-page .video-controls .video-volume-reveal{display:none}
+ #watch-page .video-controls svg{width:18px;height:18px}
+ #watch-page .video-controls .video-time{font-size:10px;padding:0 3px}
+ #watch-page .play-options{bottom:44px;max-height:calc(100% - 48px);padding:4px}
+ #watch-page .play-options select{font-size:16px}
+ #watch-page .episode-nav button,#watch-page .player-pickers .select-trigger{font-size:12px;line-height:1.25;padding:8px 5px;gap:4px}
+ #watch-page .episode-nav button{min-height:46px}
+ #watch-page .episode-nav svg{width:15px;flex:none}
+ #watch-page .player-pickers,#watch-page .episode-nav{gap:7px}
+}
+@media(max-width:359px){#watch-page .video-controls .video-time{display:none}}
+@media(prefers-reduced-motion:no-preference){.play-options:not([hidden]){animation:show-options .15s ease-out}@keyframes show-options{from{opacity:0;transform:translateY(4px)}}}
+body[data-style="graphite"],.style-swatch[data-style="graphite"]{--scene-image:url("assets/scenes-v4/graphite.webp");--scene-base:#14171b;--surface-rgb:20,23,27;--accent:#99aebe;--accent-rgb:153,174,190;--accent-ink:#10141c}
+body[data-style="iris"],.style-swatch[data-style="iris"]{--scene-image:url("assets/scenes-v4/iris.webp");--scene-base:#1b1826;--surface-rgb:27,24,38;--accent:#bcabdc;--accent-rgb:188,171,220;--accent-ink:#10141c}
+body[data-style="lagoon"],.style-swatch[data-style="lagoon"]{--scene-image:url("assets/scenes-v4/lagoon.webp");--scene-base:#0e2225;--surface-rgb:14,34,37;--accent:#80cfc3;--accent-rgb:128,207,195;--accent-ink:#10141c}
+body[data-style="ember"],.style-swatch[data-style="ember"]{--scene-image:url("assets/scenes-v4/ember.webp");--scene-base:#241915;--surface-rgb:36,25,21;--accent:#e9a176;--accent-rgb:233,161,118;--accent-ink:#10141c}
+body[data-style="midnight"],.style-swatch[data-style="midnight"]{--scene-image:url("assets/scenes-v4/midnight.webp");--scene-base:#10172a;--surface-rgb:16,23,42;--accent:#91aff1;--accent-rgb:145,175,241;--accent-ink:#10141c}
+body[data-style="forest"],.style-swatch[data-style="forest"]{--scene-image:url("assets/scenes-v4/forest.webp");--scene-base:#122019;--surface-rgb:18,32,25;--accent:#a5c79b;--accent-rgb:165,199,155;--accent-ink:#10141c}
+body[data-style="wine"],.style-swatch[data-style="wine"]{--scene-image:url("assets/scenes-v4/wine.webp");--scene-base:#25161b;--surface-rgb:37,22,27;--accent:#de8e95;--accent-rgb:222,142,149;--accent-ink:#10141c}
+body[data-style="slate"],.style-swatch[data-style="slate"]{--scene-image:url("assets/scenes-v4/slate.webp");--scene-base:#182028;--surface-rgb:24,32,40;--accent:#adcbd6;--accent-rgb:173,203,214;--accent-ink:#10141c}
+body[data-style="sakura"],.style-swatch[data-style="sakura"]{--scene-image:url("assets/scenes-v4/sakura.webp");--scene-base:#281c26;--surface-rgb:40,28,38;--accent:#e8b5cf;--accent-rgb:232,181,207;--accent-ink:#10141c}
+body[data-style="sand"],.style-swatch[data-style="sand"]{--scene-image:url("assets/scenes-v4/sand.webp");--scene-base:#232016;--surface-rgb:35,32,22;--accent:#e0c887;--accent-rgb:224,200,135;--accent-ink:#10141c}
+.style-swatch[data-style="graphite"]{--scene-image:url("assets/scenes-v4/graphite-preview.webp")}
+.style-swatch[data-style="iris"]{--scene-image:url("assets/scenes-v4/iris-preview.webp")}
+.style-swatch[data-style="lagoon"]{--scene-image:url("assets/scenes-v4/lagoon-preview.webp")}
+.style-swatch[data-style="ember"]{--scene-image:url("assets/scenes-v4/ember-preview.webp")}
+.style-swatch[data-style="midnight"]{--scene-image:url("assets/scenes-v4/midnight-preview.webp")}
+.style-swatch[data-style="forest"]{--scene-image:url("assets/scenes-v4/forest-preview.webp")}
+.style-swatch[data-style="wine"]{--scene-image:url("assets/scenes-v4/wine-preview.webp")}
+.style-swatch[data-style="slate"]{--scene-image:url("assets/scenes-v4/slate-preview.webp")}
+.style-swatch[data-style="sakura"]{--scene-image:url("assets/scenes-v4/sakura-preview.webp")}
+.style-swatch[data-style="sand"]{--scene-image:url("assets/scenes-v4/sand-preview.webp")}
+@media(max-width:700px) and (orientation:portrait){
+body[data-style="graphite"]{--scene-image:url("assets/scenes-v4/graphite-mobile.webp")}
+body[data-style="iris"]{--scene-image:url("assets/scenes-v4/iris-mobile.webp")}
+body[data-style="lagoon"]{--scene-image:url("assets/scenes-v4/lagoon-mobile.webp")}
+body[data-style="ember"]{--scene-image:url("assets/scenes-v4/ember-mobile.webp")}
+body[data-style="midnight"]{--scene-image:url("assets/scenes-v4/midnight-mobile.webp")}
+body[data-style="forest"]{--scene-image:url("assets/scenes-v4/forest-mobile.webp")}
+body[data-style="wine"]{--scene-image:url("assets/scenes-v4/wine-mobile.webp")}
+body[data-style="slate"]{--scene-image:url("assets/scenes-v4/slate-mobile.webp")}
+body[data-style="sakura"]{--scene-image:url("assets/scenes-v4/sakura-mobile.webp")}
+body[data-style="sand"]{--scene-image:url("assets/scenes-v4/sand-mobile.webp")}
 }

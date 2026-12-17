@@ -1,3 +1,4 @@
+import {similarIndex} from './lib/similar.mjs';
 import {reconcile,identityMatcher} from '../src/announcements/model.js';
 import {repairDisplayMetadata} from './lib/catalog-display.mjs';
 import {prepareChunks} from './lib/catalog-chunks.mjs';
@@ -19,7 +20,10 @@ const revision=createHash('sha256').update(rawPublication).digest('hex').slice(0
 // Generate browser-only views without changing the canonical catalogue or media schema.
 const chunks=prepareChunks(runtime.items,JSON.parse(await readFile('src/catalog-metadata.json','utf8')),revision);
 await writeFile('src/catalog-bootstrap.json',JSON.stringify(chunks.bootstrap));
+const similar=similarIndex(chunks.cards);
 for(const base of ['dist/data/catalog','../data/catalog']){
+ await mkdir(base+'/similar',{recursive:true});
+ for(const [i,rows] of similar.entries())await writeFile(base+'/similar/'+i+'.json',JSON.stringify(rows));
  await mkdir(base+'/cards',{recursive:true});await mkdir(base+'/browse',{recursive:true});
  if(Buffer.byteLength(JSON.stringify(chunks.search))>8*1024*1024)throw Error('Search index exceeds mobile budget');
  await writeFile(base+'/search.json',JSON.stringify(chunks.search));

@@ -1,3 +1,3 @@
 export const styles = ['graphite', 'iris', 'lagoon', 'ember', 'midnight', 'forest', 'wine', 'slate', 'sakura', 'sand'];
-export const styleColors = {graphite:'#131517',iris:'#191224',lagoon:'#0b1d24',ember:'#25170f',midnight:'#0e1529',forest:'#101e17',wine:'#271019',slate:'#1c2226',sakura:'#281a27',sand:'#282113'};
+export const styleColors = {"graphite":"#14171b","iris":"#1b1826","lagoon":"#0e2225","ember":"#241915","midnight":"#10172a","forest":"#122019","wine":"#25161b","slate":"#182028","sakura":"#281c26","sand":"#232016"};
 export const normalizeStyle = value => styles.includes(value) ? value : 'graphite';

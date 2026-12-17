@@ -16,7 +16,7 @@ export function installMobileShell({lang=()=> 'ru',win=window,doc=document}={}){
   panel.innerHTML=`<div class="mobile-panel-heading"><strong>${w[kind]}</strong><button class="button soft" data-mobile-close>${w.done}</button></div>`;panel.append(source);doc.body.append(panel);panel.showModal();
   panel.addEventListener('cancel',e=>{e.preventDefault();close();});panel.addEventListener('click',e=>{if(e.target.closest('[data-mobile-close]'))close();else if(e.target===panel){const r=panel.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close();}});
  }
- doc.addEventListener('click',e=>{const button=e.target.closest('[data-mobile-panel],[data-mobile-back]');if(!button)return;if(button.hasAttribute('data-mobile-back')){if(previous)win.history.back();else win.location.hash='home';return;}open(button.dataset.mobilePanel,button);});
+ doc.addEventListener('click',e=>{const button=e.target.closest('[data-mobile-panel],[data-mobile-back]');if(!button)return;if(button.hasAttribute('data-mobile-back')){if(previous||win.history.state?.fromYomiku)win.history.back();else win.location.hash='home';return;}open(button.dataset.mobilePanel,button);});
  win.addEventListener('hashchange',()=>{previous=current;current=win.location.hash;close();});doc.addEventListener('yomiku:navigation',close);phone.addEventListener('change',()=>{if(!phone.matches)close();});
  return {close};
 }

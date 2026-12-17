@@ -1,8 +1,19 @@
-// Use the OS-provided PiP window; never replace it with a DOM overlay.
-export function webkitPiP(video){return typeof video.webkitSetPresentationMode==='function'&&typeof video.webkitSupportsPresentationMode==='function'&&video.webkitSupportsPresentationMode('picture-in-picture');}
-export function supportsPiP(video,doc=document){return webkitPiP(video)||!!(doc.pictureInPictureEnabled&&video.requestPictureInPicture);}
+// Keep the request in the original tap, including Safari's presentation-mode API.
+export function webkitPiP(video){
+ try{return typeof video.webkitSetPresentationMode==='function'&&
+   (typeof video.webkitSupportsPresentationMode!=='function'||video.webkitSupportsPresentationMode('picture-in-picture'));}
+ catch{return false;}
+}
+export function supportsPiP(video,doc=document){
+ return webkitPiP(video)||!!(doc.pictureInPictureEnabled&&video.requestPictureInPicture);
+}
 export async function togglePiP(video,doc=document){
- if(webkitPiP(video)){video.webkitSetPresentationMode(video.webkitPresentationMode==='picture-in-picture'?'inline':'picture-in-picture');return;}
- if(doc.pictureInPictureElement)await doc.exitPictureInPicture();
- else if(doc.pictureInPictureEnabled&&video.requestPictureInPicture)await video.requestPictureInPicture();
+ if(doc.pictureInPictureElement===video)return doc.exitPictureInPicture();
+ if(video.webkitPresentationMode==='picture-in-picture')return video.webkitSetPresentationMode('inline');
+ if(doc.pictureInPictureEnabled&&video.requestPictureInPicture){
+  try{return await video.requestPictureInPicture();}
+  catch(error){if(!webkitPiP(video))throw error;}
+ }
+ if(webkitPiP(video))return video.webkitSetPresentationMode('picture-in-picture');
+ throw Error('PiP unavailable');
 }

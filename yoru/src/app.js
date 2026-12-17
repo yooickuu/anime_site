@@ -1,10 +1,11 @@
+import {installLiquidMotion} from './liquid-motion.js';
 import {installMobileShell} from './mobile-shell.js';
 import {historyAgo} from './history-display.js';
 import {ownProfileView,settingsView,mountOwnLists} from './profile-redesign.js';
 import {catalogView} from './catalog-view.js';
 import {similarTitles} from './recommendations.js';
 import {headerHTML,installShell} from './ui-shell.js';
-import {installLiquidMotion} from './liquid-motion.js';
+
 import {recentHistory} from './profile-history.js';
 import {createUiCache} from './ui-cache.js';
 import {requestCache} from './request-cache.js';
@@ -72,7 +73,7 @@ async function syncMainProfile(){
 }
 let togetherModule,togetherSession,togetherLoading=false,togetherVersion=0;
 const togetherRoom=()=>new URL(location.href).searchParams.get('room');
-function roomURL(id){const url=new URL(location.href);if(id)url.searchParams.set('room',id);else url.searchParams.delete('room');history.replaceState(null,'',url.href);}
+function roomURL(id){const url=new URL(location.href);if(id)url.searchParams.set('room',id);else url.searchParams.delete('room');history.replaceState(history.state,'',url.href);}
 function stopTogether(){++togetherVersion;togetherSession?.dispose();togetherSession=null;roomURL(null);}
 async function ensureTogether(create=false){
  if(togetherSession){togetherSession.attach();return;}
@@ -101,7 +102,7 @@ import {initSelectMenus, enhanceSelects, closeSelectMenu} from './select-menu.js
 import {createPlayback} from './playback.js';
 import {cropAvatar,cropBanner} from './avatar-crop.js';
 import {authErrorKey} from "./public-config.js";
-import {combinedCatalogue, searchCatalogue, recentTitles, resolveRelease, videoEpisode, findWatchRelease, discoveryIndex, prepareEpisodeAudio, publishedItems, isPublished, releaseSeasons, knownSeasons, catalogueYears} from "./sources.js";
+import {similarCards,combinedCatalogue, searchCatalogue, recentTitles, resolveRelease, videoEpisode, findWatchRelease, discoveryIndex, prepareEpisodeAudio, publishedItems, isPublished, releaseSeasons, knownSeasons, catalogueYears} from "./sources.js";
 import {icon} from "./icons.js";
 import {controlsHTML, attachControls} from "./player-controls.js";
 import { chooseQuality } from "./provider.js";
@@ -545,6 +546,10 @@ async function openDetails(id) {
   a={...a,catalogOnly:!isPublished(a.id)};
   id = a.id;
   detailId = id;
+  if(!a.catalogOnly&&!watchView&&!navigator.connection?.saveData){
+    void findWatchRelease(id).catch(()=>{});
+    void import(new URL(__WATCH_VIEW_ASSET__,document.baseURI).href).then(m=>{watchView=m.watchView;}).catch(()=>{});
+  }
   const e = state.entries[id] || {};
   $("#details").className = "details-dialog";
   $("#details").innerHTML =
@@ -958,8 +963,17 @@ function latestProgress(id) {
     .filter((p) => p?.id === id)
     .sort((a, b) => b.updated - a.updated)[0];
 }
+async function refreshSimilar(id,sidebar){
+  const active=()=>sidebar.isConnected&&current?.id===id;
+  try{
+    const [rows,view]=await Promise.all([similarCards(id,active),import(new URL(__WATCH_VIEW_ASSET__,document.baseURI).href)]);
+    if(!active()||!rows.length)return;
+    const next=[...new Map([...rows,...similarTitles(current,publishedItems,10)].map(a=>[a.id,a])).values()].slice(0,10);
+    sidebar.innerHTML=view.similarHTML(next,title,cover);
+  }catch{/* Keep local suggestions offline. */}
+}
 function playerHTML() {
-  const related=similarTitles(current,[...publishedItems,...onlineItems,...playerSeasons],7);
+  const related=similarTitles(current,[...publishedItems,...onlineItems,...playerSeasons],10);
   return watchView({a:current,t,title,cover,lang,speed:state.preferences.speed,related});
 }
 async function openPlayer(id, requested, pushRoute=true) {
@@ -1007,13 +1021,16 @@ async function openPlayer(id, requested, pushRoute=true) {
     seasonGroup=seasonMenu(a,playerSeasons,episode).find(x=>x.selected)?.extra?'extras':'main';
     selectedAudio=preferredAudio(playerAudioChoices(a,episode),state.preferences,a.id);
     const hash=`#watch/${a.id}/${episode}`;
-    if(pushRoute && location.hash!==hash)history.pushState(null,'',hash);else history.replaceState(null,'',hash);
+    if(pushRoute && location.hash!==hash)history.pushState({fromYomiku:true},'',hash);else history.replaceState(history.state,'',hash);
     render(true);window.scrollTo({top:0,behavior:'instant'});
     attachVideo();
     renderEpisodes();
     const playerId = current.id;
+    const sidebar=$('.similar-rows');
+
     releaseSeasons(a).then(items=>{if(current?.id===playerId && (page==='watch' && !!$('#video'))){playerSeasons=items;renderEpisodes();}}).catch(()=>{});
     await updateSource(true);
+    if(sidebar?.isConnected)void refreshSimilar(playerId,sidebar);
   } finally {
     playerOpening = false;
   }
@@ -1064,7 +1081,7 @@ async function updateSource(play = false, refresh = false, position, triedAudio 
   const onMetadata=()=>{
     if(generation!==sourceGeneration)return;
     skipTiming={};skipOverlay?.update();
-    if(current?.catalogApproved)providerTiming={...providerTiming,...approvedSkipTimes(providerTiming,video.duration)};
+    if(current?.catalogApproved)skipTiming=approvedSkipTimes(providerTiming,video.duration);
     recordReady=true;
     loadAutomaticSkips();
   };
@@ -1201,7 +1218,7 @@ async function switchEpisode(n, play = false) {
   if (!current || !Number.isInteger(n) || n < 1 || n > current.episodes || n === episode) return;
   recordProgress();
   episode = n;
-  history.replaceState(null,'',`#watch/${current.id}/${episode}`);
+  history.replaceState(history.state,'',`#watch/${current.id}/${episode}`);
   await updateSource(play);
 }
 function attachVideo() {
@@ -1244,7 +1261,8 @@ async function loadAutomaticSkips(){
   const row=current.episodeManifest?.[episode-1];
   const timing=row?.season===0?{}:await automaticSkipTimes(current.ids?.mal||current.malId,Number(row?.ordinal??current.episodeNumbers?.[episode-1]??episode),video.duration);
   if(own!==sourceGeneration||key!==sourceKey||request!==skipRequest||video!==$('#video'))return;
-  skipTiming=timing;skipOverlay?.update();
+  for(const kind of ['opening','ending'])if(!skipTiming[kind]&&timing[kind])skipTiming[kind]=timing[kind];
+  skipOverlay?.update();
   if(notice)notice.textContent=timing.opening||timing.ending?'':t('skipUnavailable');
 }
 async function uploadAvatar(file) {
@@ -1326,13 +1344,17 @@ function showAbout() {
   $("#about-dialog").showModal();
 }
 async function selectSeason(value){
- if(value.startsWith('release:')){const [,id,season]=value.split(':');const a=playerSeasons.find(a=>a.id===id)||byId(id);const i=a?.episodeManifest?.findIndex(e=>(e.season??1)===Number(season));if(a&&i>=0)await openPlayer(id,i+1);}
+ if(value.startsWith('release:')){const [,id,season]=value.split(':');const a=playerSeasons.find(a=>a.id===id)||byId(id);const i=a?.episodeManifest?.findIndex(e=>(e.season??1)===Number(season));if(a&&i>=0)await openPlayer(id,i+1,false);}
  else if(value.startsWith('season:')){const season=Number(value.slice(7)),i=current.episodeManifest.findIndex(e=>(e.season??1)===season);if(i>=0)await switchEpisode(i+1,!!state.preferences.autoPlay);}
 }
 document.addEventListener("click", async (event) => {
   const b = event.target.closest("button");
   if (!b) return;
   try {
+    if(b.hasAttribute('data-watch-back')){
+      if(history.state?.fromYomiku)history.back();else navigate('home');
+      return;
+    }
     if(b.dataset.seasonGroup){
       seasonGroup=b.dataset.seasonGroup;
       const entries=seasonMenu(current,playerSeasons,episode).filter(item=>!!item.extra===(seasonGroup==='extras'));
@@ -1807,7 +1829,13 @@ document.addEventListener("error", event => {
   }
   if(!img.dataset.poster)return;
   const a=byId(img.dataset.poster);
-  if(a?.posterFallback && img.src!==a.posterFallback && !img.dataset.retried){img.dataset.retried="true";img.src=a.posterFallback;}
+  const original=img.getAttribute('src');
+  const fallback=[a?.posterFallback,a?.image].find(url=>url&&url!==original);
+  if(fallback&&!img.dataset.retried){img.dataset.retried='true';img.src=fallback;return;}
+  if(!img.dataset.retryOnce&&original){
+    img.dataset.retryOnce='true';
+    setTimeout(()=>{if(img.isConnected&&img.getAttribute('src')===original&&!img.naturalWidth)img.src=original;},900);
+  }
 },true);
 
 window.addEventListener('yoru:posters-ready',()=>{
@@ -1818,7 +1846,7 @@ window.addEventListener('yoru:source-ready',()=>{combinedCatalogue.clear();resol
 
 window.addEventListener('scroll',()=>document.querySelector('.header')?.classList.toggle('scrolled',window.scrollY>40),{passive:true});
 
-document.addEventListener('load',event=>{const img=event.target;if(!(img instanceof HTMLImageElement))return;if(img.id==='profile-banner-image'){img.parentElement?.classList.toggle('portrait-banner',img.naturalHeight>img.naturalWidth);const fill=img.parentElement?.querySelector('.profile-banner-fill');if(fill){fill.src=img.currentSrc;fill.hidden=false;}}if(img.dataset.detailsArt){const fill=img.closest('.details-artwork')?.querySelector('.details-art-fill');if(fill){fill.hidden=false;if(fill.getAttribute('src')!==img.getAttribute('src'))fill.src=img.getAttribute('src');}}if(img.dataset.detailsArt){img.closest('.details-artwork')?.classList.toggle('portrait-art',img.naturalWidth<img.naturalHeight);void import(new URL(__DETAIL_ART_ASSET__,document.baseURI).href).then(m=>m.improveDetailImage(img,byId(img.dataset.detailsArt))).catch(()=>{});}else if(img.dataset.poster)void improvePoster(img,byId(img.dataset.poster));},true);
+document.addEventListener('load',event=>{const img=event.target;if(!(img instanceof HTMLImageElement))return;if(img.id==='profile-banner-image'){img.parentElement?.classList.toggle('portrait-banner',img.naturalHeight>img.naturalWidth);const fill=img.parentElement?.querySelector('.profile-banner-fill');if(fill){fill.src=img.currentSrc;fill.hidden=false;}}if(img.dataset.detailsArt){const fill=img.closest('.details-artwork')?.querySelector('.details-art-fill');if(fill){fill.hidden=false;if(fill.getAttribute('src')!==img.getAttribute('src'))fill.src=img.getAttribute('src');}}if(img.dataset.detailsArt){img.closest('.details-artwork')?.classList.toggle('portrait-art',img.naturalWidth<img.naturalHeight);void import(new URL(__DETAIL_ART_ASSET__,document.baseURI).href).then(m=>m.improveDetailImage(img,byId(img.dataset.detailsArt))).catch(()=>{});}else if(img.dataset.poster&&img.closest('.details-dialog'))void improvePoster(img,byId(img.dataset.poster));},true);
 
 function closeSearchSuggestions(){
  ++searchSuggestionsVersion;
@@ -1861,5 +1889,5 @@ document.addEventListener('pointerover',warmSocial,{passive:true});document.addE
 async function interfacePending(element,action){const notice=document.createElement('span');notice.className='ui-pending';notice.role='status';notice.textContent=t('loading');element.setAttribute('aria-busy','true');element.classList.add('ui-busy');element.append(notice);try{await new Promise(resolve=>requestAnimationFrame(()=>setTimeout(resolve,0)));return await action();}finally{notice.remove();element.removeAttribute('aria-busy');element.classList.remove('ui-busy');}}
 
 installMobileShell({lang:()=>lang});
-installShell({user:()=>user,displayName:()=>state.preferences.name||user?.user_metadata?.name,avatar:()=>avatarUrl,appearance:appearanceHTML,lang:()=>lang,title,cover,search:searchCatalogue,local:q=>q.trim()?suggestions(publishedItems,q):publishedItems.slice(0,6),subtitle:key=>({titles:{ru:'Найди свою следующую историю',en:'Find your next story',ja:'次の物語を探す'},people:{ru:'Найти по никнейму',en:'Search by nickname',ja:'ニックネームで検索'},chats:{ru:'Друзья и групповые чаты',en:'Friends and group chats',ja:'友達とグループチャット'}})[key][lang]});
 installLiquidMotion();
+installShell({user:()=>user,displayName:()=>state.preferences.name||user?.user_metadata?.name,avatar:()=>avatarUrl,appearance:appearanceHTML,lang:()=>lang,title,cover,search:searchCatalogue,local:q=>q.trim()?suggestions(publishedItems,q):publishedItems.slice(0,6),subtitle:key=>({titles:{ru:'Найди свою следующую историю',en:'Find your next story',ja:'次の物語を探す'},people:{ru:'Найти по никнейму',en:'Search by nickname',ja:'ニックネームで検索'},chats:{ru:'Друзья и групповые чаты',en:'Friends and group chats',ja:'友達とグループチャット'}})[key][lang]});

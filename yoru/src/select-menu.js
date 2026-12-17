@@ -17,6 +17,7 @@ function labelFor(select) {
   return label ? [...label.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent.trim()).join(' ') : '';
 }
 function enhance(select) {
+  if(select.closest(".play-options"))return;
   if (widgets.has(select)) { widgets.get(select).sync(); return; }
   const wrapper = document.createElement('span');
   wrapper.className = 'site-select';

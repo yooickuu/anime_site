@@ -190,5 +190,6 @@ export const byId = (id) =>
 export const titleFor = (a, lang) =>
   a?.translations?.[lang]?.[0] || (lang!=="ru"?a?.originalTitle:"") || a?.title || "";
 export const descriptionFor = (a, lang) =>
-  a?.translations?.[lang]?.[1] || (lang==='ja'?a?.translations?.en?.[1]:'') || a?.description || "";
+  String(a?.translations?.[lang]?.[1] || (lang==='ja'?a?.translations?.en?.[1]:'') || a?.description || "")
+    .replace(/\s*(?:<br\s*\/?>\s*)*[\[(]?source\s*:[\s\S]*$/i,'').trim();
 export const cover = (a) => preferredPoster(a) || (a.providerId ? "" : `assets/${a.id}.jpg`);

@@ -1,62 +1,62 @@
 {
   "graphite": {
-    "image": "assets/scenes-v2/graphite.webp",
+    "image": "assets/scenes-v4/graphite.webp",
     "width": 1672,
     "height": 941,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "source": "Original anime landscape generated with imagegen"
   },
   "iris": {
-    "image": "assets/scenes-v2/iris.webp",
+    "image": "assets/scenes-v4/iris.webp",
     "width": 1672,
     "height": 941,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "source": "Original anime landscape generated with imagegen"
   },
   "lagoon": {
-    "image": "assets/scenes-v2/lagoon.webp",
+    "image": "assets/scenes-v4/lagoon.webp",
     "width": 1672,
     "height": 941,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "source": "Original anime landscape generated with imagegen"
   },
   "ember": {
-    "image": "assets/scenes-v2/ember.webp",
+    "image": "assets/scenes-v4/ember.webp",
     "width": 1672,
-    "height": 940,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "height": 941,
+    "source": "Original anime landscape generated with imagegen"
   },
   "midnight": {
-    "image": "assets/scenes-v2/midnight.webp",
+    "image": "assets/scenes-v4/midnight.webp",
     "width": 1672,
     "height": 941,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "source": "Original anime landscape generated with imagegen"
   },
   "forest": {
-    "image": "assets/scenes-v2/forest.webp",
+    "image": "assets/scenes-v4/forest.webp",
     "width": 1672,
     "height": 941,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "source": "Original anime landscape generated with imagegen"
   },
   "wine": {
-    "image": "assets/scenes-v2/wine.webp",
+    "image": "assets/scenes-v4/wine.webp",
     "width": 1672,
     "height": 941,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "source": "Original anime landscape generated with imagegen"
   },
   "slate": {
-    "image": "assets/scenes-v2/slate.webp",
+    "image": "assets/scenes-v4/slate.webp",
     "width": 1672,
     "height": 941,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "source": "Original anime landscape generated with imagegen"
   },
   "sakura": {
-    "image": "assets/scenes-v2/sakura.webp",
+    "image": "assets/scenes-v4/sakura.webp",
     "width": 1672,
     "height": 941,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "source": "Original anime landscape generated with imagegen"
   },
   "sand": {
-    "image": "assets/scenes-v2/sand.webp",
+    "image": "assets/scenes-v4/sand.webp",
     "width": 1672,
     "height": 941,
-    "source": "Original anime-inspired environment generated with image_gen"
+    "source": "Original anime landscape generated with imagegen"
   }
 }
