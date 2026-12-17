@@ -1,6 +1,8 @@
-// Load the small ID map only when a visible poster stalls. Never replace a loaded image.
+// Warm the ID map while the main grid renders. Never replace a loaded image.
 export function installPosterRecovery(){
-  let index;
+  const loadIndex=()=>fetch('assets/poster-map-v1.json').then(r=>r.ok?r.json():null).catch(()=>null);
+  const saveData=globalThis.navigator?.connection?.saveData;
+  let index=saveData?null:loadIndex();
   const attempts=new WeakSet();
   async function recover(img){
     const id=img.dataset.poster;
@@ -8,10 +10,7 @@ export function installPosterRecovery(){
     if(!id||!pending()||attempts.has(img))return;
     attempts.add(img);
     try{
-      index??=fetch('assets/poster-map-v1.json').then(r=>{
-        if(!r.ok)throw Error('poster index');
-        return r.json();
-      }).catch(()=>{index=null;return null;});
+      index??=loadIndex();
       const path=(await index)?.posters?.[id];
       if(!pending()||!/^\d+\/\d+$/.test(path))return;
       const alt=new Image();
@@ -34,14 +33,50 @@ export function installPosterRecovery(){
     for(const {target:img,isIntersecting} of entries){
       clearTimeout(timers.get(img));
       if(!isIntersecting)continue;
-      timers.set(img,setTimeout(()=>{visible.unobserve(img);void recover(img);},850));
+      timers.set(img,setTimeout(()=>{visible.unobserve(img);void recover(img);},saveData?850:160));
     }
-  },{rootMargin:'100px'});
+  },{rootMargin:saveData?'100px':'480px 0px'});
+  // Warm the rest of the rendered page without mounting any additional cards.
+  const queue=new Set();
+  const limit=window.matchMedia?.('(max-width:700px)').matches?2:4;
+  let running=0,scheduled=false;
+  function drain(){
+    scheduled=false;
+    if(document.hidden)return;
+    for(const img of queue){
+      if(running>=limit)break;
+      queue.delete(img);
+      if(!img.isConnected||img.naturalWidth)continue;
+      running++;
+      const finish=()=>{
+        clearTimeout(timer);
+        img.removeEventListener('load',finish);
+        img.removeEventListener('error',finish);
+        running--;
+        schedule();
+      };
+      const timer=setTimeout(finish,5000);
+      img.addEventListener('load',finish);
+      img.addEventListener('error',finish);
+      img.loading='eager';
+      setTimeout(()=>void recover(img),450);
+    }
+  }
+  function schedule(){
+    if(scheduled||!queue.size||running>=limit)return;
+    scheduled=true;
+    setTimeout(drain,60);
+  }
+  document.addEventListener('visibilitychange',schedule);
   const scan=(node,add)=>{
     if(node.nodeType!==1)return;
     const track=img=>{
-      if(add){if(!img.naturalWidth)visible.observe(img);}
-      else{clearTimeout(timers.get(img));visible.unobserve(img);}
+      if(add){
+        if(img.naturalWidth)return;
+        visible.observe(img);
+        if(!saveData&&img.loading==='lazy'){queue.add(img);schedule();}
+      }
+      else{queue.delete(img);clearTimeout(timers.get(img));visible.unobserve(img);}
     };
     if(node.matches('img[data-poster]'))track(node);
     else if(node.childElementCount)node.querySelectorAll('img[data-poster]').forEach(track);

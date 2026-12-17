@@ -192,3 +192,11 @@ body[data-style="sand"]{--scene-image:url("assets/scenes-v4/sand-mobile.webp")}
  body.dark[data-style] .header.liquid-header .mobile-topbar{background:transparent!important;box-sizing:border-box;padding:8px 12px;min-height:58px;height:auto;backdrop-filter:none;-webkit-backdrop-filter:none}
  body.dark .mobile-topbar .mobile-search-button{min-width:0;box-sizing:border-box;margin:0}
 }
+
+#watch-page .video-shell.mini-player:popover-open{
+ position:fixed!important;inset:auto 10px calc(var(--mobile-bottom,0px) + 12px) auto!important;
+ width:min(78vw,340px)!important;max-width:none!important;height:auto!important;
+ padding:0!important;margin:0!important;border:0;box-shadow:0 6px 26px #0006;background:#111318
+}
+#watch-page .mini-player .video-controls :is(.video-time,[data-action=cinema]):not([hidden]){display:none!important}
+#watch-page .mini-player .video-wrap{height:auto!important;aspect-ratio:16/9}
