@@ -1,3 +1,4 @@
+import {seekTo} from './seek.js';
 // Separate from HLS/transport: the only playback action is an exact seek.
 export function activeSkip(time,timing,duration){
  if(!Number.isFinite(time)||!Number.isFinite(duration)||duration<=0)return null;
@@ -15,7 +16,7 @@ export function attachSkipOverlay(button,video,{context,t}){
  }
  function click(event){
   event.preventDefault();event.stopPropagation();
-  const mark=active();if(mark){video.currentTime=mark.end;update();}
+  const mark=active();if(mark){seekTo(video,mark.end);update();}
  }
  const events=['timeupdate','seeking','seeked','loadedmetadata','durationchange','ended','emptied'];
  for(const name of events)video.addEventListener(name,update);

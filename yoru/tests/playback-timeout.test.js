@@ -83,3 +83,17 @@ test('HLS transient network errors restart loading; switching videos cancels pen
  assert.equal(second.starts,3);second.callback(null,{fatal:true,type:'network'});assert.equal(states.at(-1),'error');
  player.destroy();
 });
+test('repeated metadata does not rewind a seek or repeat autoplay',()=>{
+ const h=harness();let plays=0;
+ h.video.play=async()=>{plays++};
+ h.player.load({url:'https://example.test/a.mp4',startAt:25,autoplay:true});
+ h.video.dispatchEvent(new Event('loadedmetadata'));
+ assert.equal(h.video.currentTime,25);
+ h.video.currentTime=512;
+ h.video.dispatchEvent(new Event('loadedmetadata'));
+ assert.equal(h.video.currentTime,512);
+ assert.equal(plays,1);
+ h.player.load({url:'https://example.test/b.mp4',startAt:5,autoplay:true});
+ h.video.dispatchEvent(new Event('loadedmetadata'));
+ assert.equal(h.video.currentTime,5);assert.equal(plays,2);
+});

@@ -39,6 +39,16 @@ test('watch controls keep settings together and preserve the video in screen-fit
   assert.equal(v.currentTime,0);
   seek.dispatchEvent(new dom.window.Event('change'));
   assert.equal(v.currentTime,42);
+  seek.dispatchEvent(new dom.window.Event('pointerdown'));
+  seek.value='78';
+  seek.dispatchEvent(new dom.window.Event('input'));
+  v.dispatchEvent(new dom.window.Event('timeupdate'));
+  assert.equal(seek.value,'78');
+  d.dispatchEvent(new dom.window.Event('pointerup'));
+  assert.equal(v.currentTime,78);
+  seek.value='22';
+  seek.dispatchEvent(new dom.window.Event('input'));
+  assert.equal(v.currentTime,22);
   d.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape'}));assert.ok(menu.hidden);
   root.querySelector('[data-video=fullscreen]').click();
   assert.equal(d.querySelector('.screen-fit video'),v);assert.ok(root.querySelector('#skip-segment'));

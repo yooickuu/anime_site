@@ -1,3 +1,4 @@
+import {seekTo} from './seek.js';
 import {supportsPiP,togglePiP} from './player-pip.js';
 import {idleControls} from './idle-controls.js';
 import {icon} from './icons.js';
@@ -157,16 +158,33 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
   video.addEventListener('click',()=>{if(touchReveal){touchReveal=false;idle.reveal();return;}togglePlay();});
   mute.addEventListener('click',toggleMute);full.addEventListener('click',fullscreen);pip.addEventListener('click',pictureInPicture);
   // Preview drags locally so a single gesture requests just one new segment.
-  seek.addEventListener('pointerdown',event=>{
-    dragging=true;
-    seek.setPointerCapture?.(event.pointerId);
-  });
-  seek.addEventListener('input',()=>{if(dragging)update();});
-  seek.addEventListener('change',()=>{
+  let target=null;
+  const cancelDrag=()=>{target=null;dragging=false;update();};
+  function commitSeek(){
+    const seconds=target??Number(seek.value);
     dragging=false;
-    if(Number.isFinite(video.duration))video.currentTime=Math.min(video.duration,Math.max(0,Number(seek.value)));
+    target=null;
+    if(!Number.isFinite(video.duration)||!Number.isFinite(seconds))return;
+    const to=Math.min(video.duration,Math.max(0,seconds));
+    seekTo(video,to);
+    update();
+  }
+  seek.addEventListener('pointerdown',()=>{dragging=true;target=null;});
+  seek.addEventListener('input',()=>{
+    target=Number(seek.value);
+    if(dragging)update();else commitSeek();
   });
-  for(const event of ['pointerup','pointercancel','lostpointercapture'])seek.addEventListener(event,()=>{dragging=false;});
+  seek.addEventListener('change',commitSeek);
+  function releaseSeek(){
+    if(!dragging)return;
+    if(target===null)cancelDrag();else commitSeek();
+  }
+  // Native range controls may finish outside the thumb or omit change on release.
+  document.addEventListener('pointerup',releaseSeek,true);
+  seek.addEventListener('lostpointercapture',releaseSeek);
+  seek.addEventListener('pointercancel',cancelDrag);
+  video.addEventListener('emptied',cancelDrag);
+  video.addEventListener('seeked',update);
   volume.addEventListener('input',()=>{video.volume=Number(volume.value);if(video.volume>0)lastVolume=video.volume;video.muted=video.volume===0;});
   for(const e of ['loadedmetadata','durationchange','timeupdate','play','pause','ended','volumechange','emptied'])video.addEventListener(e,update);
   for(const e of ['waiting','seeking','loadstart'])video.addEventListener(e,()=>{loading.hidden=false;});
@@ -174,6 +192,7 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
   update();
   return ()=>{
     observer.disconnect();
+    document.removeEventListener('pointerup',releaseSeek,true);
     document.removeEventListener('pointerdown',outside,true);
     document.removeEventListener('keydown',exitKey);
     if(root.classList.contains('screen-fit'))fit(false);

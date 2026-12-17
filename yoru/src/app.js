@@ -1099,7 +1099,6 @@ async function updateSource(play = false, refresh = false, position, triedAudio 
   const onMetadata=()=>{
     if(generation!==sourceGeneration)return;
     skipTiming={};skipOverlay?.update();
-    if(current?.catalogApproved)skipTiming=approvedSkipTimes(providerTiming,video.duration);
     recordReady=true;
     loadAutomaticSkips();
   };
@@ -1260,6 +1259,14 @@ function attachVideo() {
     if (next) switchEpisode(seasonNavigation(current,episode).next, next.play);
     }
   });
+  let lastDuration=0;
+  video.addEventListener('loadedmetadata',()=>{lastDuration=video.duration;});
+  video.addEventListener('durationchange',()=>{
+    if(!recordReady||!Number.isFinite(video.duration)||video.duration<=0)return;
+    if(Number.isFinite(lastDuration)&&Math.abs(lastDuration-video.duration)<1)return;
+    lastDuration=video.duration;
+    loadAutomaticSkips();
+  });
   video.addEventListener("pause", recordProgress);
 }
 function stopWatching(){
@@ -1274,14 +1281,17 @@ async function loadAutomaticSkips(){
   const video=$('#video'),own=sourceGeneration,key=sourceKey,request=++skipRequest;
   skipOverlay?.update();
   if(!video||!current||!recordReady)return;
+  if(!Number.isFinite(video.duration)||video.duration<=0)return;
+  if(current.catalogApproved)skipTiming=approvedSkipTimes(providerTiming,video.duration);
+  skipOverlay?.update();
   const notice=$('#skip-availability');
   if(notice)notice.textContent=t('skipLoading');
   const row=current.episodeManifest?.[episode-1];
-  const timing=row?.season===0?{}:await automaticSkipTimes(current.ids?.mal||current.malId,Number(row?.ordinal??current.episodeNumbers?.[episode-1]??episode),video.duration);
+  const timing=row?.season===0?{}:await automaticSkipTimes(current.ids?.mal||current.malId||current.ids?.shikimori,Number(row?.ordinal??current.episodeNumbers?.[episode-1]??episode),video.duration);
   if(own!==sourceGeneration||key!==sourceKey||request!==skipRequest||video!==$('#video'))return;
   for(const kind of ['opening','ending'])if(!skipTiming[kind]&&timing[kind])skipTiming[kind]=timing[kind];
   skipOverlay?.update();
-  if(notice)notice.textContent=timing.opening||timing.ending?'':t('skipUnavailable');
+  if(notice)notice.textContent=skipTiming.opening||skipTiming.ending?'':t('skipUnavailable');
 }
 async function uploadAvatar(file) {
   if (!requireUser() || !file) return;

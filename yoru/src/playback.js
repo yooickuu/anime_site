@@ -42,7 +42,11 @@ export function createPlayback(video, onState = () => {}, {schedule=setTimeout,c
     };
     emit('loading');
     armTimeout();
+    let initialized=false;
     listen('loadedmetadata', () => {
+      // A transport recovery can emit metadata again after a manual seek.
+      if(initialized)return;
+      initialized=true;
       if(!autoplay)emit('ready');
       if (startAt > 0 && Number.isFinite(video.duration)) video.currentTime = Math.min(startAt, Math.max(0, video.duration - 0.1));
       video.playbackRate = speed;

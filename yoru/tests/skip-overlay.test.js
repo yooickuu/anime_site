@@ -55,3 +55,11 @@ test('exact ending seek leaves post-credit scenes and next-episode handling inta
  video.dispatchEvent(new Event('timeupdate'));assert.equal(video.currentTime,1420);assert.equal(ends.length,0);
  video.ended=true;video.dispatchEvent(new Event('ended'));video.dispatchEvent(new Event('ended'));assert.deepEqual(ends,[{episode:2,play:true}]);dispose();
 });
+test('transient AniSkip failure retries once and restores exact timing',async()=>{
+ const old=globalThis.fetch;let calls=0;
+ try{
+  globalThis.fetch=async()=>++calls===1?new Response(null,{status:503}):Response.json({found:true,results:[null,{skipType:'op',episodeLength:1400,interval:{startTime:8,endTime:98}}]});
+  const marks=await automaticSkipTimes(999913,2,1400);
+  assert.equal(calls,2);assert.deepEqual(marks.opening,{start:8,end:98});
+ }finally{globalThis.fetch=old;}
+});
