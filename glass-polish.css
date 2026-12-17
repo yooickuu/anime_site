@@ -9,7 +9,7 @@ body.dark[data-style] :is(.liquid-glass,.social-panel:not(.social-comments),.gla
  background:var(--glass-surface)!important;border-color:var(--glass-stroke);box-shadow:var(--glass-depth);backdrop-filter:none!important;-webkit-backdrop-filter:none!important
 }
 body.dark[data-style] :is(dialog:not(.details-dialog),.select-menu){background:var(--polish-glass)!important;color:var(--text)}
-body.dark[data-style] :is(.header.liquid-header,.mobile-bottom-nav,.mobile-topbar,.hero-buttons .button.soft){
+body.dark[data-style] :is(.header.liquid-header,.mobile-bottom-nav,.hero-buttons .button.soft){
  backdrop-filter:blur(6px)!important;-webkit-backdrop-filter:blur(6px)!important;box-shadow:none!important
 }
 body.dark[data-style] :is(.button,.icon-button,.shell-nav,.shell-menu-button,.select-trigger,.social-friend,.social-room-row,.profile-list-nav button,.achievement,.public-badge,.social-bubble,.style-option,.friend-icon,.profile-v3-stats>div,.social-stats>div){
@@ -188,7 +188,7 @@ body[data-style="sand"]{--scene-image:url("assets/scenes-v4/sand-mobile.webp")}
 }
 
 @media(max-width:700px){
- body.dark[data-style] .header.liquid-header{width:100%!important;max-width:none!important;margin:0!important;overflow:visible;display:flex!important;align-items:center;height:auto!important;min-height:var(--mobile-top)!important}
- body.dark[data-style] .header.liquid-header .mobile-topbar{box-sizing:border-box;padding:8px 0;min-height:58px;height:auto;backdrop-filter:none;-webkit-backdrop-filter:none}
+ body.dark[data-style] .header.liquid-header{background:var(--browser-chrome,rgb(var(--surface-rgb)))!important;padding-inline:0!important;width:100%!important;max-width:none!important;margin:0!important;overflow:visible;display:flex!important;align-items:center;height:auto!important;min-height:var(--mobile-top)!important}
+ body.dark[data-style] .header.liquid-header .mobile-topbar{background:transparent!important;box-sizing:border-box;padding:8px 12px;min-height:58px;height:auto;backdrop-filter:none;-webkit-backdrop-filter:none}
  body.dark .mobile-topbar .mobile-search-button{min-width:0;box-sizing:border-box;margin:0}
 }

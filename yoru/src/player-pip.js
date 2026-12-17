@@ -10,10 +10,13 @@ export function supportsPiP(video,doc=document){
 export async function togglePiP(video,doc=document){
  if(doc.pictureInPictureElement===video)return doc.exitPictureInPicture();
  if(video.webkitPresentationMode==='picture-in-picture')return video.webkitSetPresentationMode('inline');
- if(doc.pictureInPictureEnabled&&video.requestPictureInPicture){
-  try{return await video.requestPictureInPicture();}
-  catch(error){if(!webkitPiP(video))throw error;}
+ // WebKit needs the original tap, before an asynchronous standard request can consume it.
+ if(webkitPiP(video)){
+  try{return video.webkitSetPresentationMode('picture-in-picture');}
+  catch(error){if(!doc.pictureInPictureEnabled||!video.requestPictureInPicture)throw error;}
  }
- if(webkitPiP(video))return video.webkitSetPresentationMode('picture-in-picture');
+ if(doc.pictureInPictureEnabled&&video.requestPictureInPicture){
+  return video.requestPictureInPicture();
+ }
  throw Error('PiP unavailable');
 }

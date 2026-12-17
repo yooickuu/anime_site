@@ -1,3 +1,4 @@
+import {installPosterRecovery} from './poster-recovery.js';
 import {installLiquidMotion} from './liquid-motion.js';
 import {installMobileShell} from './mobile-shell.js';
 import {historyAgo} from './history-display.js';
@@ -1885,4 +1886,5 @@ async function interfacePending(element,action){const notice=document.createElem
 
 installMobileShell({lang:()=>lang});
 installLiquidMotion();
+installPosterRecovery();
 installShell({user:()=>user,displayName:()=>state.preferences.name||user?.user_metadata?.name,avatar:()=>avatarUrl,appearance:appearanceHTML,lang:()=>lang,title,cover,search:searchCatalogue,local:q=>q.trim()?suggestions(publishedItems,q):publishedItems.slice(0,6),subtitle:key=>({titles:{ru:'Найди свою следующую историю',en:'Find your next story',ja:'次の物語を探す'},people:{ru:'Найти по никнейму',en:'Search by nickname',ja:'ニックネームで検索'},chats:{ru:'Друзья и групповые чаты',en:'Friends and group chats',ja:'友達とグループチャット'}})[key][lang]});

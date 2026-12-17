@@ -7,3 +7,9 @@ test('Safari uses native PiP and returns to inline without touching the source',
 test('standard PiP is used where available and unsupported platforms stay disabled',async()=>{
  let entered=0,exited=0;const video={requestPictureInPicture:async()=>entered++},doc={pictureInPictureEnabled:true,exitPictureInPicture:async()=>exited++};await togglePiP(video,doc);doc.pictureInPictureElement=video;await togglePiP(video,doc);assert.equal(entered,1);assert.equal(exited,1);assert.equal(supportsPiP({},{}),false);
 });
+test('WebKit presentation receives the original gesture even if standard PiP exists',async()=>{
+ const calls=[];
+ const result=togglePiP({webkitSetPresentationMode:m=>calls.push(m),requestPictureInPicture:()=>calls.push('standard')},{pictureInPictureEnabled:true});
+ assert.deepEqual(calls,['picture-in-picture']);
+ await result;
+});

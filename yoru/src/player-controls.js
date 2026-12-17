@@ -112,6 +112,10 @@ export function attachControls(root, video, t, onError, {sound, onSoundChange = 
   const fullscreen=async()=>{
     if(root.classList.contains('screen-fit'))return fit(false);
     if(document.fullscreenElement)return document.exitFullscreen().catch(onError);
+    const nativeVideo=video.webkitEnterFullscreen||video.webkitEnterFullScreen;
+    if(nativeVideo&&(navigator.maxTouchPoints>0||!root.requestFullscreen||document.fullscreenEnabled===false)){
+      try{nativeVideo.call(video);return;}catch{/* Try the standard API if available. */}
+    }
     if(root.requestFullscreen&&document.fullscreenEnabled!==false){
       try{await root.requestFullscreen();return;}catch{/* iPhone supports only native video fullscreen on some versions. */}
     }
