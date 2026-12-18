@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T13:12:41.079Z",
+  "updatedAt": "2026-12-18T22:22:02.393Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.19,
+      "audienceRating": 7.2,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -162,7 +162,7 @@
         "Музыка"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65599/8e1e3e1a029268f5c1262165f8067f8a.jpeg",
-      "audienceRating": 7.27,
+      "audienceRating": 7.28,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -374,49 +374,6 @@
       "image": "https://shikimori.io/uploads/poster/animes/65422/85fec19b6dc1e316f139ff31e22e861b.jpeg",
       "audienceRating": 0,
       "popularity": 0,
-      "status": "airing",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": true,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "anilist-122510",
-      "ids": {
-        "mal": null,
-        "anilist": 122510
-      },
-      "title": "Xue Zhong Han Dao Xíng",
-      "originalTitle": "Xue Zhong Han Dao Xíng",
-      "alt": "雪中悍刀行",
-      "description": "",
-      "descriptionLanguage": "en",
-      "translations": {
-        "en": [
-          "Xue Zhong Han Dao Xíng",
-          ""
-        ],
-        "ja": [
-          "雪中悍刀行",
-          ""
-        ]
-      },
-      "year": 2026,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 17
-      },
-      "season": "WINTER",
-      "type": "ONA",
-      "genres": [
-        "Фэнтези"
-      ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx122510-DJKXCRJcpxdF.jpg",
-      "banner": null,
-      "audienceRating": 0,
-      "popularity": 139,
       "status": "airing",
       "catalogOnly": true,
       "announcement": true,
@@ -1591,13 +1548,13 @@
         "shikimori": 59467
       },
       "title": "Неправильный способ использования исцеляющей магии 2",
-      "originalTitle": "Chiyu Mahou no Machigatta Tsukaikata 2nd Season",
-      "alt": "Chiyu Mahou no Machigatta Tsukaikata 2nd Season The Wrong Way to Use Healing Magic Season 2 治癒魔法の間違った使い方 第2期",
+      "originalTitle": "Chiyu Mahou no Machigatta Tsukaikata Season 2",
+      "alt": "Chiyu Mahou no Machigatta Tsukaikata Season 2 The Wrong Way to Use Healing Magic Season 2 治癒魔法の間違った使い方 第2期",
       "description": "Второй сезон аниме Неправильный способ использования исцеляющей магии.",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Chiyu Mahou no Machigatta Tsukaikata 2nd Season",
+          "Chiyu Mahou no Machigatta Tsukaikata Season 2",
           "Announced at Otakon 2024's \"SPECIAL TALK LIVE for The Wrong Way to Use Healing Magic\" panel, the second season of Chiyu Mahou no Machigatta Tsukaikata."
         ],
         "ja": [
@@ -2639,7 +2596,7 @@
       },
       "title": "Монолог фармацевта 3. Часть 2",
       "originalTitle": "Kusuriya no Hitorigoto 3rd Season Part 2",
-      "alt": "Kusuriya no Hitorigoto 3rd Season Part 2 薬屋のひとりごと 第3期 第2クール",
+      "alt": "Kusuriya no Hitorigoto 3rd Season Part 2 The Apothecary Diaries Season 3 Cour 2 薬屋のひとりごと 第3期 第2クール",
       "description": "Вторая часть «Монолог фармацевта 3».",
       "descriptionLanguage": "ru",
       "translations": {
@@ -2657,7 +2614,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 4,
-        "day": null
+        "day": 2
       },
       "season": "SPRING",
       "type": "TV",
@@ -14313,7 +14270,7 @@
         "month": 4,
         "day": null
       },
-      "season": null,
+      "season": "SPRING",
       "type": "TV",
       "genres": [
         "сэйнэн",
@@ -14330,7 +14287,7 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213929-XrVtjJR4TDuY.jpg"
     },
     {
       "id": "mal-63021",
@@ -19361,6 +19318,54 @@
       "banner": null
     },
     {
+      "id": "mal-63035",
+      "ids": {
+        "mal": 63035,
+        "anilist": 203141,
+        "shikimori": 63035
+      },
+      "title": "Повседневная жизнь хоста",
+      "originalTitle": "Everyday Host Season 2",
+      "alt": "Everyday Host Season 2 えぶりでいホスト Season2",
+      "description": "Sequel to Everyday Host.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Everyday Host Season 2",
+          "Sequel to Everyday Host."
+        ],
+        "ja": [
+          "えぶりでいホスト Season2",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 14
+      },
+      "season": "WINTER",
+      "type": "TV",
+      "genres": [
+        "Комедия",
+        "взрослые персонажи",
+        "гэг юмор",
+        "работа"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/63035/0fd350c37ce1d4049a2a0d97f319bc7c.jpeg",
+      "audienceRating": 0,
+      "popularity": 578,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203141-wRjFj1YIDlhJ.jpg"
+    },
+    {
       "id": "anilist-130787",
       "ids": {
         "mal": null,
@@ -19391,49 +19396,6 @@
       "type": "",
       "genres": [],
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx130787-zRGVPBxFc6zF.png",
-      "banner": null,
-      "audienceRating": 0,
-      "popularity": 578,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-63035",
-      "ids": {
-        "mal": 63035,
-        "anilist": 203141
-      },
-      "title": "Everyday Host (Zoku-hen)",
-      "originalTitle": "Everyday Host (Zoku-hen)",
-      "alt": "えぶりでいホスト (続編)",
-      "description": "Sequel to Everyday Host.",
-      "descriptionLanguage": "en",
-      "translations": {
-        "en": [
-          "Everyday Host (Zoku-hen)",
-          "Sequel to Everyday Host."
-        ],
-        "ja": [
-          "えぶりでいホスト (続編)",
-          ""
-        ]
-      },
-      "year": 2027,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": null
-      },
-      "season": "WINTER",
-      "type": "",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203141-O5BLSDhZTAHR.png",
       "banner": null,
       "audienceRating": 0,
       "popularity": 578,
@@ -22326,13 +22288,13 @@
       },
       "title": "Wanpaku! Touken Ranbu",
       "originalTitle": "Wanpaku! Touken Ranbu",
-      "alt": "Wanpaku! Touken Ranbu わんぱく！刀剣乱舞",
-      "description": "Announced at Touken Ranbu Online Ninth Anniversary's Eve! Nine Big Announcements Starting at Nine.",
+      "alt": "Wanpaku! Touken Ranbu Wanpaku! Touken Ranbu わんぱく！刀剣乱舞",
+      "description": "Japan's legendary swords and historical blades are brought to life as Touken Danshi, taking on human male forms through the power of a Saniwa. To protect people's smiles and happiness, they continue their missions quietly, unbeknownst to the world.\n\n\n\n\n(Source: It's Anime by REMOW)\n\n\n\nNote: Anime wasnnounced at Touken Ranbu Online Ninth Anniversary's Eve! Nine Big Announcements Starting at Nine.",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Wanpaku! Touken Ranbu",
-          "Announced at Touken Ranbu Online Ninth Anniversary's Eve! Nine Big Announcements Starting at Nine."
+          "Japan's legendary swords and historical blades are brought to life as Touken Danshi, taking on human male forms through the power of a Saniwa. To protect people's smiles and happiness, they continue their missions quietly, unbeknownst to the world.\n\n\n\n\n(Source: It's Anime by REMOW)\n\n\n\nNote: Anime wasnnounced at Touken Ranbu Online Ninth Anniversary's Eve! Nine Big Announcements Starting at Nine."
         ],
         "ja": [
           "わんぱく！刀剣乱舞",
@@ -34073,16 +34035,21 @@
       "id": "mal-65023",
       "ids": {
         "mal": 65023,
+        "anilist": 221292,
         "shikimori": 65023
       },
       "title": "Тёмный демон: Водопад Кэгон в Никко. Часть 2",
       "originalTitle": "Tougen Anki: Nikko Kegon no Taki-hen Part 2",
-      "alt": "Tougen Anki: Nikko Kegon no Taki-hen Part 2",
-      "description": "",
+      "alt": "Tougen Anki: Nikko Kegon no Taki-hen Part 2 桃源暗鬼 日光・華厳の滝編 二クール",
+      "description": "The second cour of Tougen Anki: Nikko・Kegon no Taki-hen.",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Tougen Anki: Nikko Kegon no Taki-hen Part 2",
+          "The second cour of Tougen Anki: Nikko・Kegon no Taki-hen."
+        ],
+        "ja": [
+          "桃源暗鬼 日光・華厳の滝編 二クール",
           ""
         ]
       },
@@ -34093,7 +34060,7 @@
         "month": 4,
         "day": null
       },
-      "season": null,
+      "season": "SPRING",
       "type": "TV",
       "genres": [
         "Сёнен",
@@ -34109,7 +34076,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-65025",
@@ -36744,6 +36712,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65246",
+      "ids": {
+        "mal": 65246,
+        "shikimori": 65246
+      },
+      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
+      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 2,
+        "day": 19
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Фантастика",
+        "гонки"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-61653",
       "ids": {
         "mal": 61653,
@@ -36828,19 +36836,19 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65246",
+      "id": "mal-64744",
       "ids": {
-        "mal": 65246,
-        "shikimori": 65246
+        "mal": 64744,
+        "shikimori": 64744
       },
-      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
-      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "title": "Дзёсэмару",
+      "originalTitle": "Josemaru",
+      "alt": "Josemaru",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          "Josemaru",
           ""
         ]
       },
@@ -36848,16 +36856,16 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": 2,
-        "day": 19
+        "month": 1,
+        "day": 10
       },
       "season": null,
-      "type": "MOVIE",
+      "type": "TV",
       "genres": [
-        "Фантастика",
-        "гонки"
+        "Повседневность",
+        "антропоморфизм"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36900,46 +36908,6 @@
         "городское фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62785/4aaec3581e6dadbbb2e7aa450a8eb212.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-64744",
-      "ids": {
-        "mal": 64744,
-        "shikimori": 64744
-      },
-      "title": "Дзёсэмару",
-      "originalTitle": "Josemaru",
-      "alt": "Josemaru",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Josemaru",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Повседневность",
-        "антропоморфизм"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37793,6 +37761,7 @@
     "anilist-220983": "mal-65737",
     "anilist-168102": "mal-62748",
     "mal-62740": "mal-62740",
-    "mal-62945": "mal-62945"
+    "mal-62945": "mal-62945",
+    "anilist-122510": "mal-62740"
   }
 }
