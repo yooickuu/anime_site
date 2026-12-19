@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T22:22:02.393Z",
+  "updatedAt": "2026-12-19T05:45:02.319Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -890,7 +890,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 4,
-        "day": null
+        "day": 3
       },
       "season": "SPRING",
       "type": "TV",
@@ -901,7 +901,7 @@
         "жестокост",
         "городское фэнтези"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/64058/c83b87dcc775406862cd550f52a2b4e2.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/64058/7df0f645c02231e4101ec054662bfce3.jpeg",
       "audienceRating": 0,
       "popularity": 37342,
       "status": "announced",
@@ -910,7 +910,7 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
-      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211496-UkDSO0ZXnGHu.jpg"
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/211496-iDWVxT4ZKsc2.jpg"
     },
     {
       "id": "mal-63139",
@@ -7681,13 +7681,13 @@
           ""
         ]
       },
-      "year": null,
+      "year": 2027,
       "releaseDate": {
-        "year": null,
-        "month": null,
+        "year": 2027,
+        "month": 10,
         "day": null
       },
-      "season": null,
+      "season": "FALL",
       "type": "",
       "genres": [
         "Экшен",
@@ -10083,7 +10083,7 @@
         "Школа",
         "командный спорт"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/60275/e848a25e6d9748d6ebf69883a56647ae.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/60275/8b24557360c2e8e398f028d86d54621c.jpeg",
       "audienceRating": 0,
       "popularity": 3307,
       "status": "announced",
@@ -11630,7 +11630,7 @@
       },
       "title": "Обычный клуб лёгкой музыки",
       "originalTitle": "Futsuu no Keion-bu",
-      "alt": "Futsuu no Keion-bu ふつうの軽音部",
+      "alt": "Futsuu no Keion-bu Girl meets Rock! ふつうの軽音部",
       "description": "Chihiro Hatono has moved to Osaka after her parents' divorce.\n\n\n\nWith a slightly distinguished love for old-school Japanese rock, Hatono was firm in her resolve about one thing: Once she entered high school, she would join the Light Music Club and find friends who share her taste in music. Guitar on her back, she joins the club, only to find an eclectic group of members there.\n\n\n\nOne day after school, Hatono is no longer able to hold back her feelings after seeing the stage in the empty audiovisual room, and sings as if pouring her heart out through song.\n\n\n\nThis turns out to be both a huge mistake and the beginning of everything.\n\n\n\n(Source: Aniplex of America)",
       "descriptionLanguage": "ru",
       "translations": {
@@ -17078,10 +17078,10 @@
           ""
         ]
       },
-      "year": null,
+      "year": 2028,
       "airedAt": null,
       "releaseDate": {
-        "year": null,
+        "year": 2028,
         "month": null,
         "day": null
       },
@@ -21363,7 +21363,7 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
+        "month": 4,
         "day": null
       },
       "season": null,
@@ -37727,6 +37727,93 @@
         "исэкай"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65530/d54f01d875207e2d1e487d2d0a78eca0.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65785",
+      "ids": {
+        "mal": 65785,
+        "shikimori": 65785
+      },
+      "title": "Акари — финальный босс-девушка: Я попадаю в современный мир, чтобы встретить кого-то сильнее меня",
+      "originalTitle": "Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku",
+      "alt": "Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "Фэнтези",
+        "исэкай",
+        "реинкарнация"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65785/047b4defbb7c559edc155ff52fe8bb7d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "anilist-221308",
+      "ids": {
+        "mal": null,
+        "anilist": 221308
+      },
+      "title": "Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu no Ai ni Gendai ni Iku",
+      "originalTitle": "Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu no Ai ni Gendai ni Iku",
+      "alt": "Akari The Final Boss Girl ラスボス少女アカリ ～ワタシより強いやつに会いに現代に行く～",
+      "description": "After 10,000 years in the final dungeon of another world, the demon king Avalon is weary of being unbeatable and waits for an opponent worthy of him. He reincarnates to find someone strong enough to defeat him, but he wakes in the body of Akari, a high school girl whose life was cut short by bullying.\n\n\n\nIn this world, humans wage war against monsters that emerge from gates. Akari attends a school where future hunters train relentlessly to battle monsters. But her classmates are still determined to bully her, just as they always have. Little do they know that the ultimate final boss now resides within her…\n\n\n\nIn search of someone stronger than herself, an unstoppable, overpowered school adventure begins!\n\n\n\n(Source: Crunchyroll News)",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "Akari The Final Boss Girl",
+          "After 10,000 years in the final dungeon of another world, the demon king Avalon is weary of being unbeatable and waits for an opponent worthy of him. He reincarnates to find someone strong enough to defeat him, but he wakes in the body of Akari, a high school girl whose life was cut short by bullying.\n\n\n\nIn this world, humans wage war against monsters that emerge from gates. Akari attends a school where future hunters train relentlessly to battle monsters. But her classmates are still determined to bully her, just as they always have. Little do they know that the ultimate final boss now resides within her…\n\n\n\nIn search of someone stronger than herself, an unstoppable, overpowered school adventure begins!\n\n\n\n(Source: Crunchyroll News)"
+        ],
+        "ja": [
+          "ラスボス少女アカリ ～ワタシより強いやつに会いに現代に行く～",
+          ""
+        ]
+      },
+      "year": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Приключения",
+        "Драма",
+        "Фэнтези"
+      ],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221308-vAKQHWKVofMr.jpg",
+      "banner": null,
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
