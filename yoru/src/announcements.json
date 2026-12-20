@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T12:52:54.907Z",
+  "updatedAt": "2026-12-20T21:56:46.014Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.22,
+      "audienceRating": 7.23,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -9450,7 +9450,7 @@
         "anilist": 221311,
         "shikimori": 65786
       },
-      "title": "Boku no Hero Academia the Movie 5",
+      "title": "Моя геройская академия. Фильм",
       "originalTitle": "Boku no Hero Academia the Movie 5",
       "alt": "Boku no Hero Academia the Movie 5 劇場版 僕のヒーローアカデミア （仮）",
       "description": "A new movie for Boku no Hero Academia. \n\n\n\n Kouhei Horikoshi: \"The exact moment when One For All—its last remaining embers—completely faded from within Deku. I hope we can show that to you.\"\n\n\n\n\n(Source: TOHO animation, edited)\n\n\n\nNote: Title and relations are provisional and subject to change.",
@@ -11120,7 +11120,7 @@
         "Фэнтези",
         "военное"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65298/bdc731231ff1f8c0511bf9b9a5d507d6.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65298/24f988876c2837a1402727012a544fa8.jpeg",
       "audienceRating": 0,
       "popularity": 2780,
       "status": "announced",
@@ -34360,49 +34360,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-63998",
-      "ids": {
-        "mal": 63998,
-        "shikimori": 63998
-      },
-      "title": "Дневник сорокалетнего мудреца в другом мире",
-      "originalTitle": "Around 40 Kenja no Isekai Seikatsu Nikki",
-      "alt": "Around 40 Kenja no Isekai Seikatsu Nikki",
-      "description": "Сорокалетний Сатоси Осако — фермер из японской глубинки и заядлый игрок в Swords & Sorceries, онлайновую VRRPG. В тот самый день, когда ему наконец удаётся победить финального босса игры, тот в свой предсмертный миг проклинает его — и убивает в реальной жизни! С помощью беспечной богини Сатоси возрождается в таинственном новом мире в облике своего игрового персонажа — невероятно могущественного Великого Мудреца по имени Зелос Мерлин. И вот он решает использовать свои новообретённые силы для того, чтобы... спокойно жить дальше на ферме, только теперь в другом мире! Но сначала придётся выбраться из огромного опасного леса, в котором он очнулся — большое спасибо богине за такое «удобное» место, — а дальше его ждут стычки с разбойниками, обучение магии юной аристократки и многое другое. Сможет ли всемогущий Великий Мудрец справиться с самым сложным испытанием — обрести тишину и покой?",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Around 40 Kenja no Isekai Seikatsu Nikki",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 4
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "исэкай",
-        "реинкарнация"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/63998/812a63d7dec89bd0e4ce54af00f4c334.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65766",
       "ids": {
         "mal": 65766,
@@ -34448,6 +34405,49 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": null
+    },
+    {
+      "id": "mal-63998",
+      "ids": {
+        "mal": 63998,
+        "shikimori": 63998
+      },
+      "title": "Дневник сорокалетнего мудреца в другом мире",
+      "originalTitle": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "alt": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "description": "Сорокалетний Сатоси Осако — фермер из японской глубинки и заядлый игрок в Swords & Sorceries, онлайновую VRRPG. В тот самый день, когда ему наконец удаётся победить финального босса игры, тот в свой предсмертный миг проклинает его — и убивает в реальной жизни! С помощью беспечной богини Сатоси возрождается в таинственном новом мире в облике своего игрового персонажа — невероятно могущественного Великого Мудреца по имени Зелос Мерлин. И вот он решает использовать свои новообретённые силы для того, чтобы... спокойно жить дальше на ферме, только теперь в другом мире! Но сначала придётся выбраться из огромного опасного леса, в котором он очнулся — большое спасибо богине за такое «удобное» место, — а дальше его ждут стычки с разбойниками, обучение магии юной аристократки и многое другое. Сможет ли всемогущий Великий Мудрец справиться с самым сложным испытанием — обрести тишину и покой?",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Around 40 Kenja no Isekai Seikatsu Nikki",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "исэкай",
+        "реинкарнация"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/63998/812a63d7dec89bd0e4ce54af00f4c334.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
     },
     {
       "id": "mal-60349",
@@ -35423,6 +35423,53 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65799",
+      "ids": {
+        "mal": 65799,
+        "anilist": 221356,
+        "shikimori": 65799
+      },
+      "title": "Кресло-танк 2",
+      "originalTitle": "Tank Chair Season 2",
+      "alt": "Tank Chair Season 2 TANK CHAIR-戦車椅子- Season 2",
+      "description": "Second season of TANK CHAIR: Sensha Isu.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Tank Chair Season 2",
+          "Second season of TANK CHAIR: Sensha Isu."
+        ],
+        "ja": [
+          "TANK CHAIR-戦車椅子- Season 2",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "жестокост",
+        "супер сила"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65799/2093c82f9555addd4269e0a7e8b6da5d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-62274",
@@ -36837,36 +36884,36 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-61645",
+      "id": "mal-65246",
       "ids": {
-        "mal": 61645,
-        "shikimori": 61645
+        "mal": 65246,
+        "shikimori": 65246
       },
-      "title": "Бог кулинарии",
-      "originalTitle": "Shi Shen",
-      "alt": "Shi Shen",
+      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
+      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Shi Shen",
+          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
           ""
         ]
       },
-      "year": null,
+      "year": 2027,
       "airedAt": null,
       "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
+        "year": 2027,
+        "month": 2,
+        "day": 19
       },
       "season": null,
-      "type": "ONA",
+      "type": "MOVIE",
       "genres": [
-        "Фэнтези",
-        "гурман"
+        "Фантастика",
+        "гонки"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/61645/904a387bfd56a9408b3b3996193dceb6.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36918,36 +36965,36 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65246",
+      "id": "mal-61645",
       "ids": {
-        "mal": 65246,
-        "shikimori": 65246
+        "mal": 61645,
+        "shikimori": 61645
       },
-      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
-      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "title": "Бог кулинарии",
+      "originalTitle": "Shi Shen",
+      "alt": "Shi Shen",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          "Shi Shen",
           ""
         ]
       },
-      "year": 2027,
+      "year": null,
       "airedAt": null,
       "releaseDate": {
-        "year": 2027,
-        "month": 2,
-        "day": 19
+        "year": null,
+        "month": null,
+        "day": null
       },
       "season": null,
-      "type": "MOVIE",
+      "type": "ONA",
       "genres": [
-        "Фантастика",
-        "гонки"
+        "Фэнтези",
+        "гурман"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/61645/904a387bfd56a9408b3b3996193dceb6.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37863,6 +37910,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65223",
+      "ids": {
+        "mal": 65223,
+        "shikimori": 65223
+      },
+      "title": "Haru to Gen: 70-sai, Hajimete no Kosodate",
+      "originalTitle": "Haru to Gen: 70-sai, Hajimete no Kosodate",
+      "alt": "Haru to Gen: 70-sai, Hajimete no Kosodate",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Haru to Gen: 70-sai, Hajimete no Kosodate",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Повседневность",
+        "забота о детях"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65223/da9f907d85ff1f2ecf4286f6c1a23bd7.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-65526",
       "ids": {
         "mal": 65526,
@@ -37893,46 +37980,6 @@
         "Фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65526/72d1e63bbc2cfd67007eb4876a03f261.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65223",
-      "ids": {
-        "mal": 65223,
-        "shikimori": 65223
-      },
-      "title": "Haru to Gen: 70-sai, Hajimete Kosodate",
-      "originalTitle": "Haru to Gen: 70-sai, Hajimete Kosodate",
-      "alt": "Haru to Gen: 70-sai, Hajimete Kosodate",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Haru to Gen: 70-sai, Hajimete Kosodate",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 4
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Повседневность",
-        "забота о детях"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65223/da9f907d85ff1f2ecf4286f6c1a23bd7.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
