@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T21:40:06.134Z",
+  "updatedAt": "2026-12-20T05:30:50.889Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -407,10 +407,10 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
+        "month": 7,
         "day": null
       },
-      "season": null,
+      "season": "SUMMER",
       "type": "TV",
       "genres": [
         "Сёнен",
@@ -418,7 +418,7 @@
         "Комедия",
         "Сверхъестественное"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/62516/7908552767e9f8f3a64bc94c8e56e8fe.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/62516/3c8c9499c3572262d1bbadd632f000bd.jpeg",
       "audienceRating": 0,
       "popularity": 58882,
       "status": "announced",
@@ -1114,13 +1114,14 @@
       "id": "mal-63143",
       "ids": {
         "mal": 63143,
-        "anilist": 204429
+        "anilist": 204429,
+        "shikimori": 63143
       },
-      "title": "Chainsaw Man: Shikaku-hen",
+      "title": "Человек-бензопила: Наёмные убийцы",
       "originalTitle": "Chainsaw Man: Shikaku-hen",
-      "alt": "チェンソーマン 刺客篇",
-      "description": "Sequel to Chainsaw Man: Reze-hen.",
-      "descriptionLanguage": "en",
+      "alt": "Chainsaw Man: Shikaku-hen チェンソーマン 刺客篇",
+      "description": "Не успев оправиться от недавней личной драмы с ,  вновь сталкивается с вызовом — на этот раз планетарного масштаба. Кадры его сражений попадают в мировые новости и транслируются по всем телеканалам. Мир узнаёт, что Человек-бензопила — это шестнадцатилетний подросток, работающий на японское Бюро общественной безопасности. Теперь, когда свидетельства его разрушительной мощи увидел весь свет, мировые лидеры отправляют в Токио лучших наёмников, чтобы забрать его драгоценное сердце. Среди них — легендарная , самая первая охотница на демонов.\nНа фоне кровавых столкновений и нарастающего хаоса начинает приоткрываться истинная, пугающая сущность Макимы. Кровавые события ставят доверие внутри команды на грань краха.",
+      "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Chainsaw Man: Shikaku-hen",
@@ -1131,22 +1132,23 @@
           ""
         ]
       },
-      "year": null,
+      "year": 2027,
+      "airedAt": null,
       "releaseDate": {
-        "year": null,
-        "month": null,
+        "year": 2027,
+        "month": 7,
         "day": null
       },
-      "season": null,
-      "type": "",
+      "season": "SUMMER",
+      "type": "TV",
       "genres": [
+        "Сёнен",
         "Экшен",
-        "Драма",
-        "Ужасы",
-        "Сверхъестественное"
+        "Фэнтези",
+        "жестокост",
+        "городское фэнтези"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204429-9scYA2ab3Zz3.jpg",
-      "banner": null,
+      "image": "https://shikimori.io/uploads/poster/animes/63143/e7bb0b0566585c5fbe98bd509ad6ed5d.jpeg",
       "audienceRating": 0,
       "popularity": 33057,
       "status": "announced",
@@ -1154,7 +1156,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-63794",
@@ -1698,7 +1701,7 @@
       "translations": {
         "en": [
           "Haikyuu!! Movie: vs. Chiisana Kyojin",
-          "Sequel to Haikyuu!!: Gomi Suteba no Kessen. The second film of Haikyuu!! FINAL."
+          "Sequel to Haikyuu!!: Gomi Suteba no Kessen. The Spring Nationals tournament advances with Karasuno High against Kamomedai High in the quarterfinals. The second film of Haikyuu!! FINAL."
         ],
         "ja": [
           "ハイキュー!! VS 小さな巨人",
@@ -1709,10 +1712,10 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
-        "day": null
+        "month": 6,
+        "day": 4
       },
-      "season": null,
+      "season": "SPRING",
       "type": "MOVIE",
       "genres": [
         "Сёнен",
@@ -2029,7 +2032,7 @@
         "anilist": 213477,
         "shikimori": 64463
       },
-      "title": "Добро пожаловать в класс превосходства 5: Второй год — Второй семестр",
+      "title": "Добро пожаловать в класс превосходства 5: Второй год — Второй семестр. Часть 1",
       "originalTitle": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 5th Season: 2-nensei-hen 2 Gakki - Zenhan",
       "alt": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 5th Season: 2-nensei-hen 2 Gakki - Zenhan ようこそ実力至上主義の教室へ 5th Season 2年生編2学期 ＜前半＞",
       "description": "Пятый сезон «Добро пожаловать в класс превосходства».",
@@ -16642,7 +16645,6 @@
       "season": "SUMMER",
       "type": "TV",
       "genres": [
-        "Приключения",
         "Повседневность",
         "взрослые персонажи"
       ],
@@ -30531,14 +30533,15 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
-        "day": null
+        "month": 1,
+        "day": 14
       },
       "season": "WINTER",
       "type": "ONA",
       "genres": [
         "Экшен",
         "Приключения",
+        "Комедия",
         "Фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62949/634bf3821100056c58dff6887f36e536.jpeg",
@@ -36354,47 +36357,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-61659",
-      "ids": {
-        "mal": 61659,
-        "shikimori": 61659
-      },
-      "title": "Бессмертный мечник киберэпохи",
-      "originalTitle": "Saibo Jian Xian Tie Yu",
-      "alt": "Saibo Jian Xian Tie Yu",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Saibo Jian Xian Tie Yu",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези",
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/61659/b52056087a69fe9508ab44e56c8064e3.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-62780",
       "ids": {
         "mal": 62780,
@@ -36426,6 +36388,47 @@
         "городское фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62780/7c20b5d3785629fea40c44bd01cc132f.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-61659",
+      "ids": {
+        "mal": 61659,
+        "shikimori": 61659
+      },
+      "title": "Бессмертный мечник киберэпохи",
+      "originalTitle": "Saibo Jian Xian Tie Yu",
+      "alt": "Saibo Jian Xian Tie Yu",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Saibo Jian Xian Tie Yu",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фэнтези",
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/61659/b52056087a69fe9508ab44e56c8064e3.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36848,6 +36851,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-64744",
+      "ids": {
+        "mal": 64744,
+        "shikimori": 64744
+      },
+      "title": "Дзёсэмару",
+      "originalTitle": "Josemaru",
+      "alt": "Josemaru",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Josemaru",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Повседневность",
+        "антропоморфизм"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-61653",
       "ids": {
         "mal": 61653,
@@ -36881,46 +36924,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/61653/4e2de71a95404544004f03fa6f1a1002.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-64744",
-      "ids": {
-        "mal": 64744,
-        "shikimori": 64744
-      },
-      "title": "Дзёсэмару",
-      "originalTitle": "Josemaru",
-      "alt": "Josemaru",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Josemaru",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Повседневность",
-        "антропоморфизм"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37863,6 +37866,101 @@
         "забота о детях"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65223/da9f907d85ff1f2ecf4286f6c1a23bd7.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65794",
+      "ids": {
+        "mal": 65794,
+        "anilist": 221347,
+        "shikimori": 65794
+      },
+      "title": "Дандадан. Фильм",
+      "originalTitle": "Dandadan Movie",
+      "alt": "Dandadan Movie 劇場版 ダンダダン",
+      "description": "A standalone movie for Dandadan, adapting the \"Zuma\" Arc.\n\n\n\nNote: Title is provisional and subject to change.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Dandadan Movie",
+          "A standalone movie for Dandadan, adapting the \"Zuma\" Arc.\n\n\n\nNote: Title is provisional and subject to change."
+        ],
+        "ja": [
+          "劇場版 ダンダダン",
+          ""
+        ]
+      },
+      "year": 2028,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2028,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Сёнен",
+        "Экшен",
+        "Комедия",
+        "Сверхъестественное"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65794/d31623a61fbb7ec4131e3762ca4ad41b.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
+      "id": "anilist-221343",
+      "ids": {
+        "mal": null,
+        "anilist": 221343
+      },
+      "title": "Katekyou Hitman REBORN! (Shin Anime)",
+      "originalTitle": "Katekyou Hitman REBORN! (Shin Anime)",
+      "alt": "家庭教師ヒットマンREBORN! (新アニメ)",
+      "description": "A new anime project for Katekyou Hitman REBORN!\n\n\n\n\nNote: Title and relations are provisional and subject to change.",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "Katekyou Hitman REBORN! (Shin Anime)",
+          "A new anime project for Katekyou Hitman REBORN!\n\n\n\n\nNote: Title and relations are provisional and subject to change."
+        ],
+        "ja": [
+          "家庭教師ヒットマンREBORN! (新アニメ)",
+          ""
+        ]
+      },
+      "year": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "",
+      "genres": [
+        "Экшен",
+        "Комедия",
+        "Фантастика",
+        "Повседневность",
+        "Сверхъестественное"
+      ],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221343-BEBMZUOx6sDc.jpg",
+      "banner": null,
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
