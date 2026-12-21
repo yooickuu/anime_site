@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T21:56:46.014Z",
+  "updatedAt": "2026-12-21T06:04:44.409Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -248,7 +248,7 @@
         "медицина"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62844/e52c70b865afc00e6e3e4524a5be2795.jpeg",
-      "audienceRating": 7.33,
+      "audienceRating": 7.61,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -10337,54 +10337,6 @@
       "banner": null
     },
     {
-      "id": "mal-62024",
-      "ids": {
-        "mal": 62024,
-        "anilist": 195787,
-        "shikimori": 62024
-      },
-      "title": "Перемотчик судьбы",
-      "originalTitle": "Unmei no Makimodoshi",
-      "alt": "Unmei no Makimodoshi Fate Rewinder 運命の巻戻士",
-      "description": "Существует тайная организация — Специальный отряд пространственно-временной полиции, известный под прозвищем «Отмотчики». Их миссия — спасать тех, кто погиб трагической, безвременной смертью. Оружие отряда, «Око Повтора», представляет собой машину времени, вживлённую прямо в правый глаз. Чтобы раскрыть каждое дело, им приходится отматывать время назад — десятки, сотни, а порой и тысячи раз, — пока будущее наконец не изменится.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Unmei no Makimodoshi",
-          "The series follows Chrono, a 14-year-old boy who is a member of the Space-Time Police Special Forces Unit called the “Rewinders”. The organization uses its “Retry Eye” to save people who have already died, using future knowledge to repeatedly go back in time to get to a future where the victim is alive and well.\n\n\n\n(Source: Crunchyroll News, edited)"
-        ],
-        "ja": [
-          "運命の巻戻士",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 4,
-        "day": null
-      },
-      "season": "SPRING",
-      "type": "TV",
-      "genres": [
-        "детское",
-        "Экшен",
-        "Фантастика",
-        "путешествие во времени"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62024/0de978952b0ccc76019446f1357eb269.jpeg",
-      "audienceRating": 0,
-      "popularity": 3081,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195787-cRFhQhgYa103.jpg"
-    },
-    {
       "id": "mal-65712",
       "ids": {
         "mal": 65712,
@@ -10432,6 +10384,54 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": null
+    },
+    {
+      "id": "mal-62024",
+      "ids": {
+        "mal": 62024,
+        "anilist": 195787,
+        "shikimori": 62024
+      },
+      "title": "Перемотчик судьбы",
+      "originalTitle": "Unmei no Makimodoshi",
+      "alt": "Unmei no Makimodoshi Fate Rewinder 運命の巻戻士",
+      "description": "Существует тайная организация — Специальный отряд пространственно-временной полиции, известный под прозвищем «Отмотчики». Их миссия — спасать тех, кто погиб трагической, безвременной смертью. Оружие отряда, «Око Повтора», представляет собой машину времени, вживлённую прямо в правый глаз. Чтобы раскрыть каждое дело, им приходится отматывать время назад — десятки, сотни, а порой и тысячи раз, — пока будущее наконец не изменится.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Unmei no Makimodoshi",
+          "The series follows Chrono, a 14-year-old boy who is a member of the Space-Time Police Special Forces Unit called the “Rewinders”. The organization uses its “Retry Eye” to save people who have already died, using future knowledge to repeatedly go back in time to get to a future where the victim is alive and well.\n\n\n\n(Source: Crunchyroll News, edited)"
+        ],
+        "ja": [
+          "運命の巻戻士",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 4,
+        "day": null
+      },
+      "season": "SPRING",
+      "type": "TV",
+      "genres": [
+        "детское",
+        "Экшен",
+        "Фантастика",
+        "путешествие во времени"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62024/0de978952b0ccc76019446f1357eb269.jpeg",
+      "audienceRating": 0,
+      "popularity": 3081,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/195787-cRFhQhgYa103.jpg"
     },
     {
       "id": "mal-65513",
@@ -18070,7 +18070,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 1,
-        "day": null
+        "day": 8
       },
       "season": "WINTER",
       "type": "TV",
@@ -25411,10 +25411,10 @@
           ""
         ]
       },
-      "year": 2026,
+      "year": 2027,
       "airedAt": null,
       "releaseDate": {
-        "year": 2026,
+        "year": 2027,
         "month": null,
         "day": null
       },
@@ -34492,6 +34492,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65078",
+      "ids": {
+        "mal": 65078,
+        "shikimori": 65078
+      },
+      "title": "Удар монстра: Мэра и Смерть — Необычная любовь между мной и богиней смерти",
+      "originalTitle": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "alt": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65078/cc678b2d5901f0c3ce5554222c555df1.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-63811",
       "ids": {
         "mal": 63811,
@@ -34523,45 +34562,6 @@
         "Фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63811/55303d2e79ea3ca6310d94fc1ac0dc69.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65078",
-      "ids": {
-        "mal": 65078,
-        "shikimori": 65078
-      },
-      "title": "Удар монстра: Мэра и Смерть — Необычная любовь между мной и богиней смерти",
-      "originalTitle": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-      "alt": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 5
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65078/cc678b2d5901f0c3ce5554222c555df1.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -34933,6 +34933,53 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65799",
+      "ids": {
+        "mal": 65799,
+        "anilist": 221356,
+        "shikimori": 65799
+      },
+      "title": "Кресло-танк 2",
+      "originalTitle": "Tank Chair Season 2",
+      "alt": "Tank Chair Season 2 TANK CHAIR-戦車椅子- Season 2",
+      "description": "Second season of TANK CHAIR: Sensha Isu.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Tank Chair Season 2",
+          "Second season of TANK CHAIR: Sensha Isu."
+        ],
+        "ja": [
+          "TANK CHAIR-戦車椅子- Season 2",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "жестокост",
+        "супер сила"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65799/2093c82f9555addd4269e0a7e8b6da5d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-60917",
@@ -35423,53 +35470,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65799",
-      "ids": {
-        "mal": 65799,
-        "anilist": 221356,
-        "shikimori": 65799
-      },
-      "title": "Кресло-танк 2",
-      "originalTitle": "Tank Chair Season 2",
-      "alt": "Tank Chair Season 2 TANK CHAIR-戦車椅子- Season 2",
-      "description": "Second season of TANK CHAIR: Sensha Isu.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Tank Chair Season 2",
-          "Second season of TANK CHAIR: Sensha Isu."
-        ],
-        "ja": [
-          "TANK CHAIR-戦車椅子- Season 2",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Экшен",
-        "жестокост",
-        "супер сила"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65799/2093c82f9555addd4269e0a7e8b6da5d.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
     },
     {
       "id": "mal-62274",
@@ -36217,6 +36217,48 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-64799",
+      "ids": {
+        "mal": 64799,
+        "shikimori": 64799
+      },
+      "title": "Цзычуань 3",
+      "originalTitle": "Zi Chuan 3rd Season",
+      "alt": "Zi Chuan 3rd Season",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Zi Chuan 3rd Season",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "военное"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64799/0fc8d3b65b76c97d7c43d85b1bea2106.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-64454",
       "ids": {
         "mal": 64454,
@@ -36250,48 +36292,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64454/4220f4378b022a31be0653fe7d4e826e.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-64799",
-      "ids": {
-        "mal": 64799,
-        "shikimori": 64799
-      },
-      "title": "Цзычуань 3",
-      "originalTitle": "Zi Chuan 3rd Season",
-      "alt": "Zi Chuan 3rd Season",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Zi Chuan 3rd Season",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "военное"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64799/0fc8d3b65b76c97d7c43d85b1bea2106.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36635,6 +36635,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-62709",
+      "ids": {
+        "mal": 62709,
+        "shikimori": 62709
+      },
+      "title": "Повелитель вечной ночи",
+      "originalTitle": "Wan Ye Zhi Zhu",
+      "alt": "Wan Ye Zhi Zhu",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Wan Ye Zhi Zhu",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фэнтези",
+        "боевые искусства"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62709/8b0585aed6430600efd0a01d71b44320.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62952",
       "ids": {
         "mal": 62952,
@@ -36669,47 +36710,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62952/850ba863bd33f1af845387937ec5a05d.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-62709",
-      "ids": {
-        "mal": 62709,
-        "shikimori": 62709
-      },
-      "title": "Повелитель вечной ночи",
-      "originalTitle": "Wan Ye Zhi Zhu",
-      "alt": "Wan Ye Zhi Zhu",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Wan Ye Zhi Zhu",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62709/8b0585aed6430600efd0a01d71b44320.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36762,46 +36762,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62793",
-      "ids": {
-        "mal": 62793,
-        "shikimori": 62793
-      },
-      "title": "Явление сотни демонов",
-      "originalTitle": "Bai Gui Ri Xing",
-      "alt": "Bai Gui Ri Xing",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Bai Gui Ri Xing",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62793/e2de75231d309400781d463a83ba53c5.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-63994",
       "ids": {
         "mal": 63994,
@@ -36832,6 +36792,46 @@
         "видеоигры"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63994/6664b4a6135226f4758a1fa73b8bdac4.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62793",
+      "ids": {
+        "mal": 62793,
+        "shikimori": 62793
+      },
+      "title": "Явление сотни демонов",
+      "originalTitle": "Bai Gui Ri Xing",
+      "alt": "Bai Gui Ri Xing",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Bai Gui Ri Xing",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62793/e2de75231d309400781d463a83ba53c5.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36924,6 +36924,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-61645",
+      "ids": {
+        "mal": 61645,
+        "shikimori": 61645
+      },
+      "title": "Бог кулинарии",
+      "originalTitle": "Shi Shen",
+      "alt": "Shi Shen",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Shi Shen",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "гурман"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/61645/904a387bfd56a9408b3b3996193dceb6.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-63993",
       "ids": {
         "mal": 63993,
@@ -36955,46 +36995,6 @@
         "городское фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63993/87157b203ce8da8a2e1e16faf69268b6.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-61645",
-      "ids": {
-        "mal": 61645,
-        "shikimori": 61645
-      },
-      "title": "Бог кулинарии",
-      "originalTitle": "Shi Shen",
-      "alt": "Shi Shen",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Shi Shen",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фэнтези",
-        "гурман"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/61645/904a387bfd56a9408b3b3996193dceb6.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
