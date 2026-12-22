@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T14:33:57.779Z",
+  "updatedAt": "2026-12-22T23:33:08.229Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.25,
+      "audienceRating": 7.26,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -372,6 +372,45 @@
         "Фантастика"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65422/85fec19b6dc1e316f139ff31e22e861b.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "airing",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": true,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65529",
+      "ids": {
+        "mal": 65529,
+        "shikimori": 65529
+      },
+      "title": "Задача трёх тел: Параллельные миры",
+      "originalTitle": "San Ti Duanpian Ji: Pingxing Zhi Jing",
+      "alt": "San Ti Duanpian Ji: Pingxing Zhi Jing",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "San Ti Duanpian Ji: Pingxing Zhi Jing",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 23
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65529/a8307b9e93bb4aa44e8ee862a9b7ae6c.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "airing",
@@ -7148,7 +7187,7 @@
         "исэкай",
         "реинкарнация"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/62978/c31dc3d1fef7f69cbf03d726eab1b733.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/62978/1ce29c02f4b34532956381065c34b0f6.jpeg",
       "audienceRating": 0,
       "popularity": 6134,
       "status": "announced",
@@ -9403,54 +9442,6 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": null
-    },
-    {
-      "id": "mal-60348",
-      "ids": {
-        "mal": 60348,
-        "anilist": 202282,
-        "shikimori": 60348
-      },
-      "title": "Искажённая страна чудес: Эпизод Саванакло",
-      "originalTitle": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
-      "alt": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」",
-      "description": "Однажды старшеклассницу Юку «Ю» Хирасаку сбивает загадочная чёрная карета, и девушка оказывается в мире «Твистед Вандерленд». Хотя Ю мечтает вернуться домой, в родную Тотиги, лишённой магических способностей мастерице дзюдо приходится смириться с судьбой и поступить в престижную академию магии Найт Рейвен.Пока Ю привыкает к новой жизни, в академии готовятся к ежегодному турниру по спеллдрайву — соревнованию между общежитиями. Эта командная игра проверяет физическую и магическую силу семи лучших игроков от каждого общежития, а трансляция матчей идёт на весь магический мир. Вот уже два года подряд общежитие Диасомния не знает поражений — и всё благодаря могуществу его старосты, Маллеуса Драконии.Однако праздничную атмосферу омрачает череда странных происшествий: лучшие игроки в спеллдрайв из разных общежитий один за другим выбывают из турнира. Заподозрив, что дело нечисто, глава академии поручает Ю и её соседу по общежитию, Гриму, разобраться в ситуации. Пока парочка копается в этом деле, один из старост общежитий готов на всё, лишь бы одолеть Диасомнию — даже если для этого придётся прибегнуть к нечестным методам.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
-          "The second season of Disney Twisted-Wonderland: THE ANIMATION."
-        ],
-        "ja": [
-          "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 23
-      },
-      "season": "WINTER",
-      "type": "ONA",
-      "genres": [
-        "Сёнен",
-        "Фэнтези",
-        "исэкай",
-        "Школа"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/60348/fa625ea745b3c63a7fb57f59750a00b1.jpeg",
-      "audienceRating": 0,
-      "popularity": 3922,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/202282-LY333a7emvcx.jpg"
     },
     {
       "id": "mal-64481",
@@ -23883,7 +23874,9 @@
       "type": "ONA",
       "genres": [
         "Экшен",
-        "Фэнтези"
+        "Фэнтези",
+        "Ужасы",
+        "городское фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62702/78b778d97018f3b4dd5ccd8d531dfe73.jpeg",
       "audienceRating": 0,
@@ -26567,51 +26560,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65529",
-      "ids": {
-        "mal": 65529,
-        "anilist": 220211,
-        "shikimori": 65529
-      },
-      "title": "Задача трёх тел: Параллельные миры",
-      "originalTitle": "San Ti Duanpian Ji: Pingxing Zhi Jing",
-      "alt": "San Ti Duanpian Ji: Pingxing Zhi Jing Three-Body Animated Anthology: Parallel Realms 三体短篇集: 平行之境",
-      "description": "Based on the vast science-fiction universe created by Liu Cixin, Three-Body Animated Anthology: Parallel Realms brings together six animated short films, each with its own distinct style and self-contained story. Drawing on the original work’s philosophical fables, gaps in history, and visions of the future, the anthology creates new narratives that explore the choices people make under extreme conditions and expand the visual possibilities of Chinese-style science fiction.\n\n\n\nSome stories ask what it takes to rebuild faith in science; others explore the future of civilization through the eyes of ordinary people living in extraordinary times. Together, they push the boundaries of original Chinese science-fiction storytelling.\n\n(Source: Bilibili TV)",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "San Ti Duanpian Ji: Pingxing Zhi Jing",
-          "Based on the vast science-fiction universe created by Liu Cixin, Three-Body Animated Anthology: Parallel Realms brings together six animated short films, each with its own distinct style and self-contained story. Drawing on the original work’s philosophical fables, gaps in history, and visions of the future, the anthology creates new narratives that explore the choices people make under extreme conditions and expand the visual possibilities of Chinese-style science fiction.\n\n\n\nSome stories ask what it takes to rebuild faith in science; others explore the future of civilization through the eyes of ordinary people living in extraordinary times. Together, they push the boundaries of original Chinese science-fiction storytelling.\n\n(Source: Bilibili TV)"
-        ],
-        "ja": [
-          "三体短篇集: 平行之境",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 23
-      },
-      "season": "WINTER",
-      "type": "ONA",
-      "genres": [
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65529/a8307b9e93bb4aa44e8ee862a9b7ae6c.jpeg",
-      "audienceRating": 0,
-      "popularity": 150,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
     },
     {
       "id": "mal-50235",
@@ -34098,8 +34046,8 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
-        "day": null
+        "month": 1,
+        "day": 12
       },
       "season": null,
       "type": "ONA",
@@ -34365,6 +34313,48 @@
         "Школа"
       ],
       "image": "assets/announcement-poster.svg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-60348",
+      "ids": {
+        "mal": 60348,
+        "shikimori": 60348
+      },
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "originalTitle": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+      "alt": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+      "description": "Однажды старшеклассницу Юку «Ю» Хирасаку сбивает загадочная чёрная карета, и девушка оказывается в мире «Твистед Вандерленд». Хотя Ю мечтает вернуться домой, в родную Тотиги, лишённой магических способностей мастерице дзюдо приходится смириться с судьбой и поступить в престижную академию магии Найт Рейвен.Пока Ю привыкает к новой жизни, в академии готовятся к ежегодному турниру по спеллдрайву — соревнованию между общежитиями. Эта командная игра проверяет физическую и магическую силу семи лучших игроков от каждого общежития, а трансляция матчей идёт на весь магический мир. Вот уже два года подряд общежитие Диасомния не знает поражений — и всё благодаря могуществу его старосты, Маллеуса Драконии.Однако праздничную атмосферу омрачает череда странных происшествий: лучшие игроки в спеллдрайв из разных общежитий один за другим выбывают из турнира. Заподозрив, что дело нечисто, глава академии поручает Ю и её соседу по общежитию, Гриму, разобраться в ситуации. Пока парочка копается в этом деле, один из старост общежитий готов на всё, лишь бы одолеть Диасомнию — даже если для этого придётся прибегнуть к нечестным методам.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 23
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Сёнен",
+        "Фэнтези",
+        "исэкай",
+        "Школа"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/60348/fa625ea745b3c63a7fb57f59750a00b1.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35517,49 +35507,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-64450",
-      "ids": {
-        "mal": 64450,
-        "shikimori": 64450
-      },
-      "title": "Убийца богов: Десять лет разлуки",
-      "originalTitle": "Zhu Xian Movie: Shi Nian Shu Tu",
-      "alt": "Zhu Xian Movie: Shi Nian Shu Tu",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Zhu Xian Movie: Shi Nian Shu Tu",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "исторический",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64450/c64e3f891625f8eddec55a4aade3a465.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65517",
       "ids": {
         "mal": 65517,
@@ -35594,6 +35541,49 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65517/dbbf13998500f29f0e829d6871fb6a5d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-64450",
+      "ids": {
+        "mal": 64450,
+        "shikimori": 64450
+      },
+      "title": "Убийца богов: Десять лет разлуки",
+      "originalTitle": "Zhu Xian Movie: Shi Nian Shu Tu",
+      "alt": "Zhu Xian Movie: Shi Nian Shu Tu",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Zhu Xian Movie: Shi Nian Shu Tu",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "исторический",
+        "боевые искусства"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64450/c64e3f891625f8eddec55a4aade3a465.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35643,6 +35633,54 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65806",
+      "ids": {
+        "mal": 65806,
+        "anilist": 221430,
+        "shikimori": 65806
+      },
+      "title": "Я думала, что это обычная реинкарнация",
+      "originalTitle": "Yoku Aru Reijou Tensei dato Omotta noni",
+      "alt": "Yoku Aru Reijou Tensei dato Omotta noni よくある令嬢転生だと思ったのに",
+      "description": "When Su-Na Choi wakes up in the body of the villainess Edith Rigelhof, she’s confident that she’s got this! After all, she knows how this is typically supposed to go: A girl dies, reincarnates into a romance novel as the villainess, uses her wits and foreknowledge to avoid death, and lives happily ever after (and maybe even wins over a hot guy or two). Except...saying that things aren’t working out as she’d hoped would be putting it lightly. Killian Rudwick, her new husband and the second male lead, seems hellbent on finding every reason under the sun to despise her, and any attempt to fix her reputation appears to be futile. It’s almost as if some higher power is refusing to let her change Edith's place in the narrative—but with her life on the line, she must find a way to break the story’s hold before it’s too late!\n\n(Source: Ize Press)",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Yoku Aru Reijou Tensei dato Omotta noni",
+          "When Su-Na Choi wakes up in the body of the villainess Edith Rigelhof, she’s confident that she’s got this! After all, she knows how this is typically supposed to go: A girl dies, reincarnates into a romance novel as the villainess, uses her wits and foreknowledge to avoid death, and lives happily ever after (and maybe even wins over a hot guy or two). Except...saying that things aren’t working out as she’d hoped would be putting it lightly. Killian Rudwick, her new husband and the second male lead, seems hellbent on finding every reason under the sun to despise her, and any attempt to fix her reputation appears to be futile. It’s almost as if some higher power is refusing to let her change Edith's place in the narrative—but with her life on the line, she must find a way to break the story’s hold before it’s too late!\n\n(Source: Ize Press)"
+        ],
+        "ja": [
+          "よくある令嬢転生だと思ったのに",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Фэнтези",
+        "Романтика",
+        "исэкай",
+        "злодейка"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65806/26d89297e9e64ff1a9ed1b34bdf20f13.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/221430-feXxxpL2eJyb.jpg"
     },
     {
       "id": "mal-64457",
@@ -36179,6 +36217,48 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-64799",
+      "ids": {
+        "mal": 64799,
+        "shikimori": 64799
+      },
+      "title": "Цзычуань 3",
+      "originalTitle": "Zi Chuan 3rd Season",
+      "alt": "Zi Chuan 3rd Season",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Zi Chuan 3rd Season",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "военное"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64799/0fc8d3b65b76c97d7c43d85b1bea2106.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-64454",
       "ids": {
         "mal": 64454,
@@ -36212,48 +36292,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64454/4220f4378b022a31be0653fe7d4e826e.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-64799",
-      "ids": {
-        "mal": 64799,
-        "shikimori": 64799
-      },
-      "title": "Цзычуань 3",
-      "originalTitle": "Zi Chuan 3rd Season",
-      "alt": "Zi Chuan 3rd Season",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Zi Chuan 3rd Season",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "военное"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64799/0fc8d3b65b76c97d7c43d85b1bea2106.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36886,6 +36924,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-64744",
+      "ids": {
+        "mal": 64744,
+        "shikimori": 64744
+      },
+      "title": "Дзёсэмару",
+      "originalTitle": "Josemaru",
+      "alt": "Josemaru",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Josemaru",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Повседневность",
+        "антропоморфизм"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-61645",
       "ids": {
         "mal": 61645,
@@ -36957,46 +37035,6 @@
         "городское фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63993/87157b203ce8da8a2e1e16faf69268b6.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-64744",
-      "ids": {
-        "mal": 64744,
-        "shikimori": 64744
-      },
-      "title": "Дзёсэмару",
-      "originalTitle": "Josemaru",
-      "alt": "Josemaru",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Josemaru",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Повседневность",
-        "антропоморфизм"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37832,45 +37870,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-64230",
-      "ids": {
-        "mal": 64230,
-        "shikimori": 64230
-      },
-      "title": "Бедняжка! Театр",
-      "originalTitle": "Kawaisouni! Theater",
-      "alt": "Kawaisouni! Theater",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Kawaisouni! Theater",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64230/4131c6bf541288a1d903614e8c69121a.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65601",
       "ids": {
         "mal": 65601,
@@ -37902,6 +37901,45 @@
         "исторический"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65601/2aed37287288a2e67bbb356b4f378ac6.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-64230",
+      "ids": {
+        "mal": 64230,
+        "shikimori": 64230
+      },
+      "title": "Бедняжка! Театр",
+      "originalTitle": "Kawaisouni! Theater",
+      "alt": "Kawaisouni! Theater",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Kawaisouni! Theater",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64230/4131c6bf541288a1d903614e8c69121a.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37992,24 +38030,19 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65806",
+      "id": "mal-65811",
       "ids": {
-        "mal": 65806,
-        "anilist": 221430,
-        "shikimori": 65806
+        "mal": 65811,
+        "shikimori": 65811
       },
-      "title": "Я думала, что это обычная реинкарнация",
-      "originalTitle": "Yoku Aru Reijou Tensei dato Omotta noni",
-      "alt": "Yoku Aru Reijou Tensei dato Omotta noni よくある令嬢転生だと思ったのに",
-      "description": "When Su-Na Choi wakes up in the body of the villainess Edith Rigelhof, she’s confident that she’s got this! After all, she knows how this is typically supposed to go: A girl dies, reincarnates into a romance novel as the villainess, uses her wits and foreknowledge to avoid death, and lives happily ever after (and maybe even wins over a hot guy or two). Except...saying that things aren’t working out as she’d hoped would be putting it lightly. Killian Rudwick, her new husband and the second male lead, seems hellbent on finding every reason under the sun to despise her, and any attempt to fix her reputation appears to be futile. It’s almost as if some higher power is refusing to let her change Edith's place in the narrative—but with her life on the line, she must find a way to break the story’s hold before it’s too late!\n\n(Source: Ize Press)",
+      "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью: Я могу накладывать «очки усиления» не только на оружие, но и на что угодно, в любой момент отменяя эффект по собственной воле, а с теми, кто остался, всё нормально? Полугангстеры",
+      "originalTitle": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hanguru-hen",
+      "alt": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hanguru-hen",
+      "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Yoku Aru Reijou Tensei dato Omotta noni",
-          "When Su-Na Choi wakes up in the body of the villainess Edith Rigelhof, she’s confident that she’s got this! After all, she knows how this is typically supposed to go: A girl dies, reincarnates into a romance novel as the villainess, uses her wits and foreknowledge to avoid death, and lives happily ever after (and maybe even wins over a hot guy or two). Except...saying that things aren’t working out as she’d hoped would be putting it lightly. Killian Rudwick, her new husband and the second male lead, seems hellbent on finding every reason under the sun to despise her, and any attempt to fix her reputation appears to be futile. It’s almost as if some higher power is refusing to let her change Edith's place in the narrative—but with her life on the line, she must find a way to break the story’s hold before it’s too late!\n\n(Source: Ize Press)"
-        ],
-        "ja": [
-          "よくある令嬢転生だと思ったのに",
+          "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hanguru-hen",
           ""
         ]
       },
@@ -38023,12 +38056,57 @@
       "season": null,
       "type": "TV",
       "genres": [
-        "Фэнтези",
+        "Экшен",
+        "Комедия",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65811/c8b0178aa00344f58d4b8891a9080b5b.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65812",
+      "ids": {
+        "mal": 65812,
+        "anilist": 221444,
+        "shikimori": 65812
+      },
+      "title": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+      "originalTitle": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+      "alt": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai 推しの一途すぎる執着を、私はまだ知らない",
+      "description": "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall?\n\n\n\n(Source: WEBTOON)",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+          "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall?\n\n\n\n(Source: WEBTOON)"
+        ],
+        "ja": [
+          "推しの一途すぎる執着を、私はまだ知らない",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 4,
+        "day": null
+      },
+      "season": "SPRING",
+      "type": "TV",
+      "genres": [
         "Романтика",
         "исэкай",
         "злодейка"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65806/26d89297e9e64ff1a9ed1b34bdf20f13.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65812/12f8a92c9c7c4e4eaad0f4b934c5b15a.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38037,7 +38115,53 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
-      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/221430-feXxxpL2eJyb.jpg"
+      "banner": null
+    },
+    {
+      "id": "anilist-221443",
+      "ids": {
+        "mal": null,
+        "anilist": 221443
+      },
+      "title": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? - Hangure-hen",
+      "originalTitle": "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? - Hangure-hen",
+      "alt": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～ 半グレ編",
+      "description": "Sequel to Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? - Hangure-hen",
+          "Sequel to Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?"
+        ],
+        "ja": [
+          "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。　～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～ 半グレ編",
+          ""
+        ]
+      },
+      "year": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "",
+      "genres": [
+        "Приключения",
+        "Комедия",
+        "Фэнтези",
+        "Повседневность"
+      ],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221443-xIRCWnfAhKsQ.jpg",
+      "banner": null,
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
     }
   ],
   "aliases": {
