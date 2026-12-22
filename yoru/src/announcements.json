@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T16:05:26.058Z",
+  "updatedAt": "2026-12-22T01:00:27.453Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.23,
+      "audienceRating": 7.25,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -3250,7 +3250,7 @@
         "исторический",
         "злодейка"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65032/26775bca188d02801d168b62f5856f55.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65032/a7f5d595471707989ff98722492fdbaa.jpeg",
       "audienceRating": 0,
       "popularity": 13781,
       "status": "announced",
@@ -7820,7 +7820,7 @@
       "translations": {
         "en": [
           "Sudachi no Maoujou",
-          "Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!\n\n(Source: Crunchyroll)"
+          "Ten years after the hero’s victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father’s legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!\n\n(Source: Crunchyroll)\n\n\nNote: Streamed 4 days in advance of the TV broadcast on Prime Video and Crunchyroll beginning December 31st, 2026. Regular broadcasting began on January 4th, 2027."
         ],
         "ja": [
           "すだちの魔王城",
@@ -9915,19 +9915,20 @@
       "banner": null
     },
     {
-      "id": "anilist-217011",
+      "id": "mal-65025",
       "ids": {
-        "mal": null,
-        "anilist": 217011
+        "mal": 65025,
+        "anilist": 217011,
+        "shikimori": 65025
       },
-      "title": "Neko to Ryuu 2nd Season",
+      "title": "Кот и дракон 2",
       "originalTitle": "Neko to Ryuu 2nd Season",
-      "alt": "The Cat and the Dragon Season 2 猫と竜 第2期",
+      "alt": "Neko to Ryuu 2nd Season The Cat and the Dragon Season 2 猫と竜 第2期",
       "description": "The second season of Neko to Ryuu.",
-      "descriptionLanguage": "en",
+      "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "The Cat and the Dragon Season 2",
+          "Neko to Ryuu 2nd Season",
           "The second season of Neko to Ryuu."
         ],
         "ja": [
@@ -9936,19 +9937,18 @@
         ]
       },
       "year": 2027,
+      "airedAt": null,
       "releaseDate": {
         "year": 2027,
         "month": 1,
         "day": 9
       },
       "season": "WINTER",
-      "type": "ONA",
+      "type": "TV",
       "genres": [
-        "Приключения",
         "Фэнтези"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-6mO4XKPf42rM.jpg",
-      "banner": null,
+      "image": "https://shikimori.io/uploads/poster/animes/65025/34cc218f2f42a2031933d3caa3db053e.jpeg",
       "audienceRating": 0,
       "popularity": 3523,
       "status": "announced",
@@ -9956,7 +9956,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-48832",
@@ -16505,7 +16506,7 @@
         "anilist": 10639,
         "shikimori": 10639
       },
-      "title": "Дева Зан",
+      "title": "Зан",
       "originalTitle": "Zan",
       "alt": "Zan 斬 -ZAN-",
       "description": "В разгар ожесточённого сражения за замок Адзути в эпоху Сэнгоку молодой самурай по имени ДЗАН вдруг слышит таинственный голос девушки, доносящийся неизвестно откуда.Этот новый мир находится под властью правительницы по имени РИККА, которая поддерживает порядок с помощью символической сущности жизни, именуемой «Троп».Оказавшись в самой гуще конфликта и вынужденный вести жестокие сражения с могущественными врагами и созданиями Тропа, ДЗАН начинает сомневаться в смысле «справедливости», за которую он всегда сражался.Полный решимости раскрыть абсолютную истину об этом загадочном мире, ДЗАН отправляется вперёд. Но он не одинок — рядом с самураем в этом путешествии Пантера, механическое создание, похожее на тигра, и Удзумэ, таинственная девушка, которая перенесла ДЗАНА в это измерение.",
@@ -16533,7 +16534,7 @@
         "Экшен",
         "Фэнтези"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/10639/61174970c4abcd3f67d67046348447f9.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/10639/278446d3a28b46628a15d4b87927167e.jpeg",
       "audienceRating": 0,
       "popularity": 1107,
       "status": "announced",
@@ -22805,28 +22806,28 @@
         "mal": null,
         "anilist": 214973
       },
-      "title": "PUI PUI Molcar Special",
-      "originalTitle": "PUI PUI Molcar Special",
-      "alt": "PUI PUI モルカースペシャルエピソード",
+      "title": "PUI PUI Molcar SPECIAL: Special Cake wa Doko?",
+      "originalTitle": "PUI PUI Molcar SPECIAL: Special Cake wa Doko?",
+      "alt": "PUI PUI モルカー SPECIAL スペシャルケーキはどこ？",
       "description": "A special episode of PUI PUI Molcar to celebrate the 5th anniversary of the series.",
       "descriptionLanguage": "en",
       "translations": {
         "en": [
-          "PUI PUI Molcar Special",
+          "PUI PUI Molcar SPECIAL: Special Cake wa Doko?",
           "A special episode of PUI PUI Molcar to celebrate the 5th anniversary of the series."
         ],
         "ja": [
-          "PUI PUI モルカースペシャルエピソード",
+          "PUI PUI モルカー SPECIAL スペシャルケーキはどこ？",
           ""
         ]
       },
-      "year": null,
+      "year": 2027,
       "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
+        "year": 2027,
+        "month": 1,
+        "day": 10
       },
-      "season": null,
+      "season": "WINTER",
       "type": "SPECIAL",
       "genres": [
         "Комедия"
@@ -34374,45 +34375,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65025",
-      "ids": {
-        "mal": 65025,
-        "shikimori": 65025
-      },
-      "title": "Кот и дракон 2",
-      "originalTitle": "Neko to Ryuu 2nd Season",
-      "alt": "Neko to Ryuu 2nd Season",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Neko to Ryuu 2nd Season",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 9
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65025/34cc218f2f42a2031933d3caa3db053e.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-63121",
       "ids": {
         "mal": 63121,
@@ -34497,6 +34459,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65078",
+      "ids": {
+        "mal": 65078,
+        "shikimori": 65078
+      },
+      "title": "Удар монстра: Мэра и Смерть — Необычная любовь между мной и богиней смерти",
+      "originalTitle": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "alt": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65078/cc678b2d5901f0c3ce5554222c555df1.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-63811",
       "ids": {
         "mal": 63811,
@@ -34528,45 +34529,6 @@
         "Фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63811/55303d2e79ea3ca6310d94fc1ac0dc69.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65078",
-      "ids": {
-        "mal": 65078,
-        "shikimori": 65078
-      },
-      "title": "Удар монстра: Мэра и Смерть — Необычная любовь между мной и богиней смерти",
-      "originalTitle": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-      "alt": "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 5
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65078/cc678b2d5901f0c3ce5554222c555df1.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37830,45 +37792,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-64230",
-      "ids": {
-        "mal": 64230,
-        "shikimori": 64230
-      },
-      "title": "Бедняжка! Театр",
-      "originalTitle": "Kawaisouni! Theater",
-      "alt": "Kawaisouni! Theater",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Kawaisouni! Theater",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64230/4131c6bf541288a1d903614e8c69121a.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65223",
       "ids": {
         "mal": 65223,
@@ -37899,6 +37822,45 @@
         "забота о детях"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65223/da9f907d85ff1f2ecf4286f6c1a23bd7.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-64230",
+      "ids": {
+        "mal": 64230,
+        "shikimori": 64230
+      },
+      "title": "Бедняжка! Театр",
+      "originalTitle": "Kawaisouni! Theater",
+      "alt": "Kawaisouni! Theater",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Kawaisouni! Theater",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64230/4131c6bf541288a1d903614e8c69121a.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38058,6 +38020,7 @@
     "anilist-122510": "mal-62740",
     "anilist-221311": "mal-65786",
     "anilist-221308": "mal-65785",
-    "anilist-221343": "mal-65793"
+    "anilist-221343": "mal-65793",
+    "anilist-217011": "mal-65025"
   }
 }
