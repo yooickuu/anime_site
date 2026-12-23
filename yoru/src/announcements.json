@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:33:08.229Z",
+  "updatedAt": "2026-12-23T06:28:16.620Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -411,6 +411,48 @@
         "Фантастика"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65529/a8307b9e93bb4aa44e8ee862a9b7ae6c.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "airing",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": true,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-60348",
+      "ids": {
+        "mal": 60348,
+        "shikimori": 60348
+      },
+      "title": "Искажённая страна чудес: Эпизод Саванакло",
+      "originalTitle": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+      "alt": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+      "description": "Однажды старшеклассницу Юку «Ю» Хирасаку сбивает загадочная чёрная карета, и девушка оказывается в мире «Твистед Вандерленд». Хотя Ю мечтает вернуться домой, в родную Тотиги, лишённой магических способностей мастерице дзюдо приходится смириться с судьбой и поступить в престижную академию магии Найт Рейвен.Пока Ю привыкает к новой жизни, в академии готовятся к ежегодному турниру по спеллдрайву — соревнованию между общежитиями. Эта командная игра проверяет физическую и магическую силу семи лучших игроков от каждого общежития, а трансляция матчей идёт на весь магический мир. Вот уже два года подряд общежитие Диасомния не знает поражений — и всё благодаря могуществу его старосты, Маллеуса Драконии.Однако праздничную атмосферу омрачает череда странных происшествий: лучшие игроки в спеллдрайв из разных общежитий один за другим выбывают из турнира. Заподозрив, что дело нечисто, глава академии поручает Ю и её соседу по общежитию, Гриму, разобраться в ситуации. Пока парочка копается в этом деле, один из старост общежитий готов на всё, лишь бы одолеть Диасомнию — даже если для этого придётся прибегнуть к нечестным методам.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 23
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Сёнен",
+        "Фэнтези",
+        "исэкай",
+        "Школа"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/60348/fa625ea745b3c63a7fb57f59750a00b1.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "airing",
@@ -1929,16 +1971,16 @@
       },
       "title": "О моём перерождении в слизь 4. Часть 2",
       "originalTitle": "Tensei shitara Slime Datta Ken 4th Season Part 2",
-      "alt": "Tensei shitara Slime Datta Ken 4th Season Part 2 転生したらスライムだった件 第4期 第3クール",
+      "alt": "Tensei shitara Slime Datta Ken 4th Season Part 2 転生したらスライムだった件 第4期 第3・4クール",
       "description": "Вторая часть «О моём перерождении в слизь 4».",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Tensei shitara Slime Datta Ken 4th Season Part 2",
-          "Part 3 of Tensei Shitara Slime Datta Ken 4th Season.\n\n\nNote: Being the third cour of the season, it is labeled \"Part 3\"."
+          "Part 3 & Part 4 of Tensei Shitara Slime Datta Ken 4th Season."
         ],
         "ja": [
-          "転生したらスライムだった件 第4期 第3クール",
+          "転生したらスライムだった件 第4期 第3・4クール",
           ""
         ]
       },
@@ -1959,7 +2001,7 @@
         "исэкай",
         "реинкарнация"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/63129/605d6e9f1c32c88db1847c933d954b9b.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/63129/b4bf232f007d482cb3cb53b218d583fa.jpeg",
       "audienceRating": 0,
       "popularity": 21121,
       "status": "announced",
@@ -24760,12 +24802,12 @@
       "title": "Снеговик Норман и путеводная звезда для детей",
       "originalTitle": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
       "alt": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi ノーマン・ザ・スノーマン ~こどもたちのひとつ星~",
-      "description": "The boy has grown into a young man, living apart from his mother. Although he returned to his hometown, he is unable to be honest with her. After reuniting with Norman, a mysterious child searching for \"snow flowers\" suddenly appears before them. Norman and the young man venture into the snow-covered forest with the child.\n\n\n\n(Source: Official site)",
+      "description": "The boy has grown into a young man, living apart from his mother. Although he returned to his hometown, he is unable to be honest with her. After reuniting with Norman, a mysterious child searching for \"snow flowers\" suddenly appears before them. Norman and the young man venture into the snow-covered forest with the child.\n\n\n\n(Source: Official Site)",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
-          "The boy has grown into a young man, living apart from his mother. Although he returned to his hometown, he is unable to be honest with her. After reuniting with Norman, a mysterious child searching for \"snow flowers\" suddenly appears before them. Norman and the young man venture into the snow-covered forest with the child.\n\n\n\n(Source: Official site)"
+          "The boy has grown into a young man, living apart from his mother. Although he returned to his hometown, he is unable to be honest with her. After reuniting with Norman, a mysterious child searching for \"snow flowers\" suddenly appears before them. Norman and the young man venture into the snow-covered forest with the child.\n\n\n\n(Source: Official Site)"
         ],
         "ja": [
           "ノーマン・ザ・スノーマン ~こどもたちのひとつ星~",
@@ -24779,7 +24821,7 @@
         "month": 12,
         "day": null
       },
-      "season": "FALL",
+      "season": "WINTER",
       "type": "MOVIE",
       "genres": [
         "детское",
@@ -34323,48 +34365,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-60348",
-      "ids": {
-        "mal": 60348,
-        "shikimori": 60348
-      },
-      "title": "Искажённая страна чудес: Эпизод Саванакло",
-      "originalTitle": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
-      "alt": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
-      "description": "Однажды старшеклассницу Юку «Ю» Хирасаку сбивает загадочная чёрная карета, и девушка оказывается в мире «Твистед Вандерленд». Хотя Ю мечтает вернуться домой, в родную Тотиги, лишённой магических способностей мастерице дзюдо приходится смириться с судьбой и поступить в престижную академию магии Найт Рейвен.Пока Ю привыкает к новой жизни, в академии готовятся к ежегодному турниру по спеллдрайву — соревнованию между общежитиями. Эта командная игра проверяет физическую и магическую силу семи лучших игроков от каждого общежития, а трансляция матчей идёт на весь магический мир. Вот уже два года подряд общежитие Диасомния не знает поражений — и всё благодаря могуществу его старосты, Маллеуса Драконии.Однако праздничную атмосферу омрачает череда странных происшествий: лучшие игроки в спеллдрайв из разных общежитий один за другим выбывают из турнира. Заподозрив, что дело нечисто, глава академии поручает Ю и её соседу по общежитию, Гриму, разобраться в ситуации. Пока парочка копается в этом деле, один из старост общежитий готов на всё, лишь бы одолеть Диасомнию — даже если для этого придётся прибегнуть к нечестным методам.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 23
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Сёнен",
-        "Фэнтези",
-        "исэкай",
-        "Школа"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/60348/fa625ea745b3c63a7fb57f59750a00b1.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-63121",
       "ids": {
         "mal": 63121,
@@ -34684,6 +34684,47 @@
         "Фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65532/d7d5e89c3c4ddeefe280fb67fc9dc3dc.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65811",
+      "ids": {
+        "mal": 65811,
+        "shikimori": 65811
+      },
+      "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью: Я могу накладывать «очки усиления» не только на оружие, но и на что угодно, в любой момент отменяя эффект по собственной воле, а с теми, кто остался, всё нормально? Полугангстеры",
+      "originalTitle": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hangure-hen",
+      "alt": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hangure-hen",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hangure-hen",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "Комедия",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65811/c8b0178aa00344f58d4b8891a9080b5b.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35382,6 +35423,54 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65806",
+      "ids": {
+        "mal": 65806,
+        "anilist": 221430,
+        "shikimori": 65806
+      },
+      "title": "Я думала, что это обычная реинкарнация",
+      "originalTitle": "Yoku Aru Reijou Tensei dato Omotta noni",
+      "alt": "Yoku Aru Reijou Tensei dato Omotta noni よくある令嬢転生だと思ったのに",
+      "description": "When Su-Na Choi wakes up in the body of the villainess Edith Rigelhof, she’s confident that she’s got this! After all, she knows how this is typically supposed to go: A girl dies, reincarnates into a romance novel as the villainess, uses her wits and foreknowledge to avoid death, and lives happily ever after (and maybe even wins over a hot guy or two). Except...saying that things aren’t working out as she’d hoped would be putting it lightly. Killian Rudwick, her new husband and the second male lead, seems hellbent on finding every reason under the sun to despise her, and any attempt to fix her reputation appears to be futile. It’s almost as if some higher power is refusing to let her change Edith's place in the narrative—but with her life on the line, she must find a way to break the story’s hold before it’s too late!\n\n(Source: Ize Press)",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Yoku Aru Reijou Tensei dato Omotta noni",
+          "When Su-Na Choi wakes up in the body of the villainess Edith Rigelhof, she’s confident that she’s got this! After all, she knows how this is typically supposed to go: A girl dies, reincarnates into a romance novel as the villainess, uses her wits and foreknowledge to avoid death, and lives happily ever after (and maybe even wins over a hot guy or two). Except...saying that things aren’t working out as she’d hoped would be putting it lightly. Killian Rudwick, her new husband and the second male lead, seems hellbent on finding every reason under the sun to despise her, and any attempt to fix her reputation appears to be futile. It’s almost as if some higher power is refusing to let her change Edith's place in the narrative—but with her life on the line, she must find a way to break the story’s hold before it’s too late!\n\n(Source: Ize Press)"
+        ],
+        "ja": [
+          "よくある令嬢転生だと思ったのに",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Фэнтези",
+        "Романтика",
+        "исэкай",
+        "злодейка"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65806/26d89297e9e64ff1a9ed1b34bdf20f13.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/221430-feXxxpL2eJyb.jpg"
+    },
+    {
       "id": "mal-51387",
       "ids": {
         "mal": 51387,
@@ -35633,54 +35722,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65806",
-      "ids": {
-        "mal": 65806,
-        "anilist": 221430,
-        "shikimori": 65806
-      },
-      "title": "Я думала, что это обычная реинкарнация",
-      "originalTitle": "Yoku Aru Reijou Tensei dato Omotta noni",
-      "alt": "Yoku Aru Reijou Tensei dato Omotta noni よくある令嬢転生だと思ったのに",
-      "description": "When Su-Na Choi wakes up in the body of the villainess Edith Rigelhof, she’s confident that she’s got this! After all, she knows how this is typically supposed to go: A girl dies, reincarnates into a romance novel as the villainess, uses her wits and foreknowledge to avoid death, and lives happily ever after (and maybe even wins over a hot guy or two). Except...saying that things aren’t working out as she’d hoped would be putting it lightly. Killian Rudwick, her new husband and the second male lead, seems hellbent on finding every reason under the sun to despise her, and any attempt to fix her reputation appears to be futile. It’s almost as if some higher power is refusing to let her change Edith's place in the narrative—but with her life on the line, she must find a way to break the story’s hold before it’s too late!\n\n(Source: Ize Press)",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Yoku Aru Reijou Tensei dato Omotta noni",
-          "When Su-Na Choi wakes up in the body of the villainess Edith Rigelhof, she’s confident that she’s got this! After all, she knows how this is typically supposed to go: A girl dies, reincarnates into a romance novel as the villainess, uses her wits and foreknowledge to avoid death, and lives happily ever after (and maybe even wins over a hot guy or two). Except...saying that things aren’t working out as she’d hoped would be putting it lightly. Killian Rudwick, her new husband and the second male lead, seems hellbent on finding every reason under the sun to despise her, and any attempt to fix her reputation appears to be futile. It’s almost as if some higher power is refusing to let her change Edith's place in the narrative—but with her life on the line, she must find a way to break the story’s hold before it’s too late!\n\n(Source: Ize Press)"
-        ],
-        "ja": [
-          "よくある令嬢転生だと思ったのに",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Фэнтези",
-        "Романтика",
-        "исэкай",
-        "злодейка"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65806/26d89297e9e64ff1a9ed1b34bdf20f13.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/221430-feXxxpL2eJyb.jpg"
     },
     {
       "id": "mal-64457",
@@ -36635,6 +36676,48 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-62736",
+      "ids": {
+        "mal": 62736,
+        "shikimori": 62736
+      },
+      "title": "Звёздный путь",
+      "originalTitle": "Xing Lu",
+      "alt": "Xing Lu",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Xing Lu",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фантастика",
+        "боевые искусства"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62736/889524ae6360e5239be526fc5d4dc261.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62952",
       "ids": {
         "mal": 62952,
@@ -36669,48 +36752,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62952/850ba863bd33f1af845387937ec5a05d.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-62736",
-      "ids": {
-        "mal": 62736,
-        "shikimori": 62736
-      },
-      "title": "Звёздный путь",
-      "originalTitle": "Xing Lu",
-      "alt": "Xing Lu",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Xing Lu",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фантастика",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62736/889524ae6360e5239be526fc5d4dc261.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37830,6 +37871,53 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65812",
+      "ids": {
+        "mal": 65812,
+        "anilist": 221444,
+        "shikimori": 65812
+      },
+      "title": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+      "originalTitle": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+      "alt": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai 推しの一途すぎる執着を、私はまだ知らない",
+      "description": "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall?\n\n\n\n(Source: WEBTOON)",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+          "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall?\n\n\n\n(Source: WEBTOON)"
+        ],
+        "ja": [
+          "推しの一途すぎる執着を、私はまだ知らない",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 4,
+        "day": null
+      },
+      "season": "SPRING",
+      "type": "TV",
+      "genres": [
+        "Романтика",
+        "исэкай",
+        "злодейка"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65812/12f8a92c9c7c4e4eaad0f4b934c5b15a.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-65223",
       "ids": {
         "mal": 65223,
@@ -38030,65 +38118,24 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65811",
+      "id": "mal-65816",
       "ids": {
-        "mal": 65811,
-        "shikimori": 65811
+        "mal": 65816,
+        "anilist": 221470,
+        "shikimori": 65816
       },
-      "title": "Изгнанный читер-чародей наслаждается беззаботной второй жизнью: Я могу накладывать «очки усиления» не только на оружие, но и на что угодно, в любой момент отменяя эффект по собственной воле, а с теми, кто остался, всё нормально? Полугангстеры",
-      "originalTitle": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hanguru-hen",
-      "alt": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hanguru-hen",
-      "description": "",
+      "title": "Ikkitousen: Archetype Advent",
+      "originalTitle": "Ikkitousen: Archetype Advent",
+      "alt": "Ikkitousen: Archetype Advent 一騎当千 Archetype Advent",
+      "description": "Magatama—mystical jewels containing the souls of heroes from the Three Kingdoms era—are inherited by warriors bound to a shared destiny. Now, control over the Kanto region is on the verge of falling into the hands of Toutaku, the tyrannical ruler of Rakuyou High School. As prestigious academies for these warriors—such as those in Kyoshou and Seito—rise in opposition, the arrival of a new student, Sonsaku Hakufu, at Nanyou Academy sets the gears of fate in motion. Driven by a thirst for battle, Sonsaku seeks out one formidable opponent after another; guided, as if by a dragon slumbering within her, she is drawn toward her fated adversary, Ukitsu. Amidst the intertwining ambitions and destinies of these various warriors, the story plunges into a tumultuous era of conflict, as if steered by the very gears of history.",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu? Hanguru-hen",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Экшен",
-        "Комедия",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65811/c8b0178aa00344f58d4b8891a9080b5b.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65812",
-      "ids": {
-        "mal": 65812,
-        "anilist": 221444,
-        "shikimori": 65812
-      },
-      "title": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
-      "originalTitle": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
-      "alt": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai 推しの一途すぎる執着を、私はまだ知らない",
-      "description": "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall?\n\n\n\n(Source: WEBTOON)",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
-          "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall?\n\n\n\n(Source: WEBTOON)"
+          "Ikkitousen: Archetype Advent",
+          "Magatama—mystical jewels containing the souls of heroes from the Three Kingdoms era—are inherited by warriors bound to a shared destiny. Now, control over the Kanto region is on the verge of falling into the hands of Toutaku, the tyrannical ruler of Rakuyou High School. As prestigious academies for these warriors—such as those in Kyoshou and Seito—rise in opposition, the arrival of a new student, Sonsaku Hakufu, at Nanyou Academy sets the gears of fate in motion. Driven by a thirst for battle, Sonsaku seeks out one formidable opponent after another; guided, as if by a dragon slumbering within her, she is drawn toward her fated adversary, Ukitsu. Amidst the intertwining ambitions and destinies of these various warriors, the story plunges into a tumultuous era of conflict, as if steered by the very gears of history."
         ],
         "ja": [
-          "推しの一途すぎる執着を、私はまだ知らない",
+          "一騎当千 Archetype Advent",
           ""
         ]
       },
@@ -38096,17 +38143,20 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": 4,
+        "month": null,
         "day": null
       },
-      "season": "SPRING",
+      "season": null,
       "type": "TV",
       "genres": [
-        "Романтика",
-        "исэкай",
-        "злодейка"
+        "сэйнэн",
+        "Экшен",
+        "этти",
+        "боевые искусства",
+        "Школа",
+        "супер сила"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65812/12f8a92c9c7c4e4eaad0f4b934c5b15a.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65816/be27bab733b545f6b6981bbee62df4f0.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38116,6 +38166,50 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": null
+    },
+    {
+      "id": "mal-65815",
+      "ids": {
+        "mal": 65815,
+        "shikimori": 65815
+      },
+      "title": "Tensei shitara Slime Datta Ken 4th Season Part 3",
+      "originalTitle": "Tensei shitara Slime Datta Ken 4th Season Part 3",
+      "alt": "Tensei shitara Slime Datta Ken 4th Season Part 3",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Tensei shitara Slime Datta Ken 4th Season Part 3",
+          ""
+        ]
+      },
+      "year": 2028,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2028,
+        "month": 4,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Сёнен",
+        "Экшен",
+        "Комедия",
+        "Фэнтези",
+        "исэкай",
+        "реинкарнация"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65815/08d712d9fcea47668a91e70333ecd254.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
     },
     {
       "id": "anilist-221443",
@@ -38153,6 +38247,52 @@
         "Повседневность"
       ],
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221443-xIRCWnfAhKsQ.jpg",
+      "banner": null,
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "anilist-221468",
+      "ids": {
+        "mal": null,
+        "anilist": 221468
+      },
+      "title": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
+      "originalTitle": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
+      "alt": "転生したらスライムだった件 第4期 第5クール",
+      "description": "Part 5 of Tensei Shitara Slime Datta Ken 4th Season.",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "Tensei Shitara Slime Datta Ken 4th Season Part 5",
+          "Part 5 of Tensei Shitara Slime Datta Ken 4th Season."
+        ],
+        "ja": [
+          "転生したらスライムだった件 第4期 第5クール",
+          ""
+        ]
+      },
+      "year": 2028,
+      "releaseDate": {
+        "year": 2028,
+        "month": 4,
+        "day": null
+      },
+      "season": "SPRING",
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Комедия",
+        "Фэнтези"
+      ],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221468-qluT8riRpiJL.png",
       "banner": null,
       "audienceRating": 0,
       "popularity": 0,
