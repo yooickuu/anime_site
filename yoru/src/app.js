@@ -106,6 +106,7 @@ import {authErrorKey} from "./public-config.js";
 import {similarCards,combinedCatalogue, searchCatalogue, recentTitles, resolveRelease, videoEpisode, findWatchRelease, discoveryIndex, prepareEpisodeAudio, publishedItems, isPublished, releaseSeasons, knownSeasons, catalogueYears} from "./sources.js";
 import {icon} from "./icons.js";
 import {controlsHTML, attachControls} from "./player-controls.js";
+import {audioRoutes} from "./audio-routes.js";
 import { chooseQuality } from "./provider.js";
 import {
   anime,
@@ -1104,7 +1105,7 @@ async function updateSource(play = false, refresh = false, position, triedAudio 
   };
   triedAudio.add(selectedAudio);
   const tryOtherAudio=()=>{
-    if(english)return false;
+    if(english||audioChoices(current,episode).some(t=>t.id===selectedAudio))return false;
     const next=audioChoices(current,episode).find(t=>!triedAudio.has(t.id));
     if(!next)return false;
     selectedAudio=next.id;renderEpisodes();
@@ -1169,8 +1170,9 @@ async function updateSource(play = false, refresh = false, position, triedAudio 
       if(generation!==sourceGeneration)return;
       providerTiming=info;
       if(english)englishSubtitlesCleanup=consumetModule.attachSubtitles(video,info.subtitleText);
-      availableSources=info?.sources||[];
-      const selected=chooseQuality(info?.sources||[],state.preferences.quality);
+      const preferred=chooseQuality(info?.sources||[],state.preferences.quality);
+      availableSources=audioRoutes(info,preferred);
+      const selected=info?.audioId==='anilibria'?availableSources[0]:preferred;
       url=selected?.url;stream=selected?.stream??(info?.stream??url?.includes('.m3u8'));
       enhanceSelects($('#watch-page'));
       if(info?.sources?.length){
