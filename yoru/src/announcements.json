@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T23:28:09.976Z",
+  "updatedAt": "2026-12-24T06:40:10.862Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -4572,10 +4572,10 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
+        "month": 4,
         "day": null
       },
-      "season": null,
+      "season": "SPRING",
       "type": "TV",
       "genres": [
         "седзе",
@@ -34739,6 +34739,54 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65840",
+      "ids": {
+        "mal": 65840,
+        "anilist": 221500,
+        "shikimori": 65840
+      },
+      "title": "Магия вернувшегося должна быть особенной 3",
+      "originalTitle": "Kikansha no Mahou wa Tokubetsu desu 3rd Season",
+      "alt": "Kikansha no Mahou wa Tokubetsu desu 3rd Season 帰還者の魔法は特別です 第3期",
+      "description": "The third season of Kikansha no Mahou wa Tokubetsu desu.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Kikansha no Mahou wa Tokubetsu desu 3rd Season",
+          "The third season of Kikansha no Mahou wa Tokubetsu desu."
+        ],
+        "ja": [
+          "帰還者の魔法は特別です 第3期",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "Фэнтези",
+        "Школа",
+        "путешествие во времени"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65840/385836af705f44d598e31e796f6a131c.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-60349",
       "ids": {
         "mal": 60349,
@@ -34862,54 +34910,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65840",
-      "ids": {
-        "mal": 65840,
-        "anilist": 221500,
-        "shikimori": 65840
-      },
-      "title": "Магия вернувшегося должна быть особенной 3",
-      "originalTitle": "Kikansha no Mahou wa Tokubetsu desu 3rd Season",
-      "alt": "Kikansha no Mahou wa Tokubetsu desu 3rd Season 帰還者の魔法は特別です 第3期",
-      "description": "The third season of Kikansha no Mahou wa Tokubetsu desu.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Kikansha no Mahou wa Tokubetsu desu 3rd Season",
-          "The third season of Kikansha no Mahou wa Tokubetsu desu."
-        ],
-        "ja": [
-          "帰還者の魔法は特別です 第3期",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Экшен",
-        "Фэнтези",
-        "Школа",
-        "путешествие во времени"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65840/385836af705f44d598e31e796f6a131c.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
     },
     {
       "id": "mal-65532",
@@ -36294,6 +36294,45 @@
         "Фантастика"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/51389/398e23957d1bfe9864c82d222d6e3e74.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65841",
+      "ids": {
+        "mal": 65841,
+        "shikimori": 65841
+      },
+      "title": "Gattai-shin Series 2",
+      "originalTitle": "Gattai-shin Series 2",
+      "alt": "Gattai-shin Series 2",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Gattai-shin Series 2",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "меха"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65841/1923e514d8284535b62f179b894183ce.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38230,45 +38269,6 @@
         "исэкай"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65530/d54f01d875207e2d1e487d2d0a78eca0.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65841",
-      "ids": {
-        "mal": 65841,
-        "shikimori": 65841
-      },
-      "title": "Gattai-shin Series 2",
-      "originalTitle": "Gattai-shin Series 2",
-      "alt": "Gattai-shin Series 2",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Gattai-shin Series 2",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "меха"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65841/1923e514d8284535b62f179b894183ce.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
