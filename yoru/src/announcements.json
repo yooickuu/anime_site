@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T19:08:03.242Z",
+  "updatedAt": "2026-12-25T06:45:38.899Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.28,
+      "audienceRating": 7.27,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -1474,7 +1474,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 1,
-        "day": null
+        "day": 6
       },
       "season": "WINTER",
       "type": "TV",
@@ -22692,7 +22692,7 @@
         "anilist": 221444,
         "shikimori": 65812
       },
-      "title": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
+      "title": "Я всё ещё не знаю о непоколебимой одержимости моего любимого персонажа",
       "originalTitle": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai",
       "alt": "Oshi no Ichizu Sugiru Shuuchaku wo, Watashi wa Mada Shiranai 推しの一途すぎる執着を、私はまだ知らない",
       "description": "Seha lives for Alexandrite, her favorite character in a dating sim game. When she learns he dies in other routes, the shock sends her into the game itself as Lady Arianell, a minor side character. Determined to save him, she decides to play the villain and force his romance with the heroine. Her plan seems simple until Alexandrite falls for her instead, his flirtatious brother also takes an interest, and the story veers wildly off-script. Can she save her fave without becoming his downfall?\n\n\n\n(Source: WEBTOON)",
@@ -35811,56 +35811,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65517",
-      "ids": {
-        "mal": 65517,
-        "anilist": 221557,
-        "shikimori": 65517
-      },
-      "title": "Великий правитель (2023) 3",
-      "originalTitle": "Da Zhuzai: Nian Fan 3",
-      "alt": "Da Zhuzai: Nian Fan 3 The Great Ruler 3 大主宰 年番3",
-      "description": "Third season of Da Zhuzai.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Da Zhuzai: Nian Fan 3",
-          "Third season of Da Zhuzai."
-        ],
-        "ja": [
-          "大主宰 年番3",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 25
-      },
-      "season": "WINTER",
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "Романтика",
-        "исторический",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65517/dbbf13998500f29f0e829d6871fb6a5d.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
-    },
-    {
       "id": "mal-64450",
       "ids": {
         "mal": 64450,
@@ -36812,47 +36762,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62780",
-      "ids": {
-        "mal": 62780,
-        "shikimori": 62780
-      },
-      "title": "Именем игрока",
-      "originalTitle": "Yi Wanjia Zhi Ming",
-      "alt": "Yi Wanjia Zhi Ming",
-      "description": "Чэнь Кэфань, молодой человек, с детства оставшийся сиротой из-за вторжения чудовищ и вынужденный выживать в суровом мире. Его жизнь кардинально меняется с пробуждением невероятной внутренней силы, известной как Звезда Удачи. Обретя новые способности, он присоединяется к борьбе человечества против монстров, движимый желанием защитить тех, кто остался, и найти ответы на вопросы своего прошлого.\nПо мере участия в ожесточённых битвах с разнообразными порождениями тьмы юноша начинает раскрывать тайны, скрывающиеся за глобальной катастрофой. Сталкиваясь с могущественными противниками и неожиданными союзниками, он постепенно осознаёт, что происходящее может быть частью чего-то большего, чем просто хаотичное нашествие.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Yi Wanjia Zhi Ming",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези",
-        "городское фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62780/7c20b5d3785629fea40c44bd01cc132f.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-61659",
       "ids": {
         "mal": 61659,
@@ -36884,6 +36793,47 @@
         "Фантастика"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/61659/b52056087a69fe9508ab44e56c8064e3.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62780",
+      "ids": {
+        "mal": 62780,
+        "shikimori": 62780
+      },
+      "title": "Именем игрока",
+      "originalTitle": "Yi Wanjia Zhi Ming",
+      "alt": "Yi Wanjia Zhi Ming",
+      "description": "Чэнь Кэфань, молодой человек, с детства оставшийся сиротой из-за вторжения чудовищ и вынужденный выживать в суровом мире. Его жизнь кардинально меняется с пробуждением невероятной внутренней силы, известной как Звезда Удачи. Обретя новые способности, он присоединяется к борьбе человечества против монстров, движимый желанием защитить тех, кто остался, и найти ответы на вопросы своего прошлого.\nПо мере участия в ожесточённых битвах с разнообразными порождениями тьмы юноша начинает раскрывать тайны, скрывающиеся за глобальной катастрофой. Сталкиваясь с могущественными противниками и неожиданными союзниками, он постепенно осознаёт, что происходящее может быть частью чего-то большего, чем просто хаотичное нашествие.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Yi Wanjia Zhi Ming",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фэнтези",
+        "городское фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62780/7c20b5d3785629fea40c44bd01cc132f.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37062,6 +37012,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65246",
+      "ids": {
+        "mal": 65246,
+        "shikimori": 65246
+      },
+      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
+      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 2,
+        "day": 19
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Фантастика",
+        "гонки"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62709",
       "ids": {
         "mal": 62709,
@@ -37093,46 +37083,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62709/8b0585aed6430600efd0a01d71b44320.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65246",
-      "ids": {
-        "mal": 65246,
-        "shikimori": 65246
-      },
-      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
-      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 2,
-        "day": 19
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Фантастика",
-        "гонки"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37718,6 +37668,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-61635",
+      "ids": {
+        "mal": 61635,
+        "shikimori": 61635
+      },
+      "title": "Галактика семи царств",
+      "originalTitle": "Qi Guo Yinhe",
+      "alt": "Qi Guo Yinhe",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Qi Guo Yinhe",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/61635/f1347e205d19994239a5c61d85c00fa1.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62787",
       "ids": {
         "mal": 62787,
@@ -37749,46 +37739,6 @@
         "городское фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62787/823276023cc125f51edc8199fdacf483.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-61635",
-      "ids": {
-        "mal": 61635,
-        "shikimori": 61635
-      },
-      "title": "Галактика семи царств",
-      "originalTitle": "Qi Guo Yinhe",
-      "alt": "Qi Guo Yinhe",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Qi Guo Yinhe",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/61635/f1347e205d19994239a5c61d85c00fa1.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38046,46 +37996,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65528",
-      "ids": {
-        "mal": 65528,
-        "shikimori": 65528
-      },
-      "title": "Проект капсул: Переворот",
-      "originalTitle": "Jiaonang Jihua: Nizhuan",
-      "alt": "Jiaonang Jihua: Nizhuan",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Jiaonang Jihua: Nizhuan",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фэнтези",
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65528/eb04652ea06d44e30afcb5fa980823ff.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-64447",
       "ids": {
         "mal": 64447,
@@ -38121,6 +38031,46 @@
         "психологическое"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64447/d2c652ddef27a2858a3cc051d95fb839.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65528",
+      "ids": {
+        "mal": 65528,
+        "shikimori": 65528
+      },
+      "title": "Проект капсул: Переворот",
+      "originalTitle": "Jiaonang Jihua: Nizhuan",
+      "alt": "Jiaonang Jihua: Nizhuan",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Jiaonang Jihua: Nizhuan",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65528/eb04652ea06d44e30afcb5fa980823ff.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38442,6 +38392,91 @@
         "видеоигры"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65817/c24d7820b51245d29985fef81d75e7a3.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65845",
+      "ids": {
+        "mal": 65845,
+        "shikimori": 65845
+      },
+      "title": "Shinigami-san wa Yomei Hantoshi",
+      "originalTitle": "Shinigami-san wa Yomei Hantoshi",
+      "alt": "Shinigami-san wa Yomei Hantoshi",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Shinigami-san wa Yomei Hantoshi",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 4,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Сверхъестественное"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65845/32a2eb0981274a5ca84870a6302a7e33.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65517",
+      "ids": {
+        "mal": 65517,
+        "anilist": 221557
+      },
+      "title": "Da Zhuzai 3",
+      "originalTitle": "Da Zhuzai 3",
+      "alt": "The Great Ruler 3 大主宰 年番3",
+      "description": "Third season of Da Zhuzai.",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "The Great Ruler 3",
+          "Third season of Da Zhuzai."
+        ],
+        "ja": [
+          "大主宰 年番3",
+          ""
+        ]
+      },
+      "year": 2026,
+      "releaseDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 25
+      },
+      "season": "WINTER",
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "Романтика"
+      ],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221557-sk5YktezG8C2.jpg",
+      "banner": null,
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
