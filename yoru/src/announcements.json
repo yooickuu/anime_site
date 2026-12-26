@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T18:59:40.338Z",
+  "updatedAt": "2026-12-26T06:27:49.309Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.27,
+      "audienceRating": 7.3,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -2860,7 +2860,7 @@
         "Фэнтези",
         "исэкай"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/63822/8a490994a25b08041b13c46d77d81aca.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/63822/954de10224e7479db197226c5a0f78b7.jpeg",
       "audienceRating": 0,
       "popularity": 16618,
       "status": "announced",
@@ -4261,13 +4261,13 @@
       },
       "title": "Повелитель тайн: Безликий",
       "originalTitle": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-      "alt": "Guimi Zhi Zhu: Wu Mian Ren Pian 诡秘之主 无面人篇​",
+      "alt": "Guimi Zhi Zhu: Wu Mian Ren Pian Lord of Mysteries Season 2 诡秘之主 无面人篇​",
       "description": "Действие происходит в сердце Бэклунда, столице пара, прогресса и вечных туманов. Здесь среди грохота фабрик и блеска аристократических балов тайные общества плетут свои заговоры, а границы между наукой и магией стираются окончательно. Каждое новое дело затягивает Клейна всё глубже в паутину интриг: от случайного столкновения с иностранными шпионами до смертельной схватки с могущественным послом Интиса. Вместе со своей телохранительницей Шаррон и союзниками из клуба Таро он не просто бросает вызов врагам — он начинает охоту на Ланевуса, приближаясь к тайнам, которые не должны были всплыть на поверхность. Однако в мире, где пророчества оживают, а древние руины династии Тюдоров открывают свои мрачные секреты, недостаточно просто носить маску. С каждым шагом по пути Провидца Клейн меняет лица, голоса и судьбы. Его цель — стать Безликим, тем, кто смотрит в бездну, оставаясь в тени, ведь чтобы выжить в Бэклунде, нужно забыть, кто ты есть на самом деле.",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Guimi Zhi Zhu: Wu Mian Ren Pian",
-          "The second season of Guimi Zhi Zhu."
+          "Klein Moretti returns against more plots between the warring Churches.\n\n\n\n(Source: Crunchyroll)"
         ],
         "ja": [
           "诡秘之主 无面人篇​",
@@ -8689,7 +8689,7 @@
         "исторический",
         "самураи"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/62483/4015e9e2b0cda864362625edc306b0a9.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/62483/075c623744ed47c097b91dde8786e5e2.jpeg",
       "audienceRating": 0,
       "popularity": 4532,
       "status": "announced",
@@ -9807,7 +9807,7 @@
       "genres": [
         "Фэнтези"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65025/34cc218f2f42a2031933d3caa3db053e.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65025/57859d9244994ad5980dfcc5dfb5a38a.jpeg",
       "audienceRating": 0,
       "popularity": 3749,
       "status": "announced",
@@ -10257,7 +10257,7 @@
       "translations": {
         "en": [
           "Boukensha License wo Hakudatsu sareta Ossan dakedo, Manamusume ga Dekita node Nonbiri Jinsei wo Ouka suru",
-          "Douglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins...\n\n\n\n(Source: MANGA UP!)"
+          "Douglas, once known as a legendary enhancement spellcaster, is now little more than your average, weak old man. On top of that, he was kicked out of the hero party, and eventually had his adventurer's license revoked... And that's how he ended up a vagabond, wandering aimlessly. After an encounter with Rabi, a cursed little girl, a new adventure begins...\n\n\n\n(Source: MANGA UP!)\n\n\n\nNote: Streamed three days in advance of the TV broadcast on Prime Video beginning January 5th, 2027. Regular broadcasting began on January 8th, 2027."
         ],
         "ja": [
           "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
@@ -15604,7 +15604,7 @@
         "month": 4,
         "day": null
       },
-      "season": null,
+      "season": "SPRING",
       "type": "TV",
       "genres": [
         "Комедия",
@@ -18890,52 +18890,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-40242",
-      "ids": {
-        "mal": 40242,
-        "anilist": 110900,
-        "shikimori": 40242
-      },
-      "title": "Идентификатор",
-      "originalTitle": "Idomo",
-      "alt": "Idomo イドも",
-      "description": "История начинается в таинственном месте в будущем, где \"встречаются мальчики и девочки\".",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Idomo",
-          "The story starts in a mysterious place in the future where \"boys and girls meet\"."
-        ],
-        "ja": [
-          "イドも",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Приключения",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/40242/93c4360b53e0a1fe620c61f90a9c7901.jpeg",
-      "audienceRating": 0,
-      "popularity": 727,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
-    },
-    {
       "id": "mal-65488",
       "ids": {
         "mal": 65488,
@@ -18972,6 +18926,52 @@
         "злодейка"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65488/8b3e16774a2bdb0a62801ade38f52a70.jpeg",
+      "audienceRating": 0,
+      "popularity": 727,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
+      "id": "mal-40242",
+      "ids": {
+        "mal": 40242,
+        "anilist": 110900,
+        "shikimori": 40242
+      },
+      "title": "Идентификатор",
+      "originalTitle": "Idomo",
+      "alt": "Idomo イドも",
+      "description": "История начинается в таинственном месте в будущем, где \"встречаются мальчики и девочки\".",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Idomo",
+          "The story starts in a mysterious place in the future where \"boys and girls meet\"."
+        ],
+        "ja": [
+          "イドも",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Приключения",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/40242/93c4360b53e0a1fe620c61f90a9c7901.jpeg",
       "audienceRating": 0,
       "popularity": 727,
       "status": "announced",
@@ -33084,55 +33084,6 @@
       "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/217630-qGO5nwWiPwpL.jpg"
     },
     {
-      "id": "mal-61613",
-      "ids": {
-        "mal": 61613,
-        "anilist": 214977,
-        "shikimori": 61613
-      },
-      "title": "У меня есть меч",
-      "originalTitle": "Wo You Yi Jian",
-      "alt": "Wo You Yi Jian 我有一剑",
-      "description": "A fallen prince unexpectedly obtains an ancient divine sword, fights his way through the three realms, and ultimately rises to godhood!\n\n\n\n(Source: iQIYI, translated)",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Wo You Yi Jian",
-          "A fallen prince unexpectedly obtains an ancient divine sword, fights his way through the three realms, and ultimately rises to godhood!\n\n\n\n(Source: iQIYI, translated)"
-        ],
-        "ja": [
-          "我有一剑",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "исторический",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/61613/d8fa07db2983db9f02b946dbdb69f1cd.jpeg",
-      "audienceRating": 0,
-      "popularity": 57,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
-    },
-    {
       "id": "mal-65523",
       "ids": {
         "mal": 65523,
@@ -33171,6 +33122,55 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65523/f1c10ec73ef886d2340034e5e7a001ec.jpeg",
+      "audienceRating": 0,
+      "popularity": 57,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
+      "id": "mal-61613",
+      "ids": {
+        "mal": 61613,
+        "anilist": 214977,
+        "shikimori": 61613
+      },
+      "title": "У меня есть меч",
+      "originalTitle": "Wo You Yi Jian",
+      "alt": "Wo You Yi Jian 我有一剑",
+      "description": "A fallen prince unexpectedly obtains an ancient divine sword, fights his way through the three realms, and ultimately rises to godhood!\n\n\n\n(Source: iQIYI, translated)",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Wo You Yi Jian",
+          "A fallen prince unexpectedly obtains an ancient divine sword, fights his way through the three realms, and ultimately rises to godhood!\n\n\n\n(Source: iQIYI, translated)"
+        ],
+        "ja": [
+          "我有一剑",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "исторический",
+        "боевые искусства"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/61613/d8fa07db2983db9f02b946dbdb69f1cd.jpeg",
       "audienceRating": 0,
       "popularity": 57,
       "status": "announced",
@@ -34797,6 +34797,52 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65927",
+      "ids": {
+        "mal": 65927,
+        "anilist": 221606,
+        "shikimori": 65927
+      },
+      "title": "Свадьба светлячков 2",
+      "originalTitle": "Hotaru no Yomeiri 2nd Season",
+      "alt": "Hotaru no Yomeiri 2nd Season ホタルの嫁入り 第2期",
+      "description": "The second season of Hotaru no Yomeiri.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Hotaru no Yomeiri 2nd Season",
+          "The second season of Hotaru no Yomeiri."
+        ],
+        "ja": [
+          "ホタルの嫁入り 第2期",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Романтика",
+        "исторический"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65927/07698a1391f947d883a468d9d634860d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-65078",
       "ids": {
         "mal": 65078,
@@ -35855,6 +35901,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65841",
+      "ids": {
+        "mal": 65841,
+        "shikimori": 65841
+      },
+      "title": "Gattai-shin Series 2",
+      "originalTitle": "Gattai-shin Series 2",
+      "alt": "Gattai-shin Series 2",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Gattai-shin Series 2",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "меха"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65841/1923e514d8284535b62f179b894183ce.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-64450",
       "ids": {
         "mal": 64450,
@@ -35888,45 +35973,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64450/c64e3f891625f8eddec55a4aade3a465.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65841",
-      "ids": {
-        "mal": 65841,
-        "shikimori": 65841
-      },
-      "title": "Gattai-shin Series 2",
-      "originalTitle": "Gattai-shin Series 2",
-      "alt": "Gattai-shin Series 2",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Gattai-shin Series 2",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "меха"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65841/1923e514d8284535b62f179b894183ce.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36930,6 +36976,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65246",
+      "ids": {
+        "mal": 65246,
+        "shikimori": 65246
+      },
+      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
+      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 2,
+        "day": 19
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Фантастика",
+        "гонки"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-63994",
       "ids": {
         "mal": 63994,
@@ -36970,36 +37056,38 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65246",
+      "id": "mal-62736",
       "ids": {
-        "mal": 65246,
-        "shikimori": 65246
+        "mal": 62736,
+        "shikimori": 62736
       },
-      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
-      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "title": "Звёздный путь",
+      "originalTitle": "Xing Lu",
+      "alt": "Xing Lu",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          "Xing Lu",
           ""
         ]
       },
-      "year": 2027,
+      "year": 2026,
       "airedAt": null,
       "releaseDate": {
-        "year": 2027,
-        "month": 2,
-        "day": 19
+        "year": 2026,
+        "month": null,
+        "day": null
       },
       "season": null,
-      "type": "MOVIE",
+      "type": "ONA",
       "genres": [
+        "Экшен",
+        "Приключения",
         "Фантастика",
-        "гонки"
+        "боевые искусства"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/62736/889524ae6360e5239be526fc5d4dc261.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37044,48 +37132,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62952/850ba863bd33f1af845387937ec5a05d.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-62736",
-      "ids": {
-        "mal": 62736,
-        "shikimori": 62736
-      },
-      "title": "Звёздный путь",
-      "originalTitle": "Xing Lu",
-      "alt": "Xing Lu",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Xing Lu",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фантастика",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62736/889524ae6360e5239be526fc5d4dc261.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38364,6 +38410,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65818",
+      "ids": {
+        "mal": 65818,
+        "shikimori": 65818
+      },
+      "title": "Gumihodyeon: Yeonui Sijag",
+      "originalTitle": "Gumihodyeon: Yeonui Sijag",
+      "alt": "Gumihodyeon: Yeonui Sijag",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Gumihodyeon: Yeonui Sijag",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 28
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Романтика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65818/5d2fd10eb3694f939413164b585c8403.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-65817",
       "ids": {
         "mal": 65817,
@@ -38396,46 +38482,6 @@
         "видеоигры"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65817/c24d7820b51245d29985fef81d75e7a3.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65818",
-      "ids": {
-        "mal": 65818,
-        "shikimori": 65818
-      },
-      "title": "Gumihodyeon: Yeonui Sijag",
-      "originalTitle": "Gumihodyeon: Yeonui Sijag",
-      "alt": "Gumihodyeon: Yeonui Sijag",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Gumihodyeon: Yeonui Sijag",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фэнтези",
-        "Романтика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65818/5d2fd10eb3694f939413164b585c8403.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38483,52 +38529,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65927",
-      "ids": {
-        "mal": 65927,
-        "anilist": 221606,
-        "shikimori": 65927
-      },
-      "title": "Свадьба светлячков 2",
-      "originalTitle": "Hotaru no Yomeiri 2nd Season",
-      "alt": "Hotaru no Yomeiri 2nd Season ホタルの嫁入り 第2期",
-      "description": "The second season of Hotaru no Yomeiri.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Hotaru no Yomeiri 2nd Season",
-          "The second season of Hotaru no Yomeiri."
-        ],
-        "ja": [
-          "ホタルの嫁入り 第2期",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Романтика",
-        "исторический"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65927/07698a1391f947d883a468d9d634860d.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
     }
   ],
   "aliases": {
