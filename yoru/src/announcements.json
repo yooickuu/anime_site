@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:42:09.104Z",
+  "updatedAt": "2026-12-26T22:17:16.024Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -387,7 +387,7 @@
         "mal": 65517,
         "shikimori": 65517
       },
-      "title": "Великий правитель (2023) 3",
+      "title": "Великий правитель: Третий год",
       "originalTitle": "Da Zhuzai: Nian Fan 3",
       "alt": "Da Zhuzai: Nian Fan 3",
       "description": "",
@@ -415,7 +415,7 @@
         "исторический",
         "боевые искусства"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65517/dbbf13998500f29f0e829d6871fb6a5d.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65517/9a10da0182db4b848798949404451293.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "airing",
@@ -12087,7 +12087,7 @@
         "Романтика",
         "Повседневность"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214215-1CCqgO8bk0ne.jpg",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214215-HMgkEp5VxQwX.jpg",
       "banner": null,
       "audienceRating": 0,
       "popularity": 2621,
@@ -13247,7 +13247,7 @@
         "month": 4,
         "day": null
       },
-      "season": null,
+      "season": "SPRING",
       "type": "TV",
       "genres": [
         "Драма",
@@ -22784,7 +22784,7 @@
         "anilist": 221491,
         "shikimori": 65843
       },
-      "title": "Korette Proseka?",
+      "title": "Это что, Проект «Мир»?",
       "originalTitle": "Korette Proseka?",
       "alt": "Korette Proseka? これってぷろせか？",
       "description": "",
@@ -34843,6 +34843,53 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65959",
+      "ids": {
+        "mal": 65959,
+        "anilist": 221654,
+        "shikimori": 65959
+      },
+      "title": "Чёрный клевер: Финал",
+      "originalTitle": "Black Clover Final Season",
+      "alt": "Black Clover Final Season ブラッククローバー Final Season",
+      "description": "The final season of Black Clover.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Black Clover Final Season",
+          "The final season of Black Clover."
+        ],
+        "ja": [
+          "ブラッククローバー Final Season",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Сёнен",
+        "Экшен",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65959/fda98042e0554529ba0a122592cd532f.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-65078",
       "ids": {
         "mal": 65078,
@@ -35334,6 +35381,54 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65958",
+      "ids": {
+        "mal": 65958,
+        "anilist": 221653,
+        "shikimori": 65958
+      },
+      "title": "Переродившаяся великая святая скрывает, что она святая 2",
+      "originalTitle": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season",
+      "alt": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season 転生した大聖女は、聖女であることをひた隠す 第2期",
+      "description": "The second season of Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season",
+          "The second season of Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu."
+        ],
+        "ja": [
+          "転生した大聖女は、聖女であることをひた隠す 第2期",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "реинкарнация"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65958/bf25d03a5f4a4ab2bfaddb0ecee8dbad.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-60917",
       "ids": {
         "mal": 60917,
@@ -35626,45 +35721,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-61073",
-      "ids": {
-        "mal": 61073,
-        "shikimori": 61073
-      },
-      "title": "Мечта певицы",
-      "originalTitle": "Utahime Dream",
-      "alt": "Utahime Dream",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Utahime Dream",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Музыка"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/61073/14a90755121c97e8a52be2072b5c1a12.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65332",
       "ids": {
         "mal": 65332,
@@ -35694,6 +35750,45 @@
         "взрослые персонажи"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65332/80f38d0ded4762b77e50cb85aa584675.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-61073",
+      "ids": {
+        "mal": 61073,
+        "shikimori": 61073
+      },
+      "title": "Мечта певицы",
+      "originalTitle": "Utahime Dream",
+      "alt": "Utahime Dream",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Utahime Dream",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Музыка"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/61073/14a90755121c97e8a52be2072b5c1a12.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36858,6 +36953,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65246",
+      "ids": {
+        "mal": 65246,
+        "shikimori": 65246
+      },
+      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
+      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 2,
+        "day": 19
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Фантастика",
+        "гонки"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-61659",
       "ids": {
         "mal": 61659,
@@ -36982,19 +37117,19 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65246",
+      "id": "mal-65803",
       "ids": {
-        "mal": 65246,
-        "shikimori": 65246
+        "mal": 65803,
+        "shikimori": 65803
       },
-      "title": "Кибер-Формула ГПИкс нового времени: Снова, как прежде. Фильм",
-      "originalTitle": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
-      "alt": "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+      "title": "Pui Pui Molcar: Special Cake wa Doko?",
+      "originalTitle": "Pui Pui Molcar: Special Cake wa Doko?",
+      "alt": "Pui Pui Molcar: Special Cake wa Doko?",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Future GPX Cyber Formula: Early Days Renewal Movie Edition",
+          "Pui Pui Molcar: Special Cake wa Doko?",
           ""
         ]
       },
@@ -37002,16 +37137,15 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": 2,
-        "day": 19
+        "month": 1,
+        "day": 10
       },
       "season": null,
-      "type": "MOVIE",
+      "type": "SPECIAL",
       "genres": [
-        "Фантастика",
-        "гонки"
+        "Комедия"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65803/5699dadf93a34368a4fe6862f6945f7a.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37062,48 +37196,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62736",
-      "ids": {
-        "mal": 62736,
-        "shikimori": 62736
-      },
-      "title": "Звёздный путь",
-      "originalTitle": "Xing Lu",
-      "alt": "Xing Lu",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Xing Lu",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фантастика",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62736/889524ae6360e5239be526fc5d4dc261.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-62952",
       "ids": {
         "mal": 62952,
@@ -37138,6 +37230,48 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62952/850ba863bd33f1af845387937ec5a05d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62736",
+      "ids": {
+        "mal": 62736,
+        "shikimori": 62736
+      },
+      "title": "Звёздный путь",
+      "originalTitle": "Xing Lu",
+      "alt": "Xing Lu",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Xing Lu",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фантастика",
+        "боевые искусства"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62736/889524ae6360e5239be526fc5d4dc261.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38297,45 +38431,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65803",
-      "ids": {
-        "mal": 65803,
-        "shikimori": 65803
-      },
-      "title": "Pui Pui Molcar: Special Cake wa Doko?",
-      "originalTitle": "Pui Pui Molcar: Special Cake wa Doko?",
-      "alt": "Pui Pui Molcar: Special Cake wa Doko?",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Pui Pui Molcar: Special Cake wa Doko?",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "season": null,
-      "type": "SPECIAL",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65803/5699dadf93a34368a4fe6862f6945f7a.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65526",
       "ids": {
         "mal": 65526,
@@ -38460,7 +38555,7 @@
         "mal": 65818,
         "shikimori": 65818
       },
-      "title": "Gumihodyeon: Yeonui Sijag",
+      "title": "История девятихвостого лиса: Начало судьбы",
       "originalTitle": "Gumihodyeon: Yeonui Sijag",
       "alt": "Gumihodyeon: Yeonui Sijag",
       "description": "",
@@ -38542,7 +38637,7 @@
         "mal": 65845,
         "shikimori": 65845
       },
-      "title": "Shinigami-san wa Yomei Hantoshi",
+      "title": "Синигами осталось жить полгода",
       "originalTitle": "Shinigami-san wa Yomei Hantoshi",
       "alt": "Shinigami-san wa Yomei Hantoshi",
       "description": "",
@@ -38741,8 +38836,53 @@
         "Фантастика",
         "Повседневность"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221651-dpADU2z9gcs3.jpg",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221651-OutGynd8mPMh.png",
       "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/221651-JgUlqcy07qtw.jpg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "anilist-221661",
+      "ids": {
+        "mal": null,
+        "anilist": 221661
+      },
+      "title": "Shiritsu Para no Maru Koukou no Nichijou",
+      "originalTitle": "Shiritsu Para no Maru Koukou no Nichijou",
+      "alt": "私立パラの丸高校",
+      "description": "",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "Shiritsu Para no Maru Koukou no Nichijou",
+          ""
+        ],
+        "ja": [
+          "私立パラの丸高校",
+          ""
+        ]
+      },
+      "year": 2027,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TVSHORT",
+      "genres": [
+        "Комедия",
+        "Повседневность",
+        "Сверхъестественное"
+      ],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221661-gxKdJMCZOsEs.png",
+      "banner": null,
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
