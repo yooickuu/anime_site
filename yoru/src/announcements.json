@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:17:16.024Z",
+  "updatedAt": "2026-12-27T06:15:10.494Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -34759,6 +34759,53 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65959",
+      "ids": {
+        "mal": 65959,
+        "anilist": 221654,
+        "shikimori": 65959
+      },
+      "title": "Чёрный клевер: Финал",
+      "originalTitle": "Black Clover Final Season",
+      "alt": "Black Clover Final Season ブラッククローバー Final Season",
+      "description": "The final season of Black Clover.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Black Clover Final Season",
+          "The final season of Black Clover."
+        ],
+        "ja": [
+          "ブラッククローバー Final Season",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Сёнен",
+        "Экшен",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65959/fda98042e0554529ba0a122592cd532f.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-63121",
       "ids": {
         "mal": 63121,
@@ -34841,53 +34888,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65959",
-      "ids": {
-        "mal": 65959,
-        "anilist": 221654,
-        "shikimori": 65959
-      },
-      "title": "Чёрный клевер: Финал",
-      "originalTitle": "Black Clover Final Season",
-      "alt": "Black Clover Final Season ブラッククローバー Final Season",
-      "description": "The final season of Black Clover.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Black Clover Final Season",
-          "The final season of Black Clover."
-        ],
-        "ja": [
-          "ブラッククローバー Final Season",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Сёнен",
-        "Экшен",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65959/fda98042e0554529ba0a122592cd532f.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
     },
     {
       "id": "mal-65078",
@@ -35057,6 +35057,54 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65958",
+      "ids": {
+        "mal": 65958,
+        "anilist": 221653,
+        "shikimori": 65958
+      },
+      "title": "Переродившаяся великая святая скрывает, что она святая 2",
+      "originalTitle": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season",
+      "alt": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season 転生した大聖女は、聖女であることをひた隠す 第2期",
+      "description": "The second season of Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season",
+          "The second season of Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu."
+        ],
+        "ja": [
+          "転生した大聖女は、聖女であることをひた隠す 第2期",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "реинкарнация"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65958/bf25d03a5f4a4ab2bfaddb0ecee8dbad.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-53646",
@@ -35379,54 +35427,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65958",
-      "ids": {
-        "mal": 65958,
-        "anilist": 221653,
-        "shikimori": 65958
-      },
-      "title": "Переродившаяся великая святая скрывает, что она святая 2",
-      "originalTitle": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season",
-      "alt": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season 転生した大聖女は、聖女であることをひた隠す 第2期",
-      "description": "The second season of Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu 2nd Season",
-          "The second season of Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu."
-        ],
-        "ja": [
-          "転生した大聖女は、聖女であることをひた隠す 第2期",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "реинкарнация"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65958/bf25d03a5f4a4ab2bfaddb0ecee8dbad.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
     },
     {
       "id": "mal-60917",
@@ -36659,6 +36659,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65803",
+      "ids": {
+        "mal": 65803,
+        "shikimori": 65803
+      },
+      "title": "Pui Pui Molcar: Special Cake wa Doko?",
+      "originalTitle": "Pui Pui Molcar: Special Cake wa Doko?",
+      "alt": "Pui Pui Molcar: Special Cake wa Doko?",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Pui Pui Molcar: Special Cake wa Doko?",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "season": null,
+      "type": "SPECIAL",
+      "genres": [
+        "Комедия"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65803/5699dadf93a34368a4fe6862f6945f7a.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-64799",
       "ids": {
         "mal": 64799,
@@ -37107,45 +37146,6 @@
         "психологическое"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63992/db7716e42f33838910464a4ac7eba414.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65803",
-      "ids": {
-        "mal": 65803,
-        "shikimori": 65803
-      },
-      "title": "Pui Pui Molcar: Special Cake wa Doko?",
-      "originalTitle": "Pui Pui Molcar: Special Cake wa Doko?",
-      "alt": "Pui Pui Molcar: Special Cake wa Doko?",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Pui Pui Molcar: Special Cake wa Doko?",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "season": null,
-      "type": "SPECIAL",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65803/5699dadf93a34368a4fe6862f6945f7a.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
