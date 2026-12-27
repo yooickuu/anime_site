@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:52:29.476Z",
+  "updatedAt": "2026-12-27T22:39:06.507Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.3,
+      "audienceRating": 7.31,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -379,6 +379,46 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": true,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65818",
+      "ids": {
+        "mal": 65818,
+        "shikimori": 65818
+      },
+      "title": "История девятихвостого лиса: Начало судьбы",
+      "originalTitle": "Gumihodyeon: Yeonui Sijag",
+      "alt": "Gumihodyeon: Yeonui Sijag",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Gumihodyeon: Yeonui Sijag",
+          ""
+        ]
+      },
+      "year": 2026,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2026,
+        "month": 12,
+        "day": 28
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Романтика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65818/5d2fd10eb3694f939413164b585c8403.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "finished",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
@@ -3938,7 +3978,7 @@
       "translations": {
         "en": [
           "Guimi Zhi Zhu: Wu Mian Ren Pian",
-          "Klein Moretti returns against more plots between the warring Churches.\n\n\n\n(Source: Crunchyroll)"
+          "After his resurrection, Klein, now known as Sherlock Moriarty, becomes a private detective. While taking on cases, he inadvertently provokes a spy organization. With the help of his bodyguard Sharron, as well as the assistance of Audrey and others, he faces many enemies, including the powerful Ambassador of Intis. \n\n\n\nIn a later case, Klein unexpectedly discovers ruins from the Tudor dynasty. While continuing his detective work, Klein searches for clues to his advancement while also pursuing his enemies, Lanevus and Ince Zangwill. \n\n\n\n(Source: Tencent, translated, edited)"
         ],
         "ja": [
           "诡秘之主 无面人篇​",
@@ -22177,7 +22217,7 @@
         "month": 4,
         "day": null
       },
-      "season": null,
+      "season": "SPRING",
       "type": "TV",
       "genres": [
         "сэйнэн",
@@ -22244,16 +22284,17 @@
       "banner": null
     },
     {
-      "id": "anilist-221678",
+      "id": "mal-65973",
       "ids": {
-        "mal": null,
-        "anilist": 221678
+        "mal": 65973,
+        "anilist": 221678,
+        "shikimori": 65973
       },
-      "title": "Ao no Hako Season 3",
+      "title": "Голубая шкатулка 3",
       "originalTitle": "Ao no Hako Season 3",
-      "alt": "アオのハコ Season 3",
+      "alt": "Ao no Hako Season 3 アオのハコ Season 3",
       "description": "The third season of Ao no Hako.",
-      "descriptionLanguage": "en",
+      "descriptionLanguage": "ru",
       "translations": {
         "en": [
           "Ao no Hako Season 3",
@@ -22265,6 +22306,7 @@
         ]
       },
       "year": null,
+      "airedAt": null,
       "releaseDate": {
         "year": null,
         "month": null,
@@ -22273,12 +22315,13 @@
       "season": null,
       "type": "TV",
       "genres": [
+        "Сёнен",
         "Романтика",
-        "Повседневность",
-        "Спорт"
+        "Спорт",
+        "Школа",
+        "командный спорт"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221678-E2yk4agloJud.jpg",
-      "banner": null,
+      "image": "https://shikimori.io/uploads/poster/animes/65973/179084202367472abc620eaeee18bfaf.jpeg",
       "audienceRating": 0,
       "popularity": 418,
       "status": "announced",
@@ -22286,7 +22329,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "anilist-136205",
@@ -23190,6 +23234,51 @@
       "banner": null
     },
     {
+      "id": "mal-65803",
+      "ids": {
+        "mal": 65803,
+        "anilist": 214973,
+        "shikimori": 65803
+      },
+      "title": "Pui Pui Molcar: Special Cake wa Doko?",
+      "originalTitle": "Pui Pui Molcar: Special Cake wa Doko?",
+      "alt": "Pui Pui Molcar: Special Cake wa Doko? PUI PUI モルカー SPECIAL スペシャルケーキはどこ？",
+      "description": "A special episode of PUI PUI Molcar to celebrate the 5th anniversary of the series.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Pui Pui Molcar: Special Cake wa Doko?",
+          "A special episode of PUI PUI Molcar to celebrate the 5th anniversary of the series."
+        ],
+        "ja": [
+          "PUI PUI モルカー SPECIAL スペシャルケーキはどこ？",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "season": "WINTER",
+      "type": "SPECIAL",
+      "genres": [
+        "Комедия"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65803/5699dadf93a34368a4fe6862f6945f7a.jpeg",
+      "audienceRating": 0,
+      "popularity": 325,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-60578",
       "ids": {
         "mal": 60578,
@@ -23269,49 +23358,6 @@
         "Комедия"
       ],
       "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204357-XGIg3PtEqCAR.jpg",
-      "banner": null,
-      "audienceRating": 0,
-      "popularity": 325,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "anilist-214973",
-      "ids": {
-        "mal": null,
-        "anilist": 214973
-      },
-      "title": "PUI PUI Molcar SPECIAL: Special Cake wa Doko?",
-      "originalTitle": "PUI PUI Molcar SPECIAL: Special Cake wa Doko?",
-      "alt": "PUI PUI モルカー SPECIAL スペシャルケーキはどこ？",
-      "description": "A special episode of PUI PUI Molcar to celebrate the 5th anniversary of the series.",
-      "descriptionLanguage": "en",
-      "translations": {
-        "en": [
-          "PUI PUI Molcar SPECIAL: Special Cake wa Doko?",
-          "A special episode of PUI PUI Molcar to celebrate the 5th anniversary of the series."
-        ],
-        "ja": [
-          "PUI PUI モルカー SPECIAL スペシャルケーキはどこ？",
-          ""
-        ]
-      },
-      "year": 2027,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "season": "WINTER",
-      "type": "SPECIAL",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214973-KBWQ0gFtXs3I.png",
       "banner": null,
       "audienceRating": 0,
       "popularity": 325,
@@ -34981,47 +35027,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-63121",
-      "ids": {
-        "mal": 63121,
-        "shikimori": 63121
-      },
-      "title": "Звезда, что ярче солнца 2",
-      "originalTitle": "Taiyou yori mo Mabushii Hoshi 2nd Season",
-      "alt": "Taiyou yori mo Mabushii Hoshi 2nd Season",
-      "description": "Второй сезон «Taiyou yori mo Mabushii Hoshi».",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Taiyou yori mo Mabushii Hoshi 2nd Season",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "седзе",
-        "Романтика",
-        "Школа"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/63121/07625a4e7190df7f3a8d4b6179234fcb.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-63998",
       "ids": {
         "mal": 63998,
@@ -35055,6 +35060,47 @@
         "реинкарнация"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63998/812a63d7dec89bd0e4ce54af00f4c334.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-63121",
+      "ids": {
+        "mal": 63121,
+        "shikimori": 63121
+      },
+      "title": "Звезда, что ярче солнца 2",
+      "originalTitle": "Taiyou yori mo Mabushii Hoshi 2nd Season",
+      "alt": "Taiyou yori mo Mabushii Hoshi 2nd Season",
+      "description": "Второй сезон «Taiyou yori mo Mabushii Hoshi».",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Taiyou yori mo Mabushii Hoshi 2nd Season",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "седзе",
+        "Романтика",
+        "Школа"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/63121/07625a4e7190df7f3a8d4b6179234fcb.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35671,49 +35717,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-64458",
-      "ids": {
-        "mal": 64458,
-        "shikimori": 64458
-      },
-      "title": "Пожиратель звёзд: Нашествие космических чудовищ",
-      "originalTitle": "Tunshi Xingkong Movie: Jie Shou Weiji",
-      "alt": "Tunshi Xingkong Movie: Jie Shou Weiji",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Tunshi Xingkong Movie: Jie Shou Weiji",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "Фантастика",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64458/65d3c692fc0b97269c428fceef721e67.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-64387",
       "ids": {
         "mal": 64387,
@@ -35747,6 +35750,49 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64387/27ce9c3206e06fd182420de76a3baf81.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-64458",
+      "ids": {
+        "mal": 64458,
+        "shikimori": 64458
+      },
+      "title": "Пожиратель звёзд: Нашествие космических чудовищ",
+      "originalTitle": "Tunshi Xingkong Movie: Jie Shou Weiji",
+      "alt": "Tunshi Xingkong Movie: Jie Shou Weiji",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Tunshi Xingkong Movie: Jie Shou Weiji",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "Фантастика",
+        "боевые искусства"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64458/65d3c692fc0b97269c428fceef721e67.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36658,45 +36704,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65803",
-      "ids": {
-        "mal": 65803,
-        "shikimori": 65803
-      },
-      "title": "Pui Pui Molcar: Special Cake wa Doko?",
-      "originalTitle": "Pui Pui Molcar: Special Cake wa Doko?",
-      "alt": "Pui Pui Molcar: Special Cake wa Doko?",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Pui Pui Molcar: Special Cake wa Doko?",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "season": null,
-      "type": "SPECIAL",
-      "genres": [
-        "Комедия"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65803/5699dadf93a34368a4fe6862f6945f7a.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-61651",
       "ids": {
         "mal": 61651,
@@ -37362,6 +37369,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-64744",
+      "ids": {
+        "mal": 64744,
+        "shikimori": 64744
+      },
+      "title": "Дзёсэмару",
+      "originalTitle": "Josemaru",
+      "alt": "Josemaru",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Josemaru",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Повседневность",
+        "антропоморфизм"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62709",
       "ids": {
         "mal": 62709,
@@ -37393,46 +37440,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62709/8b0585aed6430600efd0a01d71b44320.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-64744",
-      "ids": {
-        "mal": 64744,
-        "shikimori": 64744
-      },
-      "title": "Дзёсэмару",
-      "originalTitle": "Josemaru",
-      "alt": "Josemaru",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Josemaru",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Повседневность",
-        "антропоморфизм"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38099,6 +38106,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65223",
+      "ids": {
+        "mal": 65223,
+        "shikimori": 65223
+      },
+      "title": "Haru to Gen: 70-sai, Hajimete no Kosodate",
+      "originalTitle": "Haru to Gen: 70-sai, Hajimete no Kosodate",
+      "alt": "Haru to Gen: 70-sai, Hajimete no Kosodate",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Haru to Gen: 70-sai, Hajimete no Kosodate",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Повседневность",
+        "забота о детях"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65223/da9f907d85ff1f2ecf4286f6c1a23bd7.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62796",
       "ids": {
         "mal": 62796,
@@ -38173,46 +38220,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63996/b68b97d29a06179f405c07394b162135.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65223",
-      "ids": {
-        "mal": 65223,
-        "shikimori": 65223
-      },
-      "title": "Haru to Gen: 70-sai, Hajimete no Kosodate",
-      "originalTitle": "Haru to Gen: 70-sai, Hajimete no Kosodate",
-      "alt": "Haru to Gen: 70-sai, Hajimete no Kosodate",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Haru to Gen: 70-sai, Hajimete no Kosodate",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 4
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Повседневность",
-        "забота о детях"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65223/da9f907d85ff1f2ecf4286f6c1a23bd7.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38590,6 +38597,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65852",
+      "ids": {
+        "mal": 65852,
+        "shikimori": 65852
+      },
+      "title": "Naui Gwiyeoun Goesugun",
+      "originalTitle": "Naui Gwiyeoun Goesugun",
+      "alt": "Naui Gwiyeoun Goesugun",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Naui Gwiyeoun Goesugun",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Романтика",
+        "Школа"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-65530",
       "ids": {
         "mal": 65530,
@@ -38630,36 +38678,35 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65818",
+      "id": "mal-65845",
       "ids": {
-        "mal": 65818,
-        "shikimori": 65818
+        "mal": 65845,
+        "shikimori": 65845
       },
-      "title": "История девятихвостого лиса: Начало судьбы",
-      "originalTitle": "Gumihodyeon: Yeonui Sijag",
-      "alt": "Gumihodyeon: Yeonui Sijag",
+      "title": "Синигами осталось жить полгода",
+      "originalTitle": "Shinigami-san wa Yomei Hantoshi",
+      "alt": "Shinigami-san wa Yomei Hantoshi",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Gumihodyeon: Yeonui Sijag",
+          "Shinigami-san wa Yomei Hantoshi",
           ""
         ]
       },
-      "year": 2026,
+      "year": 2027,
       "airedAt": null,
       "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 28
+        "year": 2027,
+        "month": 4,
+        "day": null
       },
       "season": null,
-      "type": "ONA",
+      "type": "TV",
       "genres": [
-        "Фэнтези",
-        "Романтика"
+        "Сверхъестественное"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65818/5d2fd10eb3694f939413164b585c8403.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65845/32a2eb0981274a5ca84870a6302a7e33.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38712,45 +38759,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65845",
-      "ids": {
-        "mal": 65845,
-        "shikimori": 65845
-      },
-      "title": "Синигами осталось жить полгода",
-      "originalTitle": "Shinigami-san wa Yomei Hantoshi",
-      "alt": "Shinigami-san wa Yomei Hantoshi",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Shinigami-san wa Yomei Hantoshi",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 4,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Сверхъестественное"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65845/32a2eb0981274a5ca84870a6302a7e33.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65945",
       "ids": {
         "mal": 65945,
@@ -38785,90 +38793,6 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65945/b6e164a24875429e8076d5a4fad1bf2a.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65852",
-      "ids": {
-        "mal": 65852,
-        "shikimori": 65852
-      },
-      "title": "Naui Gwiyeoun Goesugun",
-      "originalTitle": "Naui Gwiyeoun Goesugun",
-      "alt": "Naui Gwiyeoun Goesugun",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Naui Gwiyeoun Goesugun",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 5
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фэнтези",
-        "Романтика",
-        "Школа"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65973",
-      "ids": {
-        "mal": 65973,
-        "shikimori": 65973
-      },
-      "title": "Голубая шкатулка 3",
-      "originalTitle": "Ao no Hako Season 3",
-      "alt": "Ao no Hako Season 3",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Ao no Hako Season 3",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Сёнен",
-        "Романтика",
-        "Спорт",
-        "Школа",
-        "командный спорт"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65973/179084202367472abc620eaeee18bfaf.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38956,6 +38880,8 @@
     "anilist-221491": "mal-65843",
     "mal-61563": "mal-61563",
     "mal-65517": "mal-65517",
-    "mal-65323": "mal-65323"
+    "mal-65323": "mal-65323",
+    "anilist-221678": "mal-65973",
+    "anilist-214973": "mal-65803"
   }
 }
