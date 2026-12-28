@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:39:06.507Z",
+  "updatedAt": "2026-12-28T07:10:59.479Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -248,7 +248,7 @@
         "медицина"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62844/e52c70b865afc00e6e3e4524a5be2795.jpeg",
-      "audienceRating": 7.61,
+      "audienceRating": 7.67,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -3455,7 +3455,7 @@
       "title": "Хираясуми",
       "originalTitle": "Hirayasumi",
       "alt": "Hirayasumi Hirayasumi ひらやすみ",
-      "description": "29-летний Хирото Икута живёт в районе Асагая, целыми днями работая на подработке и болтая с соседями. Больше всего ему нравится навещать Ханаэ Вада Ваду — ворчливую, но добрую пожилую женщину, которую Хирото называет просто «Бабуля». Однако время, проведённое с Бабулей, обрывается слишком рано — она умирает от сердечного приступа. К удивлению Хирото, ему достаётся в наследство её дом, ведь у Ханаэ никогда не было ни мужа, ни детей.Спустя три месяца 18-летняя Нацуми Кобаяси переезжает из родного города, чтобы поступить в художественную школу. Оставшись без крыши над головой, она поселяется у своего двоюродного брата Хирото, с которым не виделась много лет. Несмотря на полную противоположность характеров, эти двое начинают жить под одной крышей, пытаясь справиться с, казалось бы, самой обычной повседневной жизнью.",
+      "description": "К своим двадцати девяти годам Хирото Икута так и не обзавёлся постоянной работой, не встретил возлюбленную и не определился с планами на будущее, однако ни одно из этих обстоятельств его не беспокоит. Он подрабатывает и дважды в неделю навещает свою пожилую знакомую Ханаэ Ваду, с которой его связывает дружба, завязавшаяся благодаря случайной встрече. После смерти женщины ему достаётся в наследство её небольшой дом, где вместе с ним поселяется его восемнадцатилетняя двоюродная сестра Нацуми Кобаяси, приехавшая в Токио ради учёбы в художественном вузе. В отличие от своего родственника, привыкшего жить сегодняшним днём, девушка всерьёз задумывается о будущем, мечтает стать мангакой и переживает из-за трудностей, с которыми сталкивается на новом месте. Постепенно привыкая жить под одной крышей, Хирото и Нацуми делят друг с другом повседневные заботы, а их дом становится местом, где их близкие могут ненадолго отвлечься от тревог и порадоваться простым житейским мелочам.",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
@@ -36085,6 +36085,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65841",
+      "ids": {
+        "mal": 65841,
+        "shikimori": 65841
+      },
+      "title": "Gattai-shin Series 2",
+      "originalTitle": "Gattai-shin Series 2",
+      "alt": "Gattai-shin Series 2",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Gattai-shin Series 2",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "меха"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65841/1923e514d8284535b62f179b894183ce.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-64456",
       "ids": {
         "mal": 64456,
@@ -36118,45 +36157,6 @@
         "Сверхъестественное"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64456/0bbd351f1af766054f37bec1a7491b9b.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65841",
-      "ids": {
-        "mal": 65841,
-        "shikimori": 65841
-      },
-      "title": "Gattai-shin Series 2",
-      "originalTitle": "Gattai-shin Series 2",
-      "alt": "Gattai-shin Series 2",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Gattai-shin Series 2",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "меха"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65841/1923e514d8284535b62f179b894183ce.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37119,6 +37119,48 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-63992",
+      "ids": {
+        "mal": 63992,
+        "shikimori": 63992
+      },
+      "title": "Глупая игра богов",
+      "originalTitle": "Zhu Shen Yu Xi",
+      "alt": "Zhu Shen Yu Xi",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Zhu Shen Yu Xi",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "психологическое"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/63992/db7716e42f33838910464a4ac7eba414.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-61659",
       "ids": {
         "mal": 61659,
@@ -37201,48 +37243,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-63992",
-      "ids": {
-        "mal": 63992,
-        "shikimori": 63992
-      },
-      "title": "Глупая игра богов",
-      "originalTitle": "Zhu Shen Yu Xi",
-      "alt": "Zhu Shen Yu Xi",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Zhu Shen Yu Xi",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "психологическое"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/63992/db7716e42f33838910464a4ac7eba414.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-63994",
       "ids": {
         "mal": 63994,
@@ -37273,6 +37273,46 @@
         "видеоигры"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/63994/6664b4a6135226f4758a1fa73b8bdac4.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-64744",
+      "ids": {
+        "mal": 64744,
+        "shikimori": 64744
+      },
+      "title": "Дзёсэмару",
+      "originalTitle": "Josemaru",
+      "alt": "Josemaru",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Josemaru",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 10
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Повседневность",
+        "антропоморфизм"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37359,46 +37399,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62736/889524ae6360e5239be526fc5d4dc261.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-64744",
-      "ids": {
-        "mal": 64744,
-        "shikimori": 64744
-      },
-      "title": "Дзёсэмару",
-      "originalTitle": "Josemaru",
-      "alt": "Josemaru",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Josemaru",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 10
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Повседневность",
-        "антропоморфизм"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64744/8424ad73f9ab7d06572c3503715e20fd.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37769,6 +37769,46 @@
         "городское фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62785/4aaec3581e6dadbbb2e7aa450a8eb212.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65989",
+      "ids": {
+        "mal": 65989,
+        "shikimori": 65989
+      },
+      "title": "Совместная жизнь с очаровательной наставницей меча делает меня счастливым каждый день: Мини-аниме",
+      "originalTitle": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+      "alt": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65989/3a5e5b8f9a5b451d84140edb43a76f50.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38353,6 +38393,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65528",
+      "ids": {
+        "mal": 65528,
+        "shikimori": 65528
+      },
+      "title": "Проект капсул: Переворот",
+      "originalTitle": "Jiaonang Jihua: Nizhuan",
+      "alt": "Jiaonang Jihua: Nizhuan",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Jiaonang Jihua: Nizhuan",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Фантастика"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65528/eb04652ea06d44e30afcb5fa980823ff.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-64447",
       "ids": {
         "mal": 64447,
@@ -38398,46 +38478,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65528",
-      "ids": {
-        "mal": 65528,
-        "shikimori": 65528
-      },
-      "title": "Проект капсул: Переворот",
-      "originalTitle": "Jiaonang Jihua: Nizhuan",
-      "alt": "Jiaonang Jihua: Nizhuan",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Jiaonang Jihua: Nizhuan",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фэнтези",
-        "Фантастика"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65528/eb04652ea06d44e30afcb5fa980823ff.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65601",
       "ids": {
         "mal": 65601,
@@ -38469,6 +38509,47 @@
         "исторический"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65601/2aed37287288a2e67bbb356b4f378ac6.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-65852",
+      "ids": {
+        "mal": 65852,
+        "shikimori": 65852
+      },
+      "title": "Naui Gwiyeoun Goesugun",
+      "originalTitle": "Naui Gwiyeoun Goesugun",
+      "alt": "Naui Gwiyeoun Goesugun",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Naui Gwiyeoun Goesugun",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Романтика",
+        "Школа"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38597,19 +38678,19 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65852",
+      "id": "mal-65845",
       "ids": {
-        "mal": 65852,
-        "shikimori": 65852
+        "mal": 65845,
+        "shikimori": 65845
       },
-      "title": "Naui Gwiyeoun Goesugun",
-      "originalTitle": "Naui Gwiyeoun Goesugun",
-      "alt": "Naui Gwiyeoun Goesugun",
+      "title": "Синигами осталось жить полгода",
+      "originalTitle": "Shinigami-san wa Yomei Hantoshi",
+      "alt": "Shinigami-san wa Yomei Hantoshi",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Naui Gwiyeoun Goesugun",
+          "Shinigami-san wa Yomei Hantoshi",
           ""
         ]
       },
@@ -38617,17 +38698,15 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": 1,
-        "day": 5
+        "month": 4,
+        "day": null
       },
       "season": null,
-      "type": "ONA",
+      "type": "TV",
       "genres": [
-        "Фэнтези",
-        "Романтика",
-        "Школа"
+        "Сверхъестественное"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/65845/32a2eb0981274a5ca84870a6302a7e33.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38668,45 +38747,6 @@
         "исэкай"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65530/d54f01d875207e2d1e487d2d0a78eca0.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65845",
-      "ids": {
-        "mal": 65845,
-        "shikimori": 65845
-      },
-      "title": "Синигами осталось жить полгода",
-      "originalTitle": "Shinigami-san wa Yomei Hantoshi",
-      "alt": "Shinigami-san wa Yomei Hantoshi",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Shinigami-san wa Yomei Hantoshi",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 4,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Сверхъестественное"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65845/32a2eb0981274a5ca84870a6302a7e33.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
