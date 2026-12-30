@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:20:42.668Z",
+  "updatedAt": "2026-12-30T07:03:39.648Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -16214,7 +16214,7 @@
         "month": 2,
         "day": null
       },
-      "season": null,
+      "season": "WINTER",
       "type": "ONA",
       "genres": [
         "Экшен",
@@ -17012,52 +17012,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65560",
-      "ids": {
-        "mal": 65560,
-        "anilist": 220311,
-        "shikimori": 65560
-      },
-      "title": "Акула-убийца в другом мире",
-      "originalTitle": "Isekai Kuimetsu no Same",
-      "alt": "Isekai Kuimetsu no Same 異世界喰滅のサメ",
-      "description": "Everyone thought Shiromi Lovecut-Toothrough was the worst summoner in the world. But after she summons Sharkiller, a creature capable of transforming into Hollywood’s most ferocious B-movie sharks, nobody’s laughing now! In fact, they’re running for their lives! With her bloodthirsty buddy chomping at the bit to kill everyone in sight, can Shiromi defeat the Demon King and end his reign of terror? Or maybe the realm would be better off if she didn’t…?\n\n\n\n(Source: Seven Seas Entertainment)",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Isekai Kuimetsu no Same",
-          "Everyone thought Shiromi Lovecut-Toothrough was the worst summoner in the world. But after she summons Sharkiller, a creature capable of transforming into Hollywood’s most ferocious B-movie sharks, nobody’s laughing now! In fact, they’re running for their lives! With her bloodthirsty buddy chomping at the bit to kill everyone in sight, can Shiromi defeat the Demon King and end his reign of terror? Or maybe the realm would be better off if she didn’t…?\n\n\n\n(Source: Seven Seas Entertainment)"
-        ],
-        "ja": [
-          "異世界喰滅のサメ",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65560/a87ecc2f9dbbb6a71c42148ed4bd2c4a.jpeg",
-      "audienceRating": 0,
-      "popularity": 1152,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
-    },
-    {
       "id": "mal-65999",
       "ids": {
         "mal": 65999,
@@ -17093,6 +17047,52 @@
         "меха"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65999/32ac8aebbefc49f39b33596e9c8684ee.jpeg",
+      "audienceRating": 0,
+      "popularity": 1152,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
+      "id": "mal-65560",
+      "ids": {
+        "mal": 65560,
+        "anilist": 220311,
+        "shikimori": 65560
+      },
+      "title": "Акула-убийца в другом мире",
+      "originalTitle": "Isekai Kuimetsu no Same",
+      "alt": "Isekai Kuimetsu no Same 異世界喰滅のサメ",
+      "description": "Everyone thought Shiromi Lovecut-Toothrough was the worst summoner in the world. But after she summons Sharkiller, a creature capable of transforming into Hollywood’s most ferocious B-movie sharks, nobody’s laughing now! In fact, they’re running for their lives! With her bloodthirsty buddy chomping at the bit to kill everyone in sight, can Shiromi defeat the Demon King and end his reign of terror? Or maybe the realm would be better off if she didn’t…?\n\n\n\n(Source: Seven Seas Entertainment)",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Isekai Kuimetsu no Same",
+          "Everyone thought Shiromi Lovecut-Toothrough was the worst summoner in the world. But after she summons Sharkiller, a creature capable of transforming into Hollywood’s most ferocious B-movie sharks, nobody’s laughing now! In fact, they’re running for their lives! With her bloodthirsty buddy chomping at the bit to kill everyone in sight, can Shiromi defeat the Demon King and end his reign of terror? Or maybe the realm would be better off if she didn’t…?\n\n\n\n(Source: Seven Seas Entertainment)"
+        ],
+        "ja": [
+          "異世界喰滅のサメ",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65560/a87ecc2f9dbbb6a71c42148ed4bd2c4a.jpeg",
       "audienceRating": 0,
       "popularity": 1152,
       "status": "announced",
@@ -35206,6 +35206,49 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65957",
+      "ids": {
+        "mal": 65957,
+        "shikimori": 65957
+      },
+      "title": "Супергурманка Кагуя!",
+      "originalTitle": "Chou Kaguya Meshi!",
+      "alt": "Chou Kaguya Meshi!",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Chou Kaguya Meshi!",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "гурман",
+        "Фантастика",
+        "Повседневность",
+        "Сверхъестественное",
+        "мифология"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65957/14b226aba47f4cd8ae74f3a3d3fd9690.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-60349",
       "ids": {
         "mal": 60349,
@@ -35443,49 +35486,6 @@
         "Музыка"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64317/93c98865de4c57216a5e3a4573d465a6.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65957",
-      "ids": {
-        "mal": 65957,
-        "shikimori": 65957
-      },
-      "title": "Супергурманка Кагуя!",
-      "originalTitle": "Chou Kaguya Meshi!",
-      "alt": "Chou Kaguya Meshi!",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Chou Kaguya Meshi!",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "гурман",
-        "Фантастика",
-        "Повседневность",
-        "Сверхъестественное",
-        "мифология"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65957/14b226aba47f4cd8ae74f3a3d3fd9690.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35816,49 +35816,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-64387",
-      "ids": {
-        "mal": 64387,
-        "shikimori": 64387
-      },
-      "title": "Меч грядущего 3",
-      "originalTitle": "Jian Lai 3rd Season",
-      "alt": "Jian Lai 3rd Season",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Jian Lai 3rd Season",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "исторический",
-        "боевые искусства"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/64387/27ce9c3206e06fd182420de76a3baf81.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-64458",
       "ids": {
         "mal": 64458,
@@ -35892,6 +35849,49 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64458/65d3c692fc0b97269c428fceef721e67.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-64387",
+      "ids": {
+        "mal": 64387,
+        "shikimori": 64387
+      },
+      "title": "Меч грядущего 3",
+      "originalTitle": "Jian Lai 3rd Season",
+      "alt": "Jian Lai 3rd Season",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Jian Lai 3rd Season",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "исторический",
+        "боевые искусства"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/64387/27ce9c3206e06fd182420de76a3baf81.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36183,6 +36183,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65989",
+      "ids": {
+        "mal": 65989,
+        "shikimori": 65989
+      },
+      "title": "Совместная жизнь с очаровательной наставницей меча делает меня счастливым каждый день: Мини-аниме",
+      "originalTitle": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+      "alt": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65989/3a5e5b8f9a5b451d84140edb43a76f50.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62274",
       "ids": {
         "mal": 62274,
@@ -36256,46 +36296,6 @@
         "Сверхъестественное"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64456/0bbd351f1af766054f37bec1a7491b9b.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65989",
-      "ids": {
-        "mal": 65989,
-        "shikimori": 65989
-      },
-      "title": "Совместная жизнь с очаровательной наставницей меча делает меня счастливым каждый день: Мини-аниме",
-      "originalTitle": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
-      "alt": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 4
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65989/3a5e5b8f9a5b451d84140edb43a76f50.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36463,6 +36463,49 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64457/713a0c56af3b3dd5d6166903db23850d.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-66010",
+      "ids": {
+        "mal": 66010,
+        "shikimori": 66010
+      },
+      "title": "Псайрен: Спасение Кагэторы",
+      "originalTitle": "Psyren: Kagetora Dakkan-hen",
+      "alt": "Psyren: Kagetora Dakkan-hen",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Psyren: Kagetora Dakkan-hen",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 3,
+        "day": 28
+      },
+      "season": null,
+      "type": "SPECIAL",
+      "genres": [
+        "Экшен",
+        "Сверхъестественное",
+        "Триллер",
+        "игра с высокими ставками",
+        "выживание"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/66010/1c0a8fba5c2c4c2facd92e6616429a51.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37671,6 +37714,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65852",
+      "ids": {
+        "mal": 65852,
+        "shikimori": 65852
+      },
+      "title": "Мой милый монстр",
+      "originalTitle": "Naui Gwiyeoun Goesugun",
+      "alt": "Naui Gwiyeoun Goesugun",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Naui Gwiyeoun Goesugun",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Романтика",
+        "Школа"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-63993",
       "ids": {
         "mal": 63993,
@@ -37948,47 +38032,6 @@
         "городское фэнтези"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62785/4aaec3581e6dadbbb2e7aa450a8eb212.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65852",
-      "ids": {
-        "mal": 65852,
-        "shikimori": 65852
-      },
-      "title": "Мой милый монстр",
-      "originalTitle": "Naui Gwiyeoun Goesugun",
-      "alt": "Naui Gwiyeoun Goesugun",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Naui Gwiyeoun Goesugun",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 5
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фэнтези",
-        "Романтика",
-        "Школа"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -39013,6 +39056,50 @@
         "Комедия"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65991/80d0c98ba0284962bbc37096f643a253.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "anilist-221794",
+      "ids": {
+        "mal": null,
+        "anilist": 221794
+      },
+      "title": "Battle Spirits [Re] Zekkai no Kuu Part 2",
+      "originalTitle": "Battle Spirits [Re] Zekkai no Kuu Part 2",
+      "alt": "Battle Spirits [Re] 絶界の空 第二部",
+      "description": "The second cour of Battle Spirits  Zekkai no Kuu.",
+      "descriptionLanguage": "en",
+      "translations": {
+        "en": [
+          "Battle Spirits [Re] Zekkai no Kuu Part 2",
+          "The second cour of Battle Spirits  Zekkai no Kuu."
+        ],
+        "ja": [
+          "Battle Spirits [Re] 絶界の空 第二部",
+          ""
+        ]
+      },
+      "year": 2027,
+      "releaseDate": {
+        "year": 2027,
+        "month": 4,
+        "day": null
+      },
+      "season": "SPRING",
+      "type": "TV",
+      "genres": [
+        "Экшен",
+        "Фэнтези"
+      ],
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221794-Qxzvb461IY4p.png",
+      "banner": null,
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
