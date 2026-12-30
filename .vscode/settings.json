@@ -1,0 +1,9 @@
+{
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "index.html": "app.js, config.js, catalog-build.json, published-catalog.json, manifest.webmanifest, sitemap.xml, CNAME, kodik.txt, google1b9984034a7b1430.html",
+    "style.css": "glass-polish.css, liquid.css, redesign.css, scenes.css",
+    "setup.html": "setup.js, setup.sql, account-deletion.sql, nickname-login.sql, unique-nicknames.sql, social-*.sql, anime-source.ts, login-nickname.ts, delete-account.ts"
+  }
+}

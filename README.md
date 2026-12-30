@@ -5,7 +5,10 @@
   <p><a href="https://yomiku.site/"><strong>Открыть Yomiku</strong></a>　·　<a href="yoru/README.md">Локальный запуск</a>　·　<a href="yoru/SETUP.md">Настройка</a></p>
 </div>
 
----
+<p align="center">
+  <a href=".github/screenshots/home.jpg"><img src=".github/screenshots/home.jpg" width="49%" alt="Главная Yomiku с подборкой аниме"></a>
+  <a href=".github/screenshots/catalog.jpg"><img src=".github/screenshots/catalog.jpg" width="49%" alt="Каталог с постерами, поиском и фильтрами"></a>
+</p>
 
 ### На сайте
 
