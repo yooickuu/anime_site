@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T19:55:44.213Z",
+  "updatedAt": "2026-12-31T07:05:31.151Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -122,7 +122,7 @@
         "путешествие во времени"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/64266/f25d15db1bdb5ed55e8ecfea4d5dad6c.jpeg",
-      "audienceRating": 7.35,
+      "audienceRating": 7.37,
       "popularity": 0,
       "status": "finished",
       "catalogOnly": true,
@@ -6816,19 +6816,20 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "anilist-217232",
+      "id": "mal-65047",
       "ids": {
-        "mal": null,
-        "anilist": 217232
+        "mal": 65047,
+        "anilist": 217232,
+        "shikimori": 65047
       },
-      "title": "Katainaka no Ossan, Kensei ni Naru III",
-      "originalTitle": "Katainaka no Ossan, Kensei ni Naru III",
-      "alt": "片田舎のおっさん、剣聖になる 第三期",
+      "title": "Старик из деревни становится Святым мечом 3",
+      "originalTitle": "Katainaka no Ossan, Kensei ni Naru 3rd Season",
+      "alt": "Katainaka no Ossan, Kensei ni Naru 3rd Season 片田舎のおっさん、剣聖になる 第三期",
       "description": "The third season of Katainaka no Ossan, Kensei ni Naru.",
-      "descriptionLanguage": "en",
+      "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Katainaka no Ossan, Kensei ni Naru III",
+          "Katainaka no Ossan, Kensei ni Naru 3rd Season",
           "The third season of Katainaka no Ossan, Kensei ni Naru."
         ],
         "ja": [
@@ -6837,6 +6838,7 @@
         ]
       },
       "year": null,
+      "airedAt": null,
       "releaseDate": {
         "year": null,
         "month": null,
@@ -6846,12 +6848,10 @@
       "type": "TV",
       "genres": [
         "Экшен",
-        "Приключения",
-        "Комедия",
-        "Фэнтези"
+        "Фэнтези",
+        "взрослые персонажи"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217232-8cC3Gg2BGCYU.jpg",
-      "banner": null,
+      "image": "https://shikimori.io/uploads/poster/animes/65047/e0bc9235f84c7d18d158ae1babb57511.jpeg",
       "audienceRating": 0,
       "popularity": 6623,
       "status": "announced",
@@ -6859,7 +6859,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-64495",
@@ -7364,12 +7365,12 @@
           ""
         ]
       },
-      "year": 2027,
+      "year": 2026,
       "airedAt": null,
       "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 4
+        "year": 2026,
+        "month": 12,
+        "day": 31
       },
       "season": "WINTER",
       "type": "TV",
@@ -9660,7 +9661,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 1,
-        "day": 9
+        "day": 2
       },
       "season": "WINTER",
       "type": "TV",
@@ -9913,19 +9914,20 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "anilist-211258",
+      "id": "mal-63998",
       "ids": {
-        "mal": null,
-        "anilist": 211258
+        "mal": 63998,
+        "anilist": 211258,
+        "shikimori": 63998
       },
-      "title": "Arafou Kenja no Isekai Seikatsu Nikki",
-      "originalTitle": "Arafou Kenja no Isekai Seikatsu Nikki",
-      "alt": "The Diary of a Middle-Aged Sage's Carefree Life in Another World アラフォー賢者の異世界生活日記",
-      "description": "After dying while logged into his favorite online game, 40-year-old Satoshi Osako awakens in its world with the powers of his maxed-out character, the Great Sage Zelos Merlin. Hoping for a quiet life, Zelos instead becomes tutor to a duke’s daughter who struggles with magic. But with new apprentices and other former players around, his carefree days may be numbered!\n\n\n\n(Source: Crunchyroll)",
-      "descriptionLanguage": "en",
+      "title": "Дневник сорокалетнего мудреца в другом мире",
+      "originalTitle": "Around 40 Kenja no Isekai Seikatsu Nikki",
+      "alt": "Around 40 Kenja no Isekai Seikatsu Nikki The Diary of a Middle-Aged Sage's Carefree Life in Another World アラフォー賢者の異世界生活日記",
+      "description": "Сорокалетний Сатоси Осако — фермер из японской глубинки и заядлый игрок в Swords & Sorceries, онлайновую VRRPG. В тот самый день, когда ему наконец удаётся победить финального босса игры, тот в свой предсмертный миг проклинает его — и убивает в реальной жизни! С помощью беспечной богини Сатоси возрождается в таинственном новом мире в облике своего игрового персонажа — невероятно могущественного Великого Мудреца по имени Зелос Мерлин. И вот он решает использовать свои новообретённые силы для того, чтобы... спокойно жить дальше на ферме, только теперь в другом мире! Но сначала придётся выбраться из огромного опасного леса, в котором он очнулся — большое спасибо богине за такое «удобное» место, — а дальше его ждут стычки с разбойниками, обучение магии юной аристократки и многое другое. Сможет ли всемогущий Великий Мудрец справиться с самым сложным испытанием — обрести тишину и покой?",
+      "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+          "Around 40 Kenja no Isekai Seikatsu Nikki",
           "After dying while logged into his favorite online game, 40-year-old Satoshi Osako awakens in its world with the powers of his maxed-out character, the Great Sage Zelos Merlin. Hoping for a quiet life, Zelos instead becomes tutor to a duke’s daughter who struggles with magic. But with new apprentices and other former players around, his carefree days may be numbered!\n\n\n\n(Source: Crunchyroll)"
         ],
         "ja": [
@@ -9934,6 +9936,7 @@
         ]
       },
       "year": 2027,
+      "airedAt": null,
       "releaseDate": {
         "year": 2027,
         "month": 1,
@@ -9944,10 +9947,11 @@
       "genres": [
         "Экшен",
         "Приключения",
-        "Фэнтези"
+        "Фэнтези",
+        "исэкай",
+        "реинкарнация"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
-      "banner": null,
+      "image": "https://shikimori.io/uploads/poster/animes/63998/812a63d7dec89bd0e4ce54af00f4c334.jpeg",
       "audienceRating": 0,
       "popularity": 3902,
       "status": "announced",
@@ -9955,7 +9959,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
     },
     {
       "id": "mal-56837",
@@ -11696,12 +11701,12 @@
       },
       "title": "Ore to Yuu-nii!",
       "originalTitle": "Ore to Yuu-nii!",
-      "alt": "俺と悠兄！",
+      "alt": "Yu-ni and Me! 俺と悠兄！",
       "description": "After leaving a scar on his best friend's face years ago, Tsubaki feels responsible and is determined to grow up big and strong so he can protect Yuu. Yuu is already in high school and Tsubaki is only in elementary, but he is sure that his feelings will get through and Yuu will eventually come to rely on him.",
       "descriptionLanguage": "en",
       "translations": {
         "en": [
-          "Ore to Yuu-nii!",
+          "Yu-ni and Me!",
           "After leaving a scar on his best friend's face years ago, Tsubaki feels responsible and is determined to grow up big and strong so he can protect Yuu. Yuu is already in high school and Tsubaki is only in elementary, but he is sure that his feelings will get through and Yuu will eventually come to rely on him."
         ],
         "ja": [
@@ -12080,7 +12085,7 @@
       "releaseDate": {
         "year": 2027,
         "month": 1,
-        "day": 11
+        "day": 3
       },
       "season": "WINTER",
       "type": "TV",
@@ -12837,52 +12842,6 @@
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg",
       "banner": null
-    },
-    {
-      "id": "anilist-217433",
-      "ids": {
-        "mal": null,
-        "anilist": 217433
-      },
-      "title": "Mera×Death: Shinigami to Boku no Ijou na Koi",
-      "originalTitle": "Mera×Death: Shinigami to Boku no Ijou na Koi",
-      "alt": "メラ×デス 死神と僕の異常な恋",
-      "description": "Six years ago, a massive explosion occurred in the town of Ouma, but miraculously, there were no fatalities.\n\n\n\nIn this town, where a mysterious sphere called \"Glass Sun\" floats in the sky, a boy named Kagari Mera, who feels out of place and lives a boring life, meets a mysterious girl named Thirteen on his 16th birthday.\n\n\n\nHis encounter with her brings vibrant color to Mera's previously monochrome life, but at the same time, strange occurrences begin to happen in the town.\n\n\n(Source: Official Site, translated)",
-      "descriptionLanguage": "en",
-      "translations": {
-        "en": [
-          "Mera×Death: Shinigami to Boku no Ijou na Koi",
-          "Six years ago, a massive explosion occurred in the town of Ouma, but miraculously, there were no fatalities.\n\n\n\nIn this town, where a mysterious sphere called \"Glass Sun\" floats in the sky, a boy named Kagari Mera, who feels out of place and lives a boring life, meets a mysterious girl named Thirteen on his 16th birthday.\n\n\n\nHis encounter with her brings vibrant color to Mera's previously monochrome life, but at the same time, strange occurrences begin to happen in the town.\n\n\n(Source: Official Site, translated)"
-        ],
-        "ja": [
-          "メラ×デス 死神と僕の異常な恋",
-          ""
-        ]
-      },
-      "year": 2027,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 5
-      },
-      "season": "WINTER",
-      "type": "TV",
-      "genres": [
-        "Экшен",
-        "Фэнтези",
-        "Романтика",
-        "Фантастика"
-      ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217433-VXjZRnGfZLE6.jpg",
-      "banner": null,
-      "audienceRating": 0,
-      "popularity": 2437,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
     },
     {
       "id": "mal-43600",
@@ -23228,56 +23187,6 @@
       "image": "https://shikimori.io/uploads/poster/animes/65803/5699dadf93a34368a4fe6862f6945f7a.jpeg",
       "audienceRating": 0,
       "popularity": 340,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
-    },
-    {
-      "id": "mal-62748",
-      "ids": {
-        "mal": 62748,
-        "anilist": 168102,
-        "shikimori": 62748
-      },
-      "title": "Звёздные врата",
-      "originalTitle": "Xing Men",
-      "alt": "Xing Men Star Gate 星门",
-      "description": "Путь мести, свидетельство духа военного мира.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Xing Men",
-          "Investigating his friend's death, Li Hao learns he's the next target and teams up with a master to fight back.\n\n\n\n(Source: Crunchyroll News)"
-        ],
-        "ja": [
-          "星门",
-          ""
-        ]
-      },
-      "year": 2026,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2026,
-        "month": 12,
-        "day": 31
-      },
-      "season": "WINTER",
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "тайна",
-        "Триллер",
-        "городское фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62748/dbad5b6ba41b60c0995a44bde00d792b.jpeg",
-      "audienceRating": 0,
-      "popularity": 339,
       "status": "announced",
       "catalogOnly": true,
       "announcement": true,
@@ -35038,47 +34947,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65047",
-      "ids": {
-        "mal": 65047,
-        "shikimori": 65047
-      },
-      "title": "Старик из деревни становится Святым мечом 3",
-      "originalTitle": "Katainaka no Ossan, Kensei ni Naru 3rd Season",
-      "alt": "Katainaka no Ossan, Kensei ni Naru 3rd Season",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Katainaka no Ossan, Kensei ni Naru 3rd Season",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Экшен",
-        "Фэнтези",
-        "взрослые персонажи"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65047/e0bc9235f84c7d18d158ae1babb57511.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-39169",
       "ids": {
         "mal": 39169,
@@ -35110,49 +34978,6 @@
         "Школа"
       ],
       "image": "assets/announcement-poster.svg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-63998",
-      "ids": {
-        "mal": 63998,
-        "shikimori": 63998
-      },
-      "title": "Дневник сорокалетнего мудреца в другом мире",
-      "originalTitle": "Around 40 Kenja no Isekai Seikatsu Nikki",
-      "alt": "Around 40 Kenja no Isekai Seikatsu Nikki",
-      "description": "Сорокалетний Сатоси Осако — фермер из японской глубинки и заядлый игрок в Swords & Sorceries, онлайновую VRRPG. В тот самый день, когда ему наконец удаётся победить финального босса игры, тот в свой предсмертный миг проклинает его — и убивает в реальной жизни! С помощью беспечной богини Сатоси возрождается в таинственном новом мире в облике своего игрового персонажа — невероятно могущественного Великого Мудреца по имени Зелос Мерлин. И вот он решает использовать свои новообретённые силы для того, чтобы... спокойно жить дальше на ферме, только теперь в другом мире! Но сначала придётся выбраться из огромного опасного леса, в котором он очнулся — большое спасибо богине за такое «удобное» место, — а дальше его ждут стычки с разбойниками, обучение магии юной аристократки и многое другое. Сможет ли всемогущий Великий Мудрец справиться с самым сложным испытанием — обрести тишину и покой?",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Around 40 Kenja no Isekai Seikatsu Nikki",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 4
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "исэкай",
-        "реинкарнация"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/63998/812a63d7dec89bd0e4ce54af00f4c334.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36059,6 +35884,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65989",
+      "ids": {
+        "mal": 65989,
+        "shikimori": 65989
+      },
+      "title": "Совместная жизнь с очаровательной наставницей меча делает меня счастливым каждый день: Мини-аниме",
+      "originalTitle": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+      "alt": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 4
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65989/3a5e5b8f9a5b451d84140edb43a76f50.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-61652",
       "ids": {
         "mal": 61652,
@@ -36090,46 +35955,6 @@
         "Сверхъестественное"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/61652/e619073ed7bfbeffe82f9b94e6472918.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65989",
-      "ids": {
-        "mal": 65989,
-        "shikimori": 65989
-      },
-      "title": "Совместная жизнь с очаровательной наставницей меча делает меня счастливым каждый день: Мини-аниме",
-      "originalTitle": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
-      "alt": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 4
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/65989/3a5e5b8f9a5b451d84140edb43a76f50.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37050,6 +36875,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65852",
+      "ids": {
+        "mal": 65852,
+        "shikimori": 65852
+      },
+      "title": "Мой милый монстр",
+      "originalTitle": "Naui Gwiyeoun Goesugun",
+      "alt": "Naui Gwiyeoun Goesugun",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Naui Gwiyeoun Goesugun",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Романтика",
+        "Школа"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62742",
       "ids": {
         "mal": 62742,
@@ -37175,37 +37041,37 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65852",
+      "id": "mal-62799",
       "ids": {
-        "mal": 65852,
-        "shikimori": 65852
+        "mal": 62799,
+        "shikimori": 62799
       },
-      "title": "Мой милый монстр",
-      "originalTitle": "Naui Gwiyeoun Goesugun",
-      "alt": "Naui Gwiyeoun Goesugun",
+      "title": "Затмение мутантов",
+      "originalTitle": "Shi Yiren",
+      "alt": "Shi Yiren",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Naui Gwiyeoun Goesugun",
+          "Shi Yiren",
           ""
         ]
       },
-      "year": 2027,
+      "year": null,
       "airedAt": null,
       "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 5
+        "year": null,
+        "month": null,
+        "day": null
       },
       "season": null,
       "type": "ONA",
       "genres": [
+        "Экшен",
         "Фэнтези",
-        "Романтика",
-        "Школа"
+        "городское фэнтези"
       ],
-      "image": "https://shikimori.io/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
+      "image": "https://shikimori.io/uploads/poster/animes/62799/1b19ccb41d083779a7acb219fe81506f.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37246,47 +37112,6 @@
         "гонки"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65246/9daf1bd8b642d2f876c1ed27c536f930.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-62799",
-      "ids": {
-        "mal": 62799,
-        "shikimori": 62799
-      },
-      "title": "Затмение мутантов",
-      "originalTitle": "Shi Yiren",
-      "alt": "Shi Yiren",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Shi Yiren",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези",
-        "городское фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62799/1b19ccb41d083779a7acb219fe81506f.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37379,47 +37204,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62780",
-      "ids": {
-        "mal": 62780,
-        "shikimori": 62780
-      },
-      "title": "Именем игрока",
-      "originalTitle": "Yi Wanjia Zhi Ming",
-      "alt": "Yi Wanjia Zhi Ming",
-      "description": "Чэнь Кэфань, молодой человек, с детства оставшийся сиротой из-за вторжения чудовищ и вынужденный выживать в суровом мире. Его жизнь кардинально меняется с пробуждением невероятной внутренней силы, известной как Звезда Удачи. Обретя новые способности, он присоединяется к борьбе человечества против монстров, движимый желанием защитить тех, кто остался, и найти ответы на вопросы своего прошлого.\nПо мере участия в ожесточённых битвах с разнообразными порождениями тьмы юноша начинает раскрывать тайны, скрывающиеся за глобальной катастрофой. Сталкиваясь с могущественными противниками и неожиданными союзниками, он постепенно осознаёт, что происходящее может быть частью чего-то большего, чем просто хаотичное нашествие.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Yi Wanjia Zhi Ming",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези",
-        "городское фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62780/7c20b5d3785629fea40c44bd01cc132f.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-61659",
       "ids": {
         "mal": 61659,
@@ -37451,6 +37235,47 @@
         "Фантастика"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/61659/b52056087a69fe9508ab44e56c8064e3.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62780",
+      "ids": {
+        "mal": 62780,
+        "shikimori": 62780
+      },
+      "title": "Именем игрока",
+      "originalTitle": "Yi Wanjia Zhi Ming",
+      "alt": "Yi Wanjia Zhi Ming",
+      "description": "Чэнь Кэфань, молодой человек, с детства оставшийся сиротой из-за вторжения чудовищ и вынужденный выживать в суровом мире. Его жизнь кардинально меняется с пробуждением невероятной внутренней силы, известной как Звезда Удачи. Обретя новые способности, он присоединяется к борьбе человечества против монстров, движимый желанием защитить тех, кто остался, и найти ответы на вопросы своего прошлого.\nПо мере участия в ожесточённых битвах с разнообразными порождениями тьмы юноша начинает раскрывать тайны, скрывающиеся за глобальной катастрофой. Сталкиваясь с могущественными противниками и неожиданными союзниками, он постепенно осознаёт, что происходящее может быть частью чего-то большего, чем просто хаотичное нашествие.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Yi Wanjia Zhi Ming",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фэнтези",
+        "городское фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62780/7c20b5d3785629fea40c44bd01cc132f.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37587,6 +37412,46 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-62793",
+      "ids": {
+        "mal": 62793,
+        "shikimori": 62793
+      },
+      "title": "Явление сотни демонов",
+      "originalTitle": "Bai Gui Ri Xing",
+      "alt": "Bai Gui Ri Xing",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Bai Gui Ri Xing",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Фэнтези"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/62793/e2de75231d309400781d463a83ba53c5.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62709",
       "ids": {
         "mal": 62709,
@@ -37618,46 +37483,6 @@
         "боевые искусства"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/62709/8b0585aed6430600efd0a01d71b44320.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-62793",
-      "ids": {
-        "mal": 62793,
-        "shikimori": 62793
-      },
-      "title": "Явление сотни демонов",
-      "originalTitle": "Bai Gui Ri Xing",
-      "alt": "Bai Gui Ri Xing",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Bai Gui Ri Xing",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Фэнтези"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/62793/e2de75231d309400781d463a83ba53c5.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37751,46 +37576,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-61645",
-      "ids": {
-        "mal": 61645,
-        "shikimori": 61645
-      },
-      "title": "Бог кулинарии",
-      "originalTitle": "Shi Shen",
-      "alt": "Shi Shen",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Shi Shen",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фэнтези",
-        "гурман"
-      ],
-      "image": "https://shikimori.io/uploads/poster/animes/61645/904a387bfd56a9408b3b3996193dceb6.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-65223",
       "ids": {
         "mal": 65223,
@@ -37821,6 +37606,46 @@
         "забота о детях"
       ],
       "image": "https://shikimori.io/uploads/poster/animes/65223/da9f907d85ff1f2ecf4286f6c1a23bd7.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-61645",
+      "ids": {
+        "mal": 61645,
+        "shikimori": 61645
+      },
+      "title": "Бог кулинарии",
+      "originalTitle": "Shi Shen",
+      "alt": "Shi Shen",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Shi Shen",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "гурман"
+      ],
+      "image": "https://shikimori.io/uploads/poster/animes/61645/904a387bfd56a9408b3b3996193dceb6.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -39065,6 +38890,10 @@
     "mal-65078": "mal-65078",
     "anilist-221728": "mal-65999",
     "mal-62978": "mal-62978",
-    "anilist-221732": "mal-66010"
+    "anilist-221732": "mal-66010",
+    "mal-62748": "mal-62748",
+    "anilist-217232": "mal-65047",
+    "anilist-211258": "mal-63998",
+    "anilist-217433": "mal-65078"
   }
 }
