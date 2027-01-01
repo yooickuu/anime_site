@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:09:27.509Z",
+  "updatedAt": "2027-01-01T07:28:03.514Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -4456,17 +4456,16 @@
       "id": "mal-61813",
       "ids": {
         "mal": 61813,
-        "anilist": 194213,
-        "shikimori": 61813
+        "anilist": 194213
       },
-      "title": "Призрак: Предел ночи",
-      "originalTitle": "Ghost: Yoru no Hate",
-      "alt": "Ghost: Yoru no Hate ghost – end of night ghost／夜の果て",
-      "description": "В мире, где у каждого человека есть место, но нет предназначения, пятнадцатилетняя Никэ чувствует себя лишней. Она получила высший статус раньше всех, но это не делает её счастливой. Это делает её одинокой.\nНочью город заливает искусственное небо — идеальное, безупречное, без единой настоящей звезды. Никэ отвечает за эту иллюзию. Она охраняет свет, которому сама не верит.\nНо однажды она встречает Масу — человека, который потерял всё и продолжает жить с призраком в груди. Он не пытается казаться сильным. Он просто есть — тень, напоминающая Никэ о том, что чувствовать боль значит быть живым.\nВместе они погружаются в ночь, которая длится дольше, чем положено. Туда, где звёзды падают, а правила перестают работать. Туда, где Никэ придётся выбрать: остаться хранительницей чужого неба или разбить его, чтобы увидеть настоящее.",
-      "descriptionLanguage": "ru",
+      "title": "ghost／yoru no hate",
+      "originalTitle": "ghost／yoru no hate",
+      "alt": "ghost – end of night ghost／夜の果て",
+      "description": "Everyone has a \"ghost\" in their hearts. It is a genuine feeling that is there but inexpressible. In this work, the girl Nike opposes the absurdity of the world in order to protect the \"starry sky.\" This challenging work expresses Nike's solitude and heroism, and the subtleties of the heart as she interacts with others. \n\n\n\n\n(Source:  Bandai Namco Filmworks Press Release via Anime News Network)",
+      "descriptionLanguage": "en",
       "translations": {
         "en": [
-          "Ghost: Yoru no Hate",
+          "ghost – end of night",
           "Everyone has a \"ghost\" in their hearts. It is a genuine feeling that is there but inexpressible. In this work, the girl Nike opposes the absurdity of the world in order to protect the \"starry sky.\" This challenging work expresses Nike's solitude and heroism, and the subtleties of the heart as she interacts with others. \n\n\n\n\n(Source:  Bandai Namco Filmworks Press Release via Anime News Network)"
         ],
         "ja": [
@@ -4475,7 +4474,6 @@
         ]
       },
       "year": 2027,
-      "airedAt": null,
       "releaseDate": {
         "year": 2027,
         "month": 2,
@@ -4486,7 +4484,8 @@
       "genres": [
         "Сверхъестественное"
       ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/61813/4c097090b15ca4312134e1c02147890f.jpeg",
+      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194213-MZDr0UcflB0Y.jpg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194213-IZb2of7CgJnp.jpg",
       "audienceRating": 0,
       "popularity": 10497,
       "status": "announced",
@@ -4494,8 +4493,7 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194213-IZb2of7CgJnp.jpg"
+      "posterFallback": "assets/announcement-poster.svg"
     },
     {
       "id": "mal-60510",
@@ -4648,13 +4646,13 @@
         "shikimori": 63778
       },
       "title": "Мастера на все руки выгнали из отряда героев 2",
-      "originalTitle": "Yuusha Party wo Oidasareta Kiyoubinbou 2nd Season",
-      "alt": "Yuusha Party wo Oidasareta Kiyoubinbou 2nd Season 勇者パーティを追い出された器用貧乏 2期",
+      "originalTitle": "Yuusha Party wo Oidasareta Kiyoubinbou II",
+      "alt": "Yuusha Party wo Oidasareta Kiyoubinbou II 勇者パーティを追い出された器用貧乏 2期",
       "description": "Второй сезон Yuusha Party wo Oidasareta Kiyoubinbou.",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Yuusha Party wo Oidasareta Kiyoubinbou 2nd Season",
+          "Yuusha Party wo Oidasareta Kiyoubinbou II",
           "The second season of Yuusha Party wo Oidasareta Kiyou Binbou."
         ],
         "ja": [
@@ -4662,11 +4660,11 @@
           ""
         ]
       },
-      "year": null,
+      "year": 2027,
       "airedAt": null,
       "releaseDate": {
-        "year": null,
-        "month": null,
+        "year": 2027,
+        "month": 7,
         "day": null
       },
       "season": "SUMMER",
@@ -4676,7 +4674,7 @@
         "Приключения",
         "Фэнтези"
       ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/63778/6777148760e4f04c37fa9317d0a5f53a.jpeg",
+      "image": "https://img.shikiimg.com/uploads/poster/animes/63778/73cac7b7b2a6477aa557c69700298c48.jpeg",
       "audienceRating": 0,
       "popularity": 10422,
       "status": "announced",
@@ -16561,9 +16559,9 @@
       "banner": null
     },
     {
-      "id": "mal-35853",
+      "id": "anilist-100081",
       "ids": {
-        "mal": 35853,
+        "mal": null,
         "anilist": 100081
       },
       "title": "Zero Seiki Movie 1: Emeraldas",
@@ -19035,9 +19033,9 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-35854",
+      "id": "anilist-100148",
       "ids": {
-        "mal": 35854,
+        "mal": null,
         "anilist": 100148
       },
       "title": "Zero Seiki Movie 2: Herlock",
@@ -21235,9 +21233,9 @@
       "banner": null
     },
     {
-      "id": "mal-35855",
+      "id": "anilist-107623",
       "ids": {
-        "mal": 35855,
+        "mal": null,
         "anilist": 107623
       },
       "title": "Zero Seiki Movie 3: Maetel",
@@ -34931,6 +34929,54 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-66036",
+      "ids": {
+        "mal": 66036,
+        "anilist": 221861,
+        "shikimori": 66036
+      },
+      "title": "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail",
+      "originalTitle": "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail",
+      "alt": "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail 〈物語〉シリーズ オフ&モンスターシーズン 宵物語 まよいスネイル",
+      "description": "Sequel to Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre.",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail",
+          "Sequel to Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre."
+        ],
+        "ja": [
+          "〈物語〉シリーズ オフ&モンスターシーズン 宵物語 まよいスネイル",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Комедия",
+        "тайна",
+        "Сверхъестественное",
+        "вампиры"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/66036/7812a4696fff496cb13d1e59cc0921a0.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": null
+    },
+    {
       "id": "mal-60349",
       "ids": {
         "mal": 60349,
@@ -35094,54 +35140,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-66036",
-      "ids": {
-        "mal": 66036,
-        "anilist": 221861,
-        "shikimori": 66036
-      },
-      "title": "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail",
-      "originalTitle": "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail",
-      "alt": "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail 〈物語〉シリーズ オフ&モンスターシーズン 宵物語 まよいスネイル",
-      "description": "Sequel to Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre.",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Monogatari Series: Off & Monster Season - Yoimonogatari: Mayoi Snail",
-          "Sequel to Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre."
-        ],
-        "ja": [
-          "〈物語〉シリーズ オフ&モンスターシーズン 宵物語 まよいスネイル",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия",
-        "тайна",
-        "Сверхъестественное",
-        "вампиры"
-      ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/66036/7812a4696fff496cb13d1e59cc0921a0.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg",
-      "banner": null
     },
     {
       "id": "mal-63697",
@@ -35589,6 +35587,49 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-64458",
+      "ids": {
+        "mal": 64458,
+        "shikimori": 64458
+      },
+      "title": "Пожиратель звёзд: Нашествие космических чудовищ",
+      "originalTitle": "Tunshi Xingkong Movie: Jie Shou Weiji",
+      "alt": "Tunshi Xingkong Movie: Jie Shou Weiji",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Tunshi Xingkong Movie: Jie Shou Weiji",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "Фантастика",
+        "боевые искусства"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/64458/65d3c692fc0b97269c428fceef721e67.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-64893",
       "ids": {
         "mal": 64893,
@@ -35633,39 +35674,36 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-64458",
+      "id": "mal-65989",
       "ids": {
-        "mal": 64458,
-        "shikimori": 64458
+        "mal": 65989,
+        "shikimori": 65989
       },
-      "title": "Пожиратель звёзд: Нашествие космических чудовищ",
-      "originalTitle": "Tunshi Xingkong Movie: Jie Shou Weiji",
-      "alt": "Tunshi Xingkong Movie: Jie Shou Weiji",
+      "title": "Совместная жизнь с очаровательной наставницей меча делает меня счастливым каждый день: Мини-аниме",
+      "originalTitle": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
+      "alt": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Tunshi Xingkong Movie: Jie Shou Weiji",
+          "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
           ""
         ]
       },
-      "year": null,
+      "year": 2027,
       "airedAt": null,
       "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
+        "year": 2027,
+        "month": 1,
+        "day": 4
       },
       "season": null,
-      "type": "ONA",
+      "type": "TV",
       "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "Фантастика",
-        "боевые искусства"
+        "Комедия",
+        "Фэнтези"
       ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/64458/65d3c692fc0b97269c428fceef721e67.jpeg",
+      "image": "https://img.shikiimg.com/uploads/poster/animes/65989/3a5e5b8f9a5b451d84140edb43a76f50.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -35705,46 +35743,6 @@
         "взрослые персонажи"
       ],
       "image": "https://img.shikiimg.com/uploads/poster/animes/65332/80f38d0ded4762b77e50cb85aa584675.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65989",
-      "ids": {
-        "mal": 65989,
-        "shikimori": 65989
-      },
-      "title": "Совместная жизнь с очаровательной наставницей меча делает меня счастливым каждый день: Мини-аниме",
-      "originalTitle": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
-      "alt": "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Doukyo Shiteiru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase desu Mini Anime Gekijou",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 4
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Комедия",
-        "Фэнтези"
-      ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/65989/3a5e5b8f9a5b451d84140edb43a76f50.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -36450,6 +36448,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65852",
+      "ids": {
+        "mal": 65852,
+        "shikimori": 65852
+      },
+      "title": "Мой милый монстр",
+      "originalTitle": "Naui Gwiyeoun Goesugun",
+      "alt": "Naui Gwiyeoun Goesugun",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Naui Gwiyeoun Goesugun",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Романтика",
+        "Школа"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62722",
       "ids": {
         "mal": 62722,
@@ -36603,47 +36642,6 @@
         "меха"
       ],
       "image": "https://img.shikiimg.com/uploads/poster/animes/61651/fc1c68239ef6fc3a30af3936f3ff8765.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65852",
-      "ids": {
-        "mal": 65852,
-        "shikimori": 65852
-      },
-      "title": "Мой милый монстр",
-      "originalTitle": "Naui Gwiyeoun Goesugun",
-      "alt": "Naui Gwiyeoun Goesugun",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Naui Gwiyeoun Goesugun",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 5
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фэнтези",
-        "Романтика",
-        "Школа"
-      ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38262,48 +38260,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-62798",
-      "ids": {
-        "mal": 62798,
-        "shikimori": 62798
-      },
-      "title": "Тук на Западе",
-      "originalTitle": "Xibu de Tuke",
-      "alt": "Xibu de Tuke",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Xibu de Tuke",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Экшен",
-        "Приключения",
-        "Фэнтези",
-        "антропоморфизм"
-      ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/62798/d39eae31f0e418c41cebb7c6be5e6fc8.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-64447",
       "ids": {
         "mal": 64447,
@@ -38339,6 +38295,48 @@
         "психологическое"
       ],
       "image": "https://img.shikiimg.com/uploads/poster/animes/64447/d2c652ddef27a2858a3cc051d95fb839.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-62798",
+      "ids": {
+        "mal": 62798,
+        "shikimori": 62798
+      },
+      "title": "Тук на Западе",
+      "originalTitle": "Xibu de Tuke",
+      "alt": "Xibu de Tuke",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Xibu de Tuke",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Экшен",
+        "Приключения",
+        "Фэнтези",
+        "антропоморфизм"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/62798/d39eae31f0e418c41cebb7c6be5e6fc8.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38508,6 +38506,45 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65845",
+      "ids": {
+        "mal": 65845,
+        "shikimori": 65845
+      },
+      "title": "Синигами осталось жить полгода",
+      "originalTitle": "Shinigami-san wa Yomei Hantoshi",
+      "alt": "Shinigami-san wa Yomei Hantoshi",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Shinigami-san wa Yomei Hantoshi",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 4,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "Сверхъестественное"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/65845/32a2eb0981274a5ca84870a6302a7e33.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-65526",
       "ids": {
         "mal": 65526,
@@ -38538,45 +38575,6 @@
         "Фэнтези"
       ],
       "image": "https://img.shikiimg.com/uploads/poster/animes/65526/72d1e63bbc2cfd67007eb4876a03f261.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65845",
-      "ids": {
-        "mal": 65845,
-        "shikimori": 65845
-      },
-      "title": "Синигами осталось жить полгода",
-      "originalTitle": "Shinigami-san wa Yomei Hantoshi",
-      "alt": "Shinigami-san wa Yomei Hantoshi",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Shinigami-san wa Yomei Hantoshi",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 4,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "Сверхъестественное"
-      ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/65845/32a2eb0981274a5ca84870a6302a7e33.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38753,6 +38751,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-66030",
+      "ids": {
+        "mal": 66030,
+        "shikimori": 66030
+      },
+      "title": "Ting Feng Zai Er Hou",
+      "originalTitle": "Ting Feng Zai Er Hou",
+      "alt": "Ting Feng Zai Er Hou",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Ting Feng Zai Er Hou",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 8
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Драма",
+        "Спорт",
+        "Школа"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/66030/d0e346a43c89424991f23c3cfa86b622.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-65991",
       "ids": {
         "mal": 65991,
@@ -38833,47 +38872,6 @@
       "episodes": 0,
       "ongoing": false,
       "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-66030",
-      "ids": {
-        "mal": 66030,
-        "shikimori": 66030
-      },
-      "title": "Ting Feng Zai Er Hou",
-      "originalTitle": "Ting Feng Zai Er Hou",
-      "alt": "Ting Feng Zai Er Hou",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Ting Feng Zai Er Hou",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 8
-      },
-      "season": null,
-      "type": "MOVIE",
-      "genres": [
-        "Драма",
-        "Спорт",
-        "Школа"
-      ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/66030/d0e346a43c89424991f23c3cfa86b622.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
     }
   ],
   "aliases": {
@@ -38926,6 +38924,9 @@
     "anilist-211258": "mal-63998",
     "anilist-217433": "mal-65078",
     "mal-64467": "mal-64467",
-    "mal-61968": "mal-61968"
+    "mal-61968": "mal-61968",
+    "mal-35853": "anilist-100081",
+    "mal-35854": "anilist-100148",
+    "mal-35855": "anilist-107623"
   }
 }
