@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T20:20:12.789Z",
+  "updatedAt": "2027-01-02T06:58:20.246Z",
   "items": [
     {
       "id": "anilist-203368",
@@ -4538,16 +4538,17 @@
       "id": "mal-61813",
       "ids": {
         "mal": 61813,
-        "anilist": 194213
+        "anilist": 194213,
+        "shikimori": 61813
       },
-      "title": "ghost／yoru no hate",
-      "originalTitle": "ghost／yoru no hate",
-      "alt": "ghost – end of night ghost／夜の果て",
-      "description": "Everyone has a \"ghost\" in their hearts. It is a genuine feeling that is there but inexpressible. In this work, the girl Nike opposes the absurdity of the world in order to protect the \"starry sky.\" This challenging work expresses Nike's solitude and heroism, and the subtleties of the heart as she interacts with others. \n\n\n\n\n(Source:  Bandai Namco Filmworks Press Release via Anime News Network)",
-      "descriptionLanguage": "en",
+      "title": "Призрак: Предел ночи",
+      "originalTitle": "Ghost: Yoru no Hate",
+      "alt": "Ghost: Yoru no Hate ghost – end of night ghost／夜の果て",
+      "description": "В мире, где у каждого человека есть место, но нет предназначения, пятнадцатилетняя Никэ чувствует себя лишней. Она получила высший статус раньше всех, но это не делает её счастливой. Это делает её одинокой.\nНочью город заливает искусственное небо — идеальное, безупречное, без единой настоящей звезды. Никэ отвечает за эту иллюзию. Она охраняет свет, которому сама не верит.\nНо однажды она встречает Масу — человека, который потерял всё и продолжает жить с призраком в груди. Он не пытается казаться сильным. Он просто есть — тень, напоминающая Никэ о том, что чувствовать боль значит быть живым.\nВместе они погружаются в ночь, которая длится дольше, чем положено. Туда, где звёзды падают, а правила перестают работать. Туда, где Никэ придётся выбрать: остаться хранительницей чужого неба или разбить его, чтобы увидеть настоящее.",
+      "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "ghost – end of night",
+          "Ghost: Yoru no Hate",
           "Everyone has a \"ghost\" in their hearts. It is a genuine feeling that is there but inexpressible. In this work, the girl Nike opposes the absurdity of the world in order to protect the \"starry sky.\" This challenging work expresses Nike's solitude and heroism, and the subtleties of the heart as she interacts with others. \n\n\n\n\n(Source:  Bandai Namco Filmworks Press Release via Anime News Network)"
         ],
         "ja": [
@@ -4556,6 +4557,7 @@
         ]
       },
       "year": 2027,
+      "airedAt": null,
       "releaseDate": {
         "year": 2027,
         "month": 2,
@@ -4566,8 +4568,7 @@
       "genres": [
         "Сверхъестественное"
       ],
-      "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194213-MZDr0UcflB0Y.jpg",
-      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194213-IZb2of7CgJnp.jpg",
+      "image": "https://img.shikiimg.com/uploads/poster/animes/61813/4c097090b15ca4312134e1c02147890f.jpeg",
       "audienceRating": 0,
       "popularity": 10564,
       "status": "announced",
@@ -4575,7 +4576,8 @@
       "announcement": true,
       "episodes": 0,
       "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
+      "posterFallback": "assets/announcement-poster.svg",
+      "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/194213-IZb2of7CgJnp.jpg"
     },
     {
       "id": "mal-60253",
@@ -10099,7 +10101,7 @@
       },
       "title": "Тигровый дрозд: Проект «Дрозд»",
       "originalTitle": "Toratsugumi: Tsugumi Project",
-      "alt": "Toratsugumi: Tsugumi Project 虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
+      "alt": "Toratsugumi: Tsugumi Project 虎鶫 -TSUGUMI PROJECT-",
       "description": "Леон оказывается приговорён к смертной казни за преступление, которого не совершал. Разлучённый с семьёй, он получает единственный шанс сохранить жизнь — принять участие в строго секретной операции, где провал означает неминуемую гибель.\nМестом выполнения задания становится территория бывшей Японии, давно превратившаяся в непригодную для жизни зону, наполненную радиацией. Среди руин обитают чудовищные создания, а каждый шаг может стать последним.\nПродвигаясь всё дальше вглубь запретной земли, Леон сталкивается с загадочной девушкой и существами, не похожими ни на что, известное человечеству. Эти встречи становятся началом событий, способных навсегда изменить его судьбу.",
       "descriptionLanguage": "ru",
       "translations": {
@@ -10108,7 +10110,7 @@
           "In the far future, a soldier named Leon is taken from his family on a trumped-up charge and dropped into a suicide mission: Recover a dangerous weapon from a deadly place — a place ruled by huge, irradiated, mutated monsters — a place once known, 200 years ago, as Japan. He and his teammates aren't expected to survive this place. One of the scant pieces of information they have is the weapon's name: Tsugumi.\n\n\n(Source: Kodansha USA)"
         ],
         "ja": [
-          "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
+          "虎鶫 -TSUGUMI PROJECT-",
           ""
         ]
       },
@@ -36180,6 +36182,47 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65852",
+      "ids": {
+        "mal": 65852,
+        "shikimori": 65852
+      },
+      "title": "Мой милый монстр",
+      "originalTitle": "Naui Gwiyeoun Goesugun",
+      "alt": "Naui Gwiyeoun Goesugun",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Naui Gwiyeoun Goesugun",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": 1,
+        "day": 5
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Романтика",
+        "Школа"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-62211",
       "ids": {
         "mal": 62211,
@@ -36252,47 +36295,6 @@
         "Фантастика"
       ],
       "image": "https://img.shikiimg.com/uploads/poster/animes/62745/9697cf2d023c0ff5b7ebe8707f3fe7ef.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
-      "id": "mal-65852",
-      "ids": {
-        "mal": 65852,
-        "shikimori": 65852
-      },
-      "title": "Мой милый монстр",
-      "originalTitle": "Naui Gwiyeoun Goesugun",
-      "alt": "Naui Gwiyeoun Goesugun",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Naui Gwiyeoun Goesugun",
-          ""
-        ]
-      },
-      "year": 2027,
-      "airedAt": null,
-      "releaseDate": {
-        "year": 2027,
-        "month": 1,
-        "day": 5
-      },
-      "season": null,
-      "type": "ONA",
-      "genres": [
-        "Фэнтези",
-        "Романтика",
-        "Школа"
-      ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/65852/7c4d1d909ec148f0ad8a684fdceb4137.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -37455,47 +37457,6 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-63956",
-      "ids": {
-        "mal": 63956,
-        "shikimori": 63956
-      },
-      "title": "Канал Блэка",
-      "originalTitle": "Black Channel",
-      "alt": "Black Channel",
-      "description": "",
-      "descriptionLanguage": "ru",
-      "translations": {
-        "en": [
-          "Black Channel",
-          ""
-        ]
-      },
-      "year": null,
-      "airedAt": null,
-      "releaseDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "season": null,
-      "type": "TV",
-      "genres": [
-        "детское",
-        "Комедия",
-        "Сверхъестественное"
-      ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/63956/389b637cb546d7bbe342038795cc2081.jpeg",
-      "audienceRating": 0,
-      "popularity": 0,
-      "status": "announced",
-      "catalogOnly": true,
-      "announcement": true,
-      "episodes": 0,
-      "ongoing": false,
-      "posterFallback": "assets/announcement-poster.svg"
-    },
-    {
       "id": "mal-63221",
       "ids": {
         "mal": 63221,
@@ -37527,6 +37488,47 @@
         "Фэнтези"
       ],
       "image": "https://img.shikiimg.com/uploads/poster/animes/63221/9cb0bb1eab8f66e9e5b9a4085ddb7e18.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-63956",
+      "ids": {
+        "mal": 63956,
+        "shikimori": 63956
+      },
+      "title": "Канал Блэка",
+      "originalTitle": "Black Channel",
+      "alt": "Black Channel",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Black Channel",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "TV",
+      "genres": [
+        "детское",
+        "Комедия",
+        "Сверхъестественное"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/63956/389b637cb546d7bbe342038795cc2081.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38439,6 +38441,48 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
+      "id": "mal-65817",
+      "ids": {
+        "mal": 65817,
+        "shikimori": 65817
+      },
+      "title": "Имбовая деревянная дубинка девяносто девятого уровня",
+      "originalTitle": "99 Ganghwa Namu Mongdungi",
+      "alt": "99 Ganghwa Namu Mongdungi",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "99 Ganghwa Namu Mongdungi",
+          ""
+        ]
+      },
+      "year": 2027,
+      "airedAt": null,
+      "releaseDate": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "MOVIE",
+      "genres": [
+        "Экшен",
+        "Комедия",
+        "Фэнтези",
+        "видеоигры"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/65817/c24d7820b51245d29985fef81d75e7a3.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
       "id": "mal-65526",
       "ids": {
         "mal": 65526,
@@ -38479,19 +38523,19 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-65817",
+      "id": "mal-66030",
       "ids": {
-        "mal": 65817,
-        "shikimori": 65817
+        "mal": 66030,
+        "shikimori": 66030
       },
-      "title": "Имбовая деревянная дубинка девяносто девятого уровня",
-      "originalTitle": "99 Ganghwa Namu Mongdungi",
-      "alt": "99 Ganghwa Namu Mongdungi",
+      "title": "Ting Feng Zai Er Hou",
+      "originalTitle": "Ting Feng Zai Er Hou",
+      "alt": "Ting Feng Zai Er Hou",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "99 Ganghwa Namu Mongdungi",
+          "Ting Feng Zai Er Hou",
           ""
         ]
       },
@@ -38499,18 +38543,17 @@
       "airedAt": null,
       "releaseDate": {
         "year": 2027,
-        "month": null,
-        "day": null
+        "month": 1,
+        "day": 8
       },
       "season": null,
       "type": "MOVIE",
       "genres": [
-        "Экшен",
-        "Комедия",
-        "Фэнтези",
-        "видеоигры"
+        "Драма",
+        "Спорт",
+        "Школа"
       ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/65817/c24d7820b51245d29985fef81d75e7a3.jpeg",
+      "image": "https://img.shikiimg.com/uploads/poster/animes/66030/d0e346a43c89424991f23c3cfa86b622.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38605,19 +38648,19 @@
       "posterFallback": "assets/announcement-poster.svg"
     },
     {
-      "id": "mal-66030",
+      "id": "mal-66041",
       "ids": {
-        "mal": 66030,
-        "shikimori": 66030
+        "mal": 66041,
+        "shikimori": 66041
       },
-      "title": "Ting Feng Zai Er Hou",
-      "originalTitle": "Ting Feng Zai Er Hou",
-      "alt": "Ting Feng Zai Er Hou",
+      "title": "Shaonian Ge Xing (Movie)",
+      "originalTitle": "Shaonian Ge Xing (Movie)",
+      "alt": "Shaonian Ge Xing (Movie)",
       "description": "",
       "descriptionLanguage": "ru",
       "translations": {
         "en": [
-          "Ting Feng Zai Er Hou",
+          "Shaonian Ge Xing (Movie)",
           ""
         ]
       },
@@ -38626,16 +38669,18 @@
       "releaseDate": {
         "year": 2027,
         "month": 1,
-        "day": 8
+        "day": 15
       },
       "season": null,
       "type": "MOVIE",
       "genres": [
-        "Драма",
-        "Спорт",
-        "Школа"
+        "Экшен",
+        "Приключения",
+        "тайна",
+        "исторический",
+        "боевые искусства"
       ],
-      "image": "https://img.shikiimg.com/uploads/poster/animes/66030/d0e346a43c89424991f23c3cfa86b622.jpeg",
+      "image": "https://img.shikiimg.com/uploads/poster/animes/66041/75da328cd1e747508f11f11bb0dc2570.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
@@ -38758,6 +38803,47 @@
         "Комедия"
       ],
       "image": "https://img.shikiimg.com/uploads/poster/animes/65991/80d0c98ba0284962bbc37096f643a253.jpeg",
+      "audienceRating": 0,
+      "popularity": 0,
+      "status": "announced",
+      "catalogOnly": true,
+      "announcement": true,
+      "episodes": 0,
+      "ongoing": false,
+      "posterFallback": "assets/announcement-poster.svg"
+    },
+    {
+      "id": "mal-66043",
+      "ids": {
+        "mal": 66043,
+        "shikimori": 66043
+      },
+      "title": "Zhu Xian: Jieju - Hong Luan Xiao",
+      "originalTitle": "Zhu Xian: Jieju - Hong Luan Xiao",
+      "alt": "Zhu Xian: Jieju - Hong Luan Xiao",
+      "description": "",
+      "descriptionLanguage": "ru",
+      "translations": {
+        "en": [
+          "Zhu Xian: Jieju - Hong Luan Xiao",
+          ""
+        ]
+      },
+      "year": null,
+      "airedAt": null,
+      "releaseDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      },
+      "season": null,
+      "type": "ONA",
+      "genres": [
+        "Фэнтези",
+        "Романтика",
+        "исторический"
+      ],
+      "image": "https://img.shikiimg.com/uploads/poster/animes/66043/2426d800be8043ada7cd45a710f7240d.jpeg",
       "audienceRating": 0,
       "popularity": 0,
       "status": "announced",
